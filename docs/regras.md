@@ -23,6 +23,7 @@
 
 - O jogador forma palavras selecionando letras da grade em qualquer ordem e
   posição; elas não precisam estar próximas umas das outras.
+- Uma palavra válida deve ter no mínimo 3 letras.
 - As letras selecionadas ficam marcadas na grade e aparecem no campo da palavra.
 - Quando o jogo detecta que o jogador parou de selecionar letras, aguarda um
   segundo. Se outra letra for selecionada nesse intervalo, a contagem recomeça.
@@ -31,6 +32,9 @@
   desmarcadas.
 - Se a palavra for válida, as letras selecionadas estouram e novas letras
   descem do topo.
+- Cada palavra formada com sucesso faz duas coisas: incrementa o saldo da
+  sua classe e incrementa o contador daquela palavra específica no
+  dicionário.
 
 ## Classes de palavras e ícones
 
