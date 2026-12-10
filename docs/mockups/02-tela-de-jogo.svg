@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="1152" viewBox="0 0 864 1152" role="img" aria-labelledby="title desc">
+  <title id="title">ABC Diário — tela de jogo, opção D</title>
+  <desc id="desc">Tela de jogo com a palavra formada, seu temporizador, contador de estrelas, grade de letras e um segundo temporizador para a fase no card inferior.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#f3ede3"/>
+      <stop offset="1" stop-color="#d7cec1"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="0" y2="1">
+      <stop stop-color="#fff9e9"/>
+      <stop offset="1" stop-color="#f9efd8"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fffdf5"/>
+      <stop offset="1" stop-color="#fff3dd"/>
+    </linearGradient>
+    <linearGradient id="timer" x2="0" y2="1">
+      <stop stop-color="#ffe897"/>
+      <stop offset="1" stop-color="#f8ad39"/>
+    </linearGradient>
+    <linearGradient id="phase-timer" x2="0" y2="1">
+      <stop stop-color="#b8e3bd"/>
+      <stop offset="1" stop-color="#72bd80"/>
+    </linearGradient>
+    <linearGradient id="purple" x2="0" y2="1">
+      <stop stop-color="#d9b8f1"/>
+      <stop offset="1" stop-color="#b884dc"/>
+    </linearGradient>
+    <filter id="phone-shadow" x="-30%" y="-15%" width="160%" height="140%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <filter id="soft-shadow" x="-30%" y="-40%" width="160%" height="190%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#ad8c60" flood-opacity=".25"/>
+    </filter>
+    <filter id="selected-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="1" stdDeviation="3" flood-color="#4f9b61" flood-opacity=".65"/>
+    </filter>
+    <g id="tile-cream"><rect x="1" y="3" width="40" height="41" rx="8" fill="#d4b895"/><rect x="1" y="1" width="40" height="40" rx="8" fill="#fff8e9" stroke="#d5b994" stroke-width="2"/></g>
+    <g id="tile-yellow"><rect x="1" y="3" width="40" height="41" rx="8" fill="#d9ae61"/><rect x="1" y="1" width="40" height="40" rx="8" fill="#ffe6a1" stroke="#d9ae61" stroke-width="2"/></g>
+    <g id="tile-blue"><rect x="1" y="3" width="40" height="41" rx="8" fill="#83adbd"/><rect x="1" y="1" width="40" height="40" rx="8" fill="#bfe5f2" stroke="#83adbd" stroke-width="2"/></g>
+    <g id="tile-green"><rect x="1" y="3" width="40" height="41" rx="8" fill="#91b99a"/><rect x="1" y="1" width="40" height="40" rx="8" fill="#c9ebc8" stroke="#91b99a" stroke-width="2"/></g>
+    <g id="tile-orange"><rect x="1" y="3" width="40" height="41" rx="8" fill="#dca27f"/><rect x="1" y="1" width="40" height="40" rx="8" fill="#ffd2b3" stroke="#dca27f" stroke-width="2"/></g>
+    <g id="tile-pink"><rect x="1" y="3" width="40" height="41" rx="8" fill="#cc9ab5"/><rect x="1" y="1" width="40" height="40" rx="8" fill="#f5cbe0" stroke="#cc9ab5" stroke-width="2"/></g>
+    <g id="tile-lilac"><rect x="1" y="3" width="40" height="41" rx="8" fill="#ad94c4"/><rect x="1" y="1" width="40" height="40" rx="8" fill="#e2cdf1" stroke="#ad94c4" stroke-width="2"/></g>
+    <g id="star"><path d="M0-12 3.8-4 12-3 6 3 7.5 11 0 7-7.5 11-6 3-12-3-3.8-4Z"/></g>
+  </defs>
+
+  <rect width="864" height="1152" fill="url(#background)"/>
+  <ellipse cx="449" cy="1070" rx="235" ry="34" fill="#8a7863" opacity=".18" filter="url(#phone-shadow)"/>
+  <rect x="204" y="99" width="468" height="970" rx="72" fill="#554a3b" opacity=".24" filter="url(#phone-shadow)"/>
+  <rect x="197" y="92" width="470" height="970" rx="72" fill="#181917" stroke="#77746a" stroke-width="3"/>
+  <rect x="202" y="97" width="460" height="960" rx="67" fill="#090a09" stroke="#353630" stroke-width="2"/>
+  <rect x="221" y="116" width="422" height="921" rx="56" fill="url(#screen)"/>
+  <path d="M312 116h240c-8 0-9 5-10 13-2 14-10 20-24 20H346c-14 0-22-6-24-20-1-8-2-13-10-13Z" fill="#090a09"/>
+  <rect x="405" y="124" width="53" height="7" rx="3.5" fill="#1d1e1b"/>
+  <circle cx="480" cy="127.5" r="4" fill="#172139"/>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="245" y="178" width="52" height="52" rx="15" fill="url(#purple)" stroke="#a879c8" stroke-width="2"/>
+    <rect x="352" y="178" width="52" height="52" rx="15" fill="url(#paper)" stroke="#d6bc96" stroke-width="2"/>
+    <rect x="459" y="178" width="52" height="52" rx="15" fill="url(#paper)" stroke="#d6bc96" stroke-width="2"/>
+    <rect x="566" y="178" width="52" height="52" rx="15" fill="url(#paper)" stroke="#d6bc96" stroke-width="2"/>
+  </g>
+  <path d="m273 193-10 11 10 11m-9-11h19" fill="none" stroke="#fffaf4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365 200h6l7-6v20l-7-6h-6Zm18-2c4 3 4 9 0 12m4-16c7 5 7 15 0 20" fill="#a68860" stroke="#a68860" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M470 195c6-2 10-1 15 2 5-3 9-4 15-2v19c-6-2-10-1-15 2-5-3-9-4-15-2Zm15 2v19" fill="none" stroke="#a68860" stroke-width="2.5" stroke-linejoin="round"/>
+  <g transform="translate(592 204)" fill="#a68860">
+    <path d="M-3-14h6l1 4 3 1 4-2 3 5-3 3v4l3 3-3 5-4-2-3 1-1 4h-6l-1-4-3-1-4 2-3-5 3-3v-4l-3-3 3-5 4 2 3-1Z"/>
+    <circle r="4.5" fill="#fff8e9"/>
+  </g>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="245" y="277" width="374" height="151" rx="25" fill="url(#paper)" stroke="#e7d0ac" stroke-width="2"/>
+  </g>
+
+  <g>
+    <rect x="276" y="294" width="312" height="58" rx="20" fill="#dceefa" stroke="#a9cce0" stroke-width="2"/>
+    <path d="m295 312 13-7 13 7v15l-13 7-13-7Zm13-7v15m13-8-13 8-13-8" fill="none" stroke="#4b8db3" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="432" y="331" text-anchor="middle" fill="#34749c" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1">BOLA</text>
+  </g>
+  <g transform="translate(294 390)" fill="none" stroke="#a78a62" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="10"/><path d="M0-5v6l4 2M-4-14h8M0-14v3"/>
+  </g>
+  <rect x="320" y="382" width="254" height="16" rx="8" fill="#eadbc4" stroke="#d8c29e"/>
+  <rect x="321" y="383" width="176" height="14" rx="7" fill="url(#timer)"/>
+  <path d="M330 386h148" stroke="#fff4bb" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="245" y="493" width="374" height="435" rx="25" fill="url(#paper)" stroke="#e7d0ac" stroke-width="2"/>
+    <rect x="337" y="464" width="190" height="61" rx="30.5" fill="url(#paper)" stroke="#e5cda9" stroke-width="2"/>
+  </g>
+  <use href="#star" transform="translate(371 494) scale(1.05)" fill="#ffc75b" stroke="#e8a73c" stroke-width="1.5"/>
+  <text x="394" y="503" fill="#80582f" font-family="Arial, sans-serif" font-size="24" font-weight="700">2 / 10</text>
+
+  <g transform="translate(267 546)">
+    <use href="#tile-green" x="0"/><use href="#tile-lilac" x="48"/><use href="#tile-yellow" x="96"/><use href="#tile-orange" x="144"/><use href="#tile-blue" x="192"/><use href="#tile-pink" x="240"/><use href="#tile-cream" x="288"/>
+    <use href="#tile-cream" x="0" y="48"/><use href="#tile-blue" x="48" y="48"/><use href="#tile-green" x="96" y="48"/><use href="#tile-yellow" x="144" y="48"/><use href="#tile-lilac" x="192" y="48"/><use href="#tile-orange" x="240" y="48"/><use href="#tile-pink" x="288" y="48"/>
+    <use href="#tile-yellow" x="0" y="96"/><use href="#tile-orange" x="48" y="96"/><use href="#tile-pink" x="96" y="96"/><use href="#tile-blue" x="144" y="96"/><use href="#tile-green" x="192" y="96"/><use href="#tile-cream" x="240" y="96"/><use href="#tile-lilac" x="288" y="96"/>
+    <use href="#tile-lilac" x="0" y="144"/><use href="#tile-green" x="48" y="144"/><use href="#tile-cream" x="96" y="144"/><use href="#tile-pink" x="144" y="144"/><use href="#tile-yellow" x="192" y="144"/><use href="#tile-blue" x="240" y="144"/><use href="#tile-orange" x="288" y="144"/>
+    <use href="#tile-blue" x="0" y="192"/><use href="#tile-yellow" x="48" y="192"/><use href="#tile-orange" x="96" y="192"/><use href="#tile-cream" x="144" y="192"/><use href="#tile-pink" x="192" y="192"/><use href="#tile-green" x="240" y="192"/><use href="#tile-lilac" x="288" y="192"/>
+    <use href="#tile-orange" x="0" y="240"/><use href="#tile-cream" x="48" y="240"/><use href="#tile-blue" x="96" y="240"/><use href="#tile-green" x="144" y="240"/><use href="#tile-lilac" x="192" y="240"/><use href="#tile-yellow" x="240" y="240"/><use href="#tile-pink" x="288" y="240"/>
+    <use href="#tile-pink" x="0" y="288"/><use href="#tile-green" x="48" y="288"/><use href="#tile-lilac" x="96" y="288"/><use href="#tile-yellow" x="144" y="288"/><use href="#tile-cream" x="192" y="288"/><use href="#tile-orange" x="240" y="288"/><use href="#tile-blue" x="288" y="288"/>
+    <g filter="url(#selected-glow)" stroke="#4f9b61" stroke-width="2.5">
+      <rect x="51" y="52" width="36" height="36" rx="9" fill="#83d393" fill-opacity=".2"/>
+      <rect x="3" y="100" width="36" height="36" rx="9" fill="#83d393" fill-opacity=".2"/>
+      <rect x="99" y="100" width="36" height="36" rx="9" fill="#83d393" fill-opacity=".2"/>
+      <rect x="147" y="100" width="36" height="36" rx="9" fill="#83d393" fill-opacity=".2"/>
+    </g>
+    <g text-anchor="middle" fill="#755738" font-family="Arial, sans-serif" font-size="25" font-weight="700">
+      <text y="30"><tspan x="21">A</tspan><tspan x="69">E</tspan><tspan x="117">O</tspan><tspan x="165">S</tspan><tspan x="213">R</tspan><tspan x="261">M</tspan><tspan x="309">P</tspan></text>
+      <text y="78"><tspan x="21">C</tspan><tspan x="69">B</tspan><tspan x="117">L</tspan><tspan x="165">T</tspan><tspan x="213">E</tspan><tspan x="261">P</tspan><tspan x="309">R</tspan></text>
+      <text y="126"><tspan x="21">A</tspan><tspan x="69">B</tspan><tspan x="117">O</tspan><tspan x="165">L</tspan><tspan x="213">T</tspan><tspan x="261">U</tspan><tspan x="309">X</tspan></text>
+      <text y="174"><tspan x="21">E</tspan><tspan x="69">M</tspan><tspan x="117">O</tspan><tspan x="165">L</tspan><tspan x="213">V</tspan><tspan x="261">E</tspan><tspan x="309">S</tspan></text>
+      <text y="222"><tspan x="21">E</tspan><tspan x="69">O</tspan><tspan x="117">S</tspan><tspan x="165">R</tspan><tspan x="213">A</tspan><tspan x="261">L</tspan><tspan x="309">D</tspan></text>
+      <text y="270"><tspan x="21">A</tspan><tspan x="69">A</tspan><tspan x="117">L</tspan><tspan x="165">A</tspan><tspan x="213">M</tspan><tspan x="261">F</tspan><tspan x="309">E</tspan></text>
+      <text y="318"><tspan x="21">C</tspan><tspan x="69">U</tspan><tspan x="117">P</tspan><tspan x="165">A</tspan><tspan x="213">A</tspan><tspan x="261">D</tspan><tspan x="309">T</tspan></text>
+    </g>
+  </g>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="245" y="945" width="374" height="68" rx="22" fill="url(#paper)" stroke="#e1cba7" stroke-width="2"/>
+  </g>
+  <g transform="translate(277 979)" fill="none" stroke="#718f72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="11"/><path d="M0-6v7l5 3M-4-16h8M0-16v4"/>
+  </g>
+  <rect x="313" y="971" width="280" height="16" rx="8" fill="#e1ebdf" stroke="#b8cdb5"/>
+  <rect x="314" y="972" width="196" height="14" rx="7" fill="url(#phase-timer)"/>
+  <path d="M323 975h167" stroke="#eff9e9" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+</svg>
