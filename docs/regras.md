@@ -16,8 +16,8 @@
 - Ao selecionar uma palavra, o detalhe mostra sua classe, separação silábica,
   definição e um exemplo de uso.
 - Entradas ainda bloqueadas aparecem com um cadeado.
-- O significado do número exibido ao lado de cada palavra ainda precisa ser
-  definido.
+- O número ao lado de cada palavra indica quantas vezes ela foi escrita nas
+  partidas.
 
 ## Formação de palavras
 
@@ -67,8 +67,8 @@ no topo é independente desse indicador.
 ## Desbloqueio de fases
 
 - Fases bloqueadas podem ser compradas com pontos acumulados de objetivos.
-- Cada fase tem um custo definido em um tipo e uma quantidade específicos; o
-  jogador não escolhe entre moedas diferentes na hora da compra.
+- Cada fase tem um custo predefinido, composto por um ou mais tipos de recursos
+  e suas quantidades. O jogador paga a combinação definida para aquela fase.
 - Um cadeado aceso indica que a fase está disponível para compra. O pop-up de
   compra mostra o ícone do recurso exigido e sua quantidade. Ao pagar, a fase
   é desbloqueada.
