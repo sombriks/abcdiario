@@ -1,6 +1,6 @@
-import {fileURLToPath} from 'node:url'
-import {resolve} from 'node:path'
-import {defineConfig} from 'vite'
+import { fileURLToPath } from 'node:url'
+import { resolve } from 'node:path'
+import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
 const projectRoot = fileURLToPath(new URL('../../', import.meta.url))

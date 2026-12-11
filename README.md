@@ -9,11 +9,13 @@ Jogo de presente para minha sobrinha Letícia
 - [node][node] 26 LTS / [nvm][nvm]
 - [vue][vue] 3.5
 - [vite][vite]
+- [prettier][prettier]
 
 [node]: https://nodejs.org/
 [nvm]: https://github.com/nvm-sh/nvm
 [vue]: https://vuejs.org/
 [vite]: https://vite.dev/
+[prettier]: https://prettier.io/
 
 ## Configuração inicial
 
@@ -25,6 +27,9 @@ npm pkg set private=true
 npm pkg set name=abcdiario
 npm i vue
 npm i -D vite @vitejs/plugin-vue
+npm i -D prettier
+npm pkg set --json 'prettier.singleQuote=true'
+npm pkg set --json 'prettier.semi=false'
 npm pkg set 'scripts.dev=vite --config src/config/vite.config.js'
 npm pkg set 'scripts.build=vite build --config src/config/vite.config.js'
 npm pkg set 'scripts.preview=vite preview --config src/config/vite.config.js'

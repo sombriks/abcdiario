@@ -7,11 +7,16 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
+    "prettier": "^3.10.2",
     "vite": "^8.4.2"
   },
   "scripts": {
     "dev": "vite --config src/config/vite.config.js",
     "build": "vite build --config src/config/vite.config.js",
     "preview": "vite preview --config src/config/vite.config.js"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "semi": false
   }
 }
