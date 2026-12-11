@@ -25,6 +25,9 @@ npm pkg set private=true
 npm pkg set name=abcdiario
 npm i vue
 npm i -D vite @vitejs/plugin-vue
+npm pkg set 'scripts.dev=vite --config src/config/vite.config.js'
+npm pkg set 'scripts.build=vite build --config src/config/vite.config.js'
+npm pkg set 'scripts.preview=vite preview --config src/config/vite.config.js'
 ```
 
 ## Como rodar em modo desenvolvimento
