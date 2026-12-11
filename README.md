@@ -2,10 +2,35 @@
 
 [repo]: https://github.com/sombriks/abcdiario
 
-Jogo de presente para minha sobrinha letícia
+Jogo de presente para minha sobrinha Letícia
 
 ## Tecnologias
 
-## Como rodar
+- [node][node] 26 LTS / [nvm][nvm]
+- [vue][vue] 3.5
+- [vite][vite]
+
+[node]: https://nodejs.org/
+[nvm]: https://github.com/nvm-sh/nvm
+[vue]: https://vuejs.org/
+[vite]: https://vite.dev/
+
+## Configuração inicial
+
+```bash
+nvm use
+echo "{}" > package.json
+npm pkg set type=module
+npm pkg set private=true
+npm pkg set name=abcdiario
+npm i vue
+npm i -D vite @vitejs/plugin-vue
+```
+
+## Como rodar em modo desenvolvimento
+
+```bash
+npm run dev
+```
 
 ## Motas
