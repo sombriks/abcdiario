@@ -33,6 +33,7 @@ npm pkg set --json 'prettier.semi=false'
 npm pkg set 'scripts.dev=vite --config src/config/vite.config.js'
 npm pkg set 'scripts.build=vite build --config src/config/vite.config.js'
 npm pkg set 'scripts.preview=vite preview --config src/config/vite.config.js'
+npm pkg set 'scripts.format=prettier --write src'
 ```
 
 ## Como rodar em modo desenvolvimento

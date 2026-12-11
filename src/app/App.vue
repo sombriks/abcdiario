@@ -1,30 +1,37 @@
 <script setup>
+import { ref } from 'vue'
 import Abertura from './components/Abertura.vue'
 import BarraSuperior from './components/BarraSuperior.vue'
 import SelecaoDeFase from './components/SelecaoDeFase.vue'
 import Jogo from './components/Jogo.vue'
-import Dicionario from './components/Dicionario.vue'
+import ColecaoPalavras from './components/ColecaoPalavras.vue'
 import Configuracoes from './components/Configuracoes.vue'
-import DetalheDaPalavra from './components/DetalheDaPalavra.vue'
-import ObjetivosDaFase from './components/ObjetivosDaFase.vue'
-import ResultadoDaFase from './components/ResultadoDaFase.vue'
-import CompraDeFase from './components/CompraDeFase.vue'
+
+const composicoes = [
+  Abertura,
+  SelecaoDeFase,
+  Jogo,
+  ColecaoPalavras,
+  Configuracoes,
+]
+const composicaoAtual = ref(0)
+
+function avancarComposicao() {
+  composicaoAtual.value = (composicaoAtual.value + 1) % composicoes.length
+}
 </script>
 
 <template>
   <main class="app">
     <div>
-      <Abertura />
       <BarraSuperior />
-      <SelecaoDeFase />
-      <Jogo />
-      <Dicionario />
-      <Configuracoes />
-      <!-- overlays / dialogs -->
-      <DetalheDaPalavra />
-      <ObjetivosDaFase />
-      <ResultadoDaFase />
-      <CompraDeFase />
+      <Transition name="composicao" mode="out-in">
+        <component
+          :is="composicoes[composicaoAtual]"
+          :key="composicaoAtual"
+          @click="avancarComposicao"
+        />
+      </Transition>
     </div>
   </main>
 </template>
@@ -36,5 +43,29 @@ import CompraDeFase from './components/CompraDeFase.vue'
   display: flex;
   align-items: start;
   justify-content: center;
+}
+
+.composicao-enter-active,
+.composicao-leave-active {
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+.composicao-enter-from {
+  opacity: 0;
+  transform: translateY(-40px);
+}
+
+.composicao-leave-to {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .composicao-enter-active,
+  .composicao-leave-active {
+    transition-duration: 0.01ms;
+  }
 }
 </style>

@@ -1,3 +1,3 @@
 <template>
-  <h1>Dicionario</h1>
+  <h1>Letra</h1>
 </template>
