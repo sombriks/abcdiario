@@ -20,7 +20,7 @@ const { composicaoAtual } = useActiveComponent()
 
 <template>
   <main class="app">
-    <div>
+    <div class="conteudo">
       <BarraSuperior />
       <Transition name="composicao" mode="out-in">
         <component :is="composicoes[composicaoAtual]" :key="composicaoAtual" />
@@ -36,6 +36,9 @@ const { composicaoAtual } = useActiveComponent()
   justify-content: center;
 }
 
+.conteudo {
+  width: min(90vw, 30rem);
+}
 .composicao-enter-active,
 .composicao-leave-active {
   transition:

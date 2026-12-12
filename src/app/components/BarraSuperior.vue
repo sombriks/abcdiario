@@ -22,7 +22,6 @@ const { composicaoAtual } = useActiveComponent()
 <style scoped>
 .barra {
   display: grid;
-  width: min(90vw, 30rem);
   grid-template-columns: minmax(0, 0fr) repeat(3, minmax(0, 1fr));
   transition: grid-template-columns 0.3s ease;
   margin-bottom: 2rem;

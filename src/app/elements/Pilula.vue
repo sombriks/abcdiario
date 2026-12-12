@@ -12,5 +12,6 @@
   box-shadow: var(--shadow-card);
   border: 2px solid var(--fg);
   border-radius: 1.5rem;
+  cursor: pointer;
 }
 </style>
