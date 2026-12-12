@@ -1,24 +1,21 @@
 <script setup>
-import { ref } from 'vue'
 import Abertura from './components/Abertura.vue'
 import BarraSuperior from './components/BarraSuperior.vue'
 import SelecaoDeFase from './components/SelecaoDeFase.vue'
 import Jogo from './components/Jogo.vue'
 import ColecaoPalavras from './components/ColecaoPalavras.vue'
 import Configuracoes from './components/Configuracoes.vue'
+import { useActiveComponent } from './composables/useActiveComponent.js'
 
-const composicoes = [
+const composicoes = {
   Abertura,
   SelecaoDeFase,
   Jogo,
   ColecaoPalavras,
   Configuracoes,
-]
-const composicaoAtual = ref(0)
-
-function avancarComposicao() {
-  composicaoAtual.value = (composicaoAtual.value + 1) % composicoes.length
 }
+
+const { composicaoAtual } = useActiveComponent()
 </script>
 
 <template>
@@ -26,11 +23,7 @@ function avancarComposicao() {
     <div>
       <BarraSuperior />
       <Transition name="composicao" mode="out-in">
-        <component
-          :is="composicoes[composicaoAtual]"
-          :key="composicaoAtual"
-          @click="avancarComposicao"
-        />
+        <component :is="composicoes[composicaoAtual]" :key="composicaoAtual" />
       </Transition>
     </div>
   </main>
@@ -38,8 +31,6 @@ function avancarComposicao() {
 
 <style scoped>
 .app {
-  min-height: 100vh;
-  min-height: 100dvh;
   display: flex;
   align-items: start;
   justify-content: center;

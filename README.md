@@ -20,7 +20,7 @@ Jogo de presente para minha sobrinha Letícia
 ## Configuração inicial
 
 ```bash
-nvm use
+nvm useActiveComponent.js
 echo "{}" > package.json
 npm pkg set type=module
 npm pkg set private=true

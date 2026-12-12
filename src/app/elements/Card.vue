@@ -12,9 +12,9 @@ fieldset {
   min-width: 0;
   margin: 0;
   padding: 1rem;
-  border: 2px solid #3f4638;
+  border: 2px solid var(--fg);
   border-radius: 0.5rem;
-  background-color: #fff;
-  box-shadow: 0.3rem 0.3rem 0.3rem rgb(0 0 0 / 35%);
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-card);
 }
 </style>

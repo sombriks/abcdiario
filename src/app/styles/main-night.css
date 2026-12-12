@@ -1,4 +1,6 @@
 :root[tema='night'] {
   --bg: #18243a;
   --fg: #f1f4fa;
+  --bg-card: #fff;
+  --shadow-card: 0.3rem 0.3rem 0.4rem rgb(0 0 0 / 35%);
 }

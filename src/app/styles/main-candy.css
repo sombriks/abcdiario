@@ -1,4 +1,6 @@
 :root[tema='candy'] {
   --bg: #fce4ec;
   --fg: #4a1830;
+  --bg-card: #fff;
+  --shadow-card: 0.3rem 0.3rem 0.4rem rgb(0 0 0 / 35%);
 }

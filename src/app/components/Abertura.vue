@@ -1,11 +1,14 @@
 <script setup>
 import Botao from '../elements/Botao.vue'
+import { useActiveComponent } from '../composables/useActiveComponent.js'
+
+const { composicaoAtual } = useActiveComponent()
 </script>
 <template>
   <div class="abertura">
     <div class="logo" role="img" aria-label="Logo do ABC Diário"></div>
     <div class="acao">
-      <Botao />
+      <Botao @click="composicaoAtual = 'SelecaoDeFase'" />
     </div>
   </div>
 </template>

@@ -6,13 +6,11 @@
 
 <style scoped>
 button {
-  padding: 0.5rem 1rem;
-  border: 2px solid #3f4638;
+  padding: 2rem;
+  border: 2px solid var(--fg);
   border-radius: 0.5rem;
-  background-color: #fff;
-  box-shadow: 0.3rem 0.3rem 0.3rem rgb(0 0 0 / 35%);
-  color: inherit;
-  font: inherit;
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-card);
   cursor: pointer;
 }
 
