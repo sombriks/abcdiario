@@ -57,14 +57,23 @@ import Botao from '../elements/Botao.vue'
 }
 
 @keyframes entrada-acao {
-  from {
+  0% {
     opacity: 0;
-    transform: translateY(calc(-100vh - 100%));
+    transform: translateY(calc(-100vh - 100%)) scale(0);
   }
 
-  to {
+  60% {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(4rem) scale(4);
+  }
+
+  80% {
+    transform: translateY(-1rem) scale(1.8);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(2);
   }
 }
 
@@ -74,6 +83,10 @@ import Botao from '../elements/Botao.vue'
     animation: none;
     opacity: 1;
     transform: none;
+  }
+
+  .acao {
+    transform: scale(2);
   }
 }
 </style>

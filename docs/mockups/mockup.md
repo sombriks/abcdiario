@@ -1,11 +1,15 @@
 # Mockups
 
-|  |  |  |
-| --- | --- | --- |
-| ![Tela inicial][00] | ![Seleção de fase][01] | ![Tela de jogo][02] |
-| ![Dicionário A][03] | ![Dicionário B][04] | ![Dicionário C][05] |
-| ![Configuração][06] | ![Objetivos][07] | ![Sucesso][08] |
-| ![Derrota][09] | ![Compra de fase][10] | |
+|                         |                               |                        |
+|-------------------------|-------------------------------|------------------------|
+| Abertura                | Seleção de fase               | Tela de jogo           |
+| ![Tela inicial][00]     | ![Seleção de fase][01]        | ![Tela de jogo][02]    |
+| Dicionário - categorias | Dicionário - alfabeto         | Dicionário - verbete   |
+| ![Dicionário A][03]     | ![Dicionário B][04]           | ![Dicionário C][05]    |
+| Configuração            | Tela de jogo - objetivos      | Tela de jogo - sucesso |
+| ![Configuração][06]     | ![Objetivos][07]              | ![Sucesso][08]         |
+| Tela de jogo - derrota  | Seleção de fase - desbloqueio |                        |
+| ![Derrota][09]          | ![Compra de fase][10]         |                        |
 
 [00]: 00-tela-inicial.jpg
 [01]: 01-selecao-de-fase.svg

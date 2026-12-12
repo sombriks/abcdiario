@@ -17,5 +17,6 @@ import Configuracao from '../controls/Configuracao.vue'
   display: flex;
   gap: 1rem;
   justify-content: space-evenly;
+  margin-bottom: 2rem;
 }
 </style>
