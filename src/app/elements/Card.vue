@@ -17,4 +17,9 @@ fieldset {
   background-color: var(--bg-card);
   box-shadow: var(--shadow-card);
 }
+
+legend {
+  margin-inline: auto;
+  text-align: center;
+}
 </style>

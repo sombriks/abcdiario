@@ -1,6 +1,7 @@
 :root[tema='creamy'] {
   --bg: #fff3d6;
   --fg: #4a3824;
-  --bg-card: #fff;
-  --shadow-card: 0.3rem 0.3rem 0.4rem rgb(0 0 0 / 35%);
+  --bg-card: color-mix(in srgb, var(--bg) 75%, white);
+  --shadow-card: 0.3rem 0.3rem 0.4rem
+    color-mix(in srgb, var(--fg) 35%, transparent);
 }

@@ -5,7 +5,7 @@ import Card from '../elements/Card.vue'
 
 <template>
   <div>
-    <h1>Dicionario</h1>
+    <Card />
     <Card />
     <DetalheDaPalavra />
   </div>

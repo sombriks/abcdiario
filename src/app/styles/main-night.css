@@ -1,6 +1,7 @@
 :root[tema='night'] {
   --bg: #18243a;
   --fg: #f1f4fa;
-  --bg-card: #fff;
-  --shadow-card: 0.3rem 0.3rem 0.4rem rgb(0 0 0 / 35%);
+  --bg-card: color-mix(in srgb, var(--bg) 75%, white);
+  --shadow-card: 0.35rem 0.35rem 0.45rem
+    color-mix(in srgb, var(--fg) 85%, transparent);
 }

@@ -4,13 +4,12 @@ import Tema from '../controls/Tema.vue'
 </script>
 <template>
   <div>
-    <h1>Configurações</h1>
     <Card>
       <div class="grade-temas">
-        <Tema />
-        <Tema />
-        <Tema />
-        <Tema />
+        <Tema :tema="'creamy'" />
+        <Tema :tema="'night'" />
+        <Tema :tema="'garden'" />
+        <Tema :tema="'candy'" />
       </div>
     </Card>
   </div>

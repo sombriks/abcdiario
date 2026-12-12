@@ -6,7 +6,6 @@ import Card from '../elements/Card.vue'
 
 <template>
   <div>
-    <h1>Jogo</h1>
     <Card />
     <Card />
     <ObjetivosDaFase />

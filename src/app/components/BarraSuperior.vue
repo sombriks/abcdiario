@@ -9,14 +9,14 @@ const { composicaoAtual } = useActiveComponent()
 </script>
 <template>
   <div class="barra" :class="{ 'tem-voltar': composicaoAtual !== 'Abertura' }">
-    <div class="celula celula-voltar">
+    <div class="celula">
       <Transition name="voltar">
         <Voltar v-if="composicaoAtual !== 'Abertura'" />
       </Transition>
     </div>
-    <div class="celula"><Som /></div>
     <div class="celula"><Dicionario /></div>
     <div class="celula"><Configuracao /></div>
+    <div class="celula"><Som /></div>
   </div>
 </template>
 <style scoped>
@@ -36,10 +36,6 @@ const { composicaoAtual } = useActiveComponent()
   display: flex;
   justify-content: center;
   min-width: 0;
-}
-
-.celula-voltar {
-  overflow: hidden;
 }
 
 .voltar-enter-active,
