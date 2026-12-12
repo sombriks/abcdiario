@@ -9,7 +9,7 @@ const props = defineProps({ tema: String })
 const selecionado = computed(() => props.tema === atual.value)
 </script>
 <template>
-  <Card @click="atual = props.tema">
-    <template #title>{{ selecionado }}</template>
+  <Card :tema="props.tema" @click="atual = props.tema">
+    <!-- componentes para exemplificar o tema -->
   </Card>
 </template>

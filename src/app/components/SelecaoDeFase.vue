@@ -2,11 +2,15 @@
 import CompraDeFase from './CompraDeFase.vue'
 import Card from '../elements/Card.vue'
 import Fase from '../controls/Fase.vue'
+import Pilula from '../elements/Pilula.vue'
 </script>
 
 <template>
   <div>
     <Card>
+      <template #title>
+        <Pilula>&#x2606; x 0</Pilula>
+      </template>
       <div class="grade-fases">
         <Fase />
         <Fase />

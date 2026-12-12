@@ -54,6 +54,9 @@ não reproduções exatas das ilustrações.
 - **configurações** — `⚙︎` (`U+2699 U+FE0E`, `&#x2699;&#xFE0E;`):
   representa o acesso às configurações. O seletor solicita apresentação como
   texto, mas pode ser ignorado.
+- **paleta de cores** — `🎨︎` (`U+1F3A8 U+FE0E`, `&#x1F3A8;&#xFE0E;`):
+  identifica a seleção de temas no card da tela de configurações. O seletor
+  solicita apresentação como texto, mas pode ser ignorado pela plataforma.
 - **iniciar** — `▷` (`U+25B7`, `&#x25B7;`): indica iniciar o jogo ou uma
   ação. O triângulo apontado para a direita é uma aproximação do símbolo de
   reprodução.
@@ -117,6 +120,7 @@ de interface permanecem como propostas.
 | som              | 🔊︎      | Som ativo                | `&#x1F50A;&#xFE0E;` |
 | som bloqueado    | 🔇︎      | Som desativado           | `&#x1F507;&#xFE0E;` |
 | configuração     | ⚙︎       | Configurações            | `&#x2699;&#xFE0E;`  |
+| paleta de cores  | 🎨︎      | Seleção de temas         | `&#x1F3A8;&#xFE0E;` |
 | iniciar          | ▷       | Iniciar                  | `&#x25B7;`          |
 | avançar          | →       | Avançar                  | `&#x2192;`          |
 | tentar novamente | ↻       | Repetir tentativa        | `&#x21BB;`          |

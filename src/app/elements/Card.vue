@@ -12,6 +12,7 @@ fieldset {
   min-width: 0;
   margin: 0;
   padding: 1rem;
+  color: var(--fg);
   border: 2px solid var(--fg);
   border-radius: 0.5rem;
   background-color: var(--bg-card);
