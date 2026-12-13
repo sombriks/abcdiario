@@ -14,10 +14,21 @@ button {
   box-shadow: var(--shadow-card);
   color: var(--fg);
   cursor: pointer;
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
 }
 
 button:focus-visible {
   outline: 3px solid #3f4638;
   outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition-duration: 0.01ms;
+  }
 }
 </style>

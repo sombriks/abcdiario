@@ -1,7 +1,7 @@
 [tema='night'] {
-  --bg: #18243a;
+  --bg: #6b1993;
   --fg: #f1f4fa;
-  --bg-card: color-mix(in srgb, var(--bg) 75%, white);
+  --bg-card: color-mix(in srgb, var(--bg) 50%, black);
   --shadow-card: 0.35rem 0.35rem 0.45rem
     color-mix(in srgb, var(--fg) 85%, transparent);
 }

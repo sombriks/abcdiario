@@ -6,9 +6,8 @@ import Pilula from '../elements/Pilula.vue'
 </script>
 
 <template>
-  <div>
+  <div class="jogo">
     <Card />
-
     <Card>
       <template #title>
         <Pilula>&#x2606; 0 / 0</Pilula>
@@ -18,3 +17,11 @@ import Pilula from '../elements/Pilula.vue'
     <ResultadoDaFase />
   </div>
 </template>
+
+<style scoped>
+.jogo {
+  display: flex;
+  flex-direction: column;
+  gap:2rem;
+}
+</style>

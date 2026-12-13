@@ -9,4 +9,13 @@
   margin: 0;
   color: var(--fg);
   background-color: var(--bg);
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    transition-duration: 0.01ms;
+  }
 }

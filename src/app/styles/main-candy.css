@@ -1,7 +1,7 @@
 [tema='candy'] {
-  --bg: #fce4ec;
+  --bg: #f8d8e4;
   --fg: #4a1830;
-  --bg-card: color-mix(in srgb, var(--bg) 75%, white);
+  --bg-card: color-mix(in srgb, var(--bg) 70%, white);
   --shadow-card: 0.3rem 0.3rem 0.4rem
     color-mix(in srgb, var(--fg) 35%, transparent);
 }
