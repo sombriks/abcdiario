@@ -3,6 +3,7 @@ import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import DetalheDaPalavra from './DetalheDaPalavra.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
+import Letra from '../controls/Letra.vue'
 
 const modoFiltro = ref('categoria') // alfabeto
 const espacoFiltro = ref(null)
@@ -58,6 +59,31 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
               &#x25A3; - &#x26A1;&#xFE0E;
             </Pilula>
           </template>
+          <div class="letras">
+            <Letra valor="A" />
+            <Letra valor="B" />
+            <Letra valor="C" />
+            <Letra valor="D" />
+            <Letra valor="E" />
+            <Letra valor="F" />
+            <Letra valor="G" />
+            <Letra valor="H" />
+            <Letra valor="I" />
+            <Letra valor="J" />
+            <Letra valor="L" />
+            <Letra valor="M" />
+            <Letra valor="N" />
+            <Letra valor="O" />
+            <Letra valor="P" />
+            <Letra valor="Q" />
+            <Letra valor="R" />
+            <Letra valor="S" />
+            <Letra valor="T" />
+            <Letra valor="U" />
+            <Letra valor="V" />
+            <Letra valor="X" />
+            <Letra valor="Z" />
+          </div>
         </Card>
       </Transition>
     </div>
@@ -92,6 +118,13 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
   flex-wrap: wrap;
   gap: 1rem;
 }
+
+.letras {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
 .filtro-enter-active,
 .filtro-leave-active {
   transition:
