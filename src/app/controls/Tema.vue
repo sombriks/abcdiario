@@ -14,9 +14,9 @@ const selecionado = computed(() => props.tema === atual.value)
 <template>
   <Card :tema="props.tema" background="var(--bg)" @click="atual = props.tema">
     <div class="previa">
-      <Letra valor="A" />
-      <Letra valor="B" />
-      <Letra valor="C" />
+      <Letra valor="L" />
+      <Letra valor="E" />
+      <Letra valor="T" />
       <div><Pilula categoria="palavra" /></div>
       <div><Pilula categoria="substantivo" /></div>
       <div><Pilula categoria="verbo" /></div>

@@ -1,10 +1,22 @@
 <script setup>
-import { defineProps } from 'vue'
+import { computed, defineProps } from 'vue'
 
-const props = defineProps({ valor: String })
+const props = defineProps({
+  valor: String,
+  selecionada: Boolean,
+  certa: Boolean,
+  errada: Boolean,
+})
+
+// TODO vamos precisar tratar a acentuação
+const letra = computed(() => props.valor?.toUpperCase())
+
+const cor = computed(() => `--${letra.value}`)
 </script>
 <template>
-  <button type="button">{{ props.valor }}</button>
+  <button type="button" :style="`background-color:var(${cor})`">
+    {{ letra }}
+  </button>
 </template>
 <style scoped>
 button {

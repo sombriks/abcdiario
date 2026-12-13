@@ -4,11 +4,40 @@
   --bg-card: color-mix(in srgb, var(--bg) 70%, white);
   --shadow-card: 0.3rem 0.3rem 0.4rem
     color-mix(in srgb, var(--fg) 35%, transparent);
-  --unknown: #c9b8a5;
-  --any-word: #f2e7a4;
-  --substantive: #b8d1e4;
-  --verb: #e9b77f;
-  --adjective: #d0b6d9;
-  --adverb: #b6d29a;
-  --rare: #a6d8d1;
+  /* categorias básicas*/
+  --unknown: color-mix(in srgb, #cdbeac 80%, var(--bg) 20%);
+  --any-word: color-mix(in srgb, #f3e9ab 80%, var(--bg) 20%);
+  --substantive: color-mix(in srgb, #bed5e6 80%, var(--bg) 20%);
+  --verb: color-mix(in srgb, #ebbd89 80%, var(--bg) 20%);
+  --adjective: color-mix(in srgb, #d4bcdc 80%, var(--bg) 20%);
+  --adverb: color-mix(in srgb, #bcd6a2 80%, var(--bg) 20%);
+  --rare: color-mix(in srgb, #addbd5 80%, var(--bg) 20%);
+  /* alfabeto */
+  --alphabet-tint: color-mix(in srgb, var(--bg) 25%, white 75%);
+  --A: color-mix(in srgb, #ff0000 20%, var(--alphabet-tint) 80%);
+  --B: color-mix(in srgb, #ea1500 20%, var(--alphabet-tint) 80%);
+  --C: color-mix(in srgb, #d42a00 20%, var(--alphabet-tint) 80%);
+  --D: color-mix(in srgb, #bf4000 20%, var(--alphabet-tint) 80%);
+  --E: color-mix(in srgb, #aa5500 20%, var(--alphabet-tint) 80%);
+  --F: color-mix(in srgb, #956a00 20%, var(--alphabet-tint) 80%);
+  --G: color-mix(in srgb, #808000 20%, var(--alphabet-tint) 80%);
+  --H: color-mix(in srgb, #6a9500 20%, var(--alphabet-tint) 80%);
+  --I: color-mix(in srgb, #55aa00 20%, var(--alphabet-tint) 80%);
+  --J: color-mix(in srgb, #40bf00 20%, var(--alphabet-tint) 80%);
+  --K: color-mix(in srgb, #2ad400 20%, var(--alphabet-tint) 80%);
+  --L: color-mix(in srgb, #15ea00 20%, var(--alphabet-tint) 80%);
+  --M: color-mix(in srgb, #00ff00 20%, var(--alphabet-tint) 80%);
+  --N: color-mix(in srgb, #00eb14 20%, var(--alphabet-tint) 80%);
+  --O: color-mix(in srgb, #00d827 20%, var(--alphabet-tint) 80%);
+  --P: color-mix(in srgb, #00c43b 20%, var(--alphabet-tint) 80%);
+  --Q: color-mix(in srgb, #00b14e 20%, var(--alphabet-tint) 80%);
+  --R: color-mix(in srgb, #009d62 20%, var(--alphabet-tint) 80%);
+  --S: color-mix(in srgb, #008976 20%, var(--alphabet-tint) 80%);
+  --T: color-mix(in srgb, #007689 20%, var(--alphabet-tint) 80%);
+  --U: color-mix(in srgb, #00629d 20%, var(--alphabet-tint) 80%);
+  --V: color-mix(in srgb, #004eb1 20%, var(--alphabet-tint) 80%);
+  --W: color-mix(in srgb, #003bc4 20%, var(--alphabet-tint) 80%);
+  --X: color-mix(in srgb, #0027d8 20%, var(--alphabet-tint) 80%);
+  --Y: color-mix(in srgb, #0014eb 20%, var(--alphabet-tint) 80%);
+  --Z: color-mix(in srgb, #0000ff 20%, var(--alphabet-tint) 80%);
 }
