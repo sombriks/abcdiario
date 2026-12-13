@@ -9,7 +9,7 @@ import Pilula from '../elements/Pilula.vue'
   <div>
     <Card>
       <template #title>
-        <Pilula>&#x2606; x 0</Pilula>
+        <Pilula categoria="palavra">x 0</Pilula>
       </template>
       <div class="grade-fases">
         <Fase />

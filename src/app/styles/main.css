@@ -4,14 +4,18 @@
 @import './main-night.css';
 
 :root {
-  font-family: Courier, monospace;
-  overflow: hidden;
+  font-family: 'Courier Prime', 'Roboto Mono', Courier, monospace;
+  overflow-x: hidden;
   margin: 0;
   color: var(--fg);
   background-color: var(--bg);
   transition:
     background-color 0.4s ease,
     color 0.4s ease;
+}
+
+button {
+  font-family: inherit;
 }
 
 @media (prefers-reduced-motion: reduce) {

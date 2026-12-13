@@ -82,8 +82,9 @@ discussão, não compromissos de interface:
 
 ## Uso e acessibilidade
 
-Entidades como `&#x2606;` podem ser escritas diretamente no HTML. Em arquivos
-Vue, também é possível inserir o próprio caractere no template. O seletor de
+Entidades como `&#x2606;` podem ser escritas diretamente no HTML, mas em uma
+interpolação Vue (`{{ ... }}`) são exibidas literalmente. Nesse caso, use o
+caractere Unicode ou seu escape JavaScript, como `'\u2606'`. O seletor de
 apresentação `U+FE0E` pode acompanhar símbolos com apresentação de emoji para
 solicitar sua forma textual, embora nem toda fonte ou plataforma o respeite.
 
@@ -99,29 +100,30 @@ caractere Unicode sem mudar o significado definido nas regras.
 
 ## Consulta rápida
 
-Copie o símbolo diretamente da coluna **Símbolo** ou use a entidade HTML
-correspondente. Os itens sem significado definido nas regras ou nas decisões
-de interface permanecem como propostas.
+Copie o símbolo diretamente da coluna **Símbolo**, use a entidade HTML em
+HTML, ou use o escape JavaScript em uma string ou interpolação Vue. Os itens
+sem significado definido nas regras ou nas decisões de interface permanecem
+como propostas.
 
-| Mnemônico        | Símbolo | Descrição curta          | Entidade HTML       |
-| ---------------- | ------- | ------------------------ | ------------------- |
-| estrela          | ☆       | Palavra válida; objetivo | `&#x2606;`          |
-| cubo             | ▣       | Substantivo; recurso     | `&#x25A3;`          |
-| raio             | ⚡︎      | Verbo                    | `&#x26A1;&#xFE0E;`  |
-| flor             | ❀       | Adjetivo                 | `&#x2740;`          |
-| bússola          | ✥       | Advérbio                 | `&#x2725;`          |
-| diamante         | ◇       | Palavra rara             | `&#x25C7;`          |
-| relógio          | ◷       | Temporizador             | `&#x25F7;`          |
-| cadeado          | 🔒︎      | Fase bloqueada           | `&#x1F512;&#xFE0E;` |
-| livro            | 📖︎      | Dicionário               | `&#x1F4D6;&#xFE0E;` |
-| alvo             | ◎       | Objetivos (proposta)     | `&#x25CE;`          |
-| coroa            | ♛       | Vitória                  | `&#x265B;`          |
-| coração partido  | 💔︎      | Derrota                  | `&#x1F494;&#xFE0E;` |
-| som              | 🔊︎      | Som ativo                | `&#x1F50A;&#xFE0E;` |
-| som bloqueado    | 🔇︎      | Som desativado           | `&#x1F507;&#xFE0E;` |
-| configuração     | ⚙︎       | Configurações            | `&#x2699;&#xFE0E;`  |
-| paleta de cores  | 🎨︎      | Seleção de temas         | `&#x1F3A8;&#xFE0E;` |
-| iniciar          | ▷       | Iniciar                  | `&#x25B7;`          |
-| avançar          | →       | Avançar                  | `&#x2192;`          |
-| tentar novamente | ↻       | Repetir tentativa        | `&#x21BB;`          |
-| voltar           | ←       | Voltar                   | `&#x2190;`          |
+| Mnemônico        | Símbolo | Descrição curta          | Entidade HTML       | Escape JavaScript       |
+| ---------------- | ------- | ------------------------ | ------------------- | ----------------------- |
+| estrela          | ☆       | Palavra válida; objetivo | `&#x2606;`          | `\u2606`                |
+| cubo             | ▣       | Substantivo; recurso     | `&#x25A3;`          | `\u25A3`                |
+| raio             | ⚡︎      | Verbo                    | `&#x26A1;&#xFE0E;`  | `\u26A1\uFE0E`          |
+| flor             | ❀       | Adjetivo                 | `&#x2740;`          | `\u2740`                |
+| bússola          | ✥       | Advérbio                  | `&#x2725;`          | `\u2725`                |
+| diamante         | ◇       | Palavra rara             | `&#x25C7;`          | `\u25C7`                |
+| relógio          | ◷       | Temporizador             | `&#x25F7;`          | `\u25F7`                |
+| cadeado          | 🔒︎      | Fase bloqueada           | `&#x1F512;&#xFE0E;` | `\u{1F512}\uFE0E`       |
+| livro            | 📖︎      | Dicionário               | `&#x1F4D6;&#xFE0E;` | `\u{1F4D6}\uFE0E`       |
+| alvo             | ◎       | Objetivos (proposta)     | `&#x25CE;`          | `\u25CE`                |
+| coroa            | ♛       | Vitória                  | `&#x265B;`          | `\u265B`                |
+| coração partido  | 💔︎      | Derrota                  | `&#x1F494;&#xFE0E;` | `\u{1F494}\uFE0E`       |
+| som              | 🔊︎      | Som ativo                | `&#x1F50A;&#xFE0E;` | `\u{1F50A}\uFE0E`       |
+| som bloqueado    | 🔇︎      | Som desativado           | `&#x1F507;&#xFE0E;` | `\u{1F507}\uFE0E`       |
+| configuração     | ⚙︎       | Configurações            | `&#x2699;&#xFE0E;`  | `\u2699\uFE0E`          |
+| paleta de cores  | 🎨︎      | Seleção de temas         | `&#x1F3A8;&#xFE0E;` | `\u{1F3A8}\uFE0E`       |
+| iniciar          | ▷       | Iniciar                  | `&#x25B7;`          | `\u25B7`                |
+| avançar          | →       | Avançar                  | `&#x2192;`          | `\u2192`                |
+| tentar novamente | ↻       | Repetir tentativa        | `&#x21BB;`          | `\u21BB`                |
+| voltar           | ←       | Voltar                   | `&#x2190;`          | `\u2190`                |

@@ -1,8 +1,8 @@
 <script setup>
-import Voltar from '../controls/Voltar.vue'
-import Som from '../controls/Som.vue'
-import Dicionario from '../controls/Dicionario.vue'
-import Configuracao from '../controls/Configuracao.vue'
+import BotaoVoltar from '../controls/BotaoVoltar.vue'
+import BotaoSom from '../controls/BotaoSom.vue'
+import BotaoDicionario from '../controls/BotaoDicionario.vue'
+import BotaoConfiguracao from '../controls/BotaoConfiguracao.vue'
 import { useActiveComponent } from '../composables/useActiveComponent.js'
 
 const { composicaoAtual } = useActiveComponent()
@@ -11,12 +11,12 @@ const { composicaoAtual } = useActiveComponent()
   <div class="barra" :class="{ 'tem-voltar': composicaoAtual !== 'Abertura' }">
     <div class="celula">
       <Transition name="voltar">
-        <Voltar v-if="composicaoAtual !== 'Abertura'" />
+        <BotaoVoltar v-if="composicaoAtual !== 'Abertura'" />
       </Transition>
     </div>
-    <div class="celula"><Dicionario /></div>
-    <div class="celula"><Configuracao /></div>
-    <div class="celula"><Som /></div>
+    <div class="celula"><BotaoDicionario /></div>
+    <div class="celula"><BotaoConfiguracao /></div>
+    <div class="celula"><BotaoSom /></div>
   </div>
 </template>
 <style scoped>

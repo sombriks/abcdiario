@@ -7,7 +7,7 @@ import Pilula from '../elements/Pilula.vue'
   <div>
     <Card>
       <template #title>
-        <Pilula>&#x1F3A8;&#xFE0E;</Pilula>
+        <Pilula categoria="tema" />
       </template>
       <div class="grade-temas">
         <Tema :tema="'creamy'" />

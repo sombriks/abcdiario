@@ -42,20 +42,22 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
       <Transition name="filtro" mode="out-in" @enter="observarFiltro">
         <Card v-if="modoFiltro === 'categoria'">
           <template #title>
-            <Pilula @click="modoFiltro = 'alfabeto'">A - Z</Pilula>
+            <Pilula @click="modoFiltro = 'alfabeto'" categoria="nenhuma">
+              A - Z
+            </Pilula>
           </template>
           <div class="categorias">
-            <Pilula>&#x2606; x 0</Pilula>
-            <Pilula>&#x25A3; x 0</Pilula>
-            <Pilula>&#x26A1;&#xFE0E; x 0</Pilula>
-            <Pilula>&#x2740; x 0</Pilula>
-            <Pilula>&#x2725; x 0</Pilula>
-            <Pilula>&#x25C7; x 0</Pilula>
+            <Pilula categoria="palavra">x 0</Pilula>
+            <Pilula categoria="substantivo">x 0</Pilula>
+            <Pilula categoria="verbo">x 0</Pilula>
+            <Pilula categoria="adjetivo">x 0</Pilula>
+            <Pilula categoria="adverbio">x 0</Pilula>
+            <Pilula categoria="incomum">x 0</Pilula>
           </div>
         </Card>
         <Card v-else>
           <template #title>
-            <Pilula @click="modoFiltro = 'categoria'">
+            <Pilula @click="modoFiltro = 'categoria'" categoria="nenhuma">
               &#x25A3; - &#x26A1;&#xFE0E;
             </Pilula>
           </template>
@@ -90,7 +92,7 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
     <div class="espaco">
       <Card>
         <template #title>
-          <Pilula>&#x1F4D6;&#xFE0E; 0 / 0</Pilula>
+          <Pilula categoria="dicionario">0 / 0</Pilula>
         </template>
       </Card>
     </div>
@@ -114,14 +116,14 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
 }
 
 .categorias {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
   gap: 1rem;
 }
 
 .letras {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 0.5rem;
 }
 

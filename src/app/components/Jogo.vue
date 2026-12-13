@@ -10,7 +10,7 @@ import Pilula from '../elements/Pilula.vue'
     <Card />
     <Card>
       <template #title>
-        <Pilula>&#x2606; 0 / 0</Pilula>
+        <Pilula categoria="palavra">0 / 0</Pilula>
       </template>
     </Card>
     <ObjetivosDaFase />
@@ -22,6 +22,6 @@ import Pilula from '../elements/Pilula.vue'
 .jogo {
   display: flex;
   flex-direction: column;
-  gap:2rem;
+  gap: 2rem;
 }
 </style>

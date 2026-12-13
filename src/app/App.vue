@@ -3,7 +3,7 @@ import Abertura from './components/Abertura.vue'
 import BarraSuperior from './components/BarraSuperior.vue'
 import SelecaoDeFase from './components/SelecaoDeFase.vue'
 import Jogo from './components/Jogo.vue'
-import ColecaoPalavras from './components/ColecaoPalavras.vue'
+import Dicionario from './components/Dicionario.vue'
 import Configuracoes from './components/Configuracoes.vue'
 import { useActiveComponent } from './composables/useActiveComponent.js'
 
@@ -11,7 +11,7 @@ const composicoes = {
   Abertura,
   SelecaoDeFase,
   Jogo,
-  ColecaoPalavras,
+  ColecaoPalavras: Dicionario,
   Configuracoes,
 }
 
@@ -37,7 +37,7 @@ const { composicaoAtual } = useActiveComponent()
 }
 
 .conteudo {
-  width: min(90vw, 30rem);
+  width: min(95vw, 27rem);
 }
 .composicao-enter-active,
 .composicao-leave-active {
