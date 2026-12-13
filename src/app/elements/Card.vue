@@ -10,7 +10,7 @@ const props = defineProps({
 </script>
 
 <template>
-  <fieldset :style="{ backgroundColor: props.background }">
+  <fieldset :style="{ background: props.background }">
     <legend>
       <slot name="title" />
     </legend>
