@@ -1,7 +1,7 @@
 <script setup>
 import Abertura from './components/Abertura.vue'
 import BarraSuperior from './components/BarraSuperior.vue'
-import SelecaoDeFase from './components/SelecaoDeFase.vue'
+import FaseSelecao from './components/FaseSelecao.vue'
 import Jogo from './components/Jogo.vue'
 import Dicionario from './components/Dicionario.vue'
 import Configuracoes from './components/Configuracoes.vue'
@@ -9,7 +9,7 @@ import { useActiveComponent } from './composables/useActiveComponent.js'
 
 const composicoes = {
   Abertura,
-  SelecaoDeFase,
+  SelecaoDeFase: FaseSelecao,
   Jogo,
   ColecaoPalavras: Dicionario,
   Configuracoes,

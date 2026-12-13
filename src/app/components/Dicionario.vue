@@ -1,6 +1,6 @@
 <script setup>
 import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
-import DetalheDaPalavra from './DetalheDaPalavra.vue'
+import DicionarioVerbete from './DicionarioVerbete.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
 import Letra from '../controls/Letra.vue'
@@ -42,9 +42,7 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
       <Transition name="filtro" mode="out-in" @enter="observarFiltro">
         <Card v-if="modoFiltro === 'categoria'">
           <template #title>
-            <Pilula @click="modoFiltro = 'alfabeto'" categoria="nenhuma">
-              A - Z
-            </Pilula>
+            <Pilula @click="modoFiltro = 'alfabeto'"> A - Z </Pilula>
           </template>
           <div class="categorias">
             <Pilula categoria="palavra">x 0</Pilula>
@@ -57,7 +55,7 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
         </Card>
         <Card v-else>
           <template #title>
-            <Pilula @click="modoFiltro = 'categoria'" categoria="nenhuma">
+            <Pilula @click="modoFiltro = 'categoria'">
               &#x25A3; - &#x26A1;&#xFE0E;
             </Pilula>
           </template>
@@ -96,7 +94,7 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
         </template>
       </Card>
     </div>
-    <DetalheDaPalavra />
+    <DicionarioVerbete />
   </div>
 </template>
 
@@ -116,8 +114,10 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
 }
 
 .categorias {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  /*display: grid;*/
+  /*grid-template-columns: 1fr 1fr 1fr;*/
+  display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
 }
 

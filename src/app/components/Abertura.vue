@@ -1,6 +1,7 @@
 <script setup>
 import Botao from '../elements/Botao.vue'
 import { useActiveComponent } from '../composables/useActiveComponent.js'
+import Icone from '../elements/Icone.vue'
 
 const { composicaoAtual } = useActiveComponent()
 </script>
@@ -8,7 +9,9 @@ const { composicaoAtual } = useActiveComponent()
   <div class="abertura">
     <div class="logo" role="img" aria-label="Logo do ABC Diário"></div>
     <div class="acao">
-      <Botao @click="composicaoAtual = 'SelecaoDeFase'">&#x25B7;</Botao>
+      <Botao @click="composicaoAtual = 'SelecaoDeFase'">
+        <Icone categoria="iniciar" />
+      </Botao>
     </div>
   </div>
 </template>

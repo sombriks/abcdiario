@@ -4,6 +4,7 @@ import Card from '../elements/Card.vue'
 import { useActiveTheme } from '../composables/useActiveTheme.js'
 import Letra from './Letra.vue'
 import Pilula from '../elements/Pilula.vue'
+import Icone from '../elements/Icone.vue'
 
 const { atual } = useActiveTheme()
 
@@ -22,7 +23,9 @@ const selecionado = computed(() => props.tema === atual.value)
       <div><Pilula categoria="adjetivo" /></div>
       <div><Pilula categoria="adverbio" /></div>
       <div><Pilula categoria="incomum" /></div>
-      <div><Pilula /></div>
+      <div><Pilula categoria="desconhecida" /></div>
+      <div><Icone categoria="tempo" /></div>
+      <div><Icone categoria="objetivo" /></div>
     </div>
   </Card>
 </template>
@@ -71,5 +74,13 @@ const selecionado = computed(() => props.tema === atual.value)
 
 .previa > :nth-child(10) {
   transform: rotate(8deg) translateY(-0.3rem) translateX(-0.5rem);
+}
+
+.previa > :nth-child(11) {
+  transform: rotate(-12deg) translateY(-0.2rem) translateX(-0.5rem);
+}
+
+.previa > :nth-child(12) {
+  transform: rotate(10deg) translateY(-0.1rem) translateX(-0.5rem);
 }
 </style>

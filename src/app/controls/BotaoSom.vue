@@ -1,12 +1,13 @@
 <script setup>
 import { ref } from 'vue'
 import Botao from '../elements/Botao.vue'
+import Icone from '../elements/Icone.vue'
 
 const ativo = ref(true)
 </script>
 <template>
   <Botao @click="ativo = !ativo">
-    <span v-if="ativo">&#x1F50A;&#xFE0E;</span>
-    <span v-else>&#x1F507;&#xFE0E;</span>
+    <Icone v-if="ativo" categoria="som" />
+    <Icone v-else categoria="mute" />
   </Botao>
 </template>

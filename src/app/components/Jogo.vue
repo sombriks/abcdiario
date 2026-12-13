@@ -1,6 +1,6 @@
 <script setup>
-import ObjetivosDaFase from './ObjetivosDaFase.vue'
-import ResultadoDaFase from './ResultadoDaFase.vue'
+import JogoObjetivo from './JogoObjetivo.vue'
+import JogoResultado from './JogoResultado.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
 </script>
@@ -13,8 +13,8 @@ import Pilula from '../elements/Pilula.vue'
         <Pilula categoria="palavra">0 / 0</Pilula>
       </template>
     </Card>
-    <ObjetivosDaFase />
-    <ResultadoDaFase />
+    <JogoObjetivo />
+    <JogoResultado />
   </div>
 </template>
 

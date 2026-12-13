@@ -1,5 +1,5 @@
 <script setup>
-import CompraDeFase from './CompraDeFase.vue'
+import FaseDesbloqueio from './FaseDesbloqueio.vue'
 import Card from '../elements/Card.vue'
 import Fase from '../controls/Fase.vue'
 import Pilula from '../elements/Pilula.vue'
@@ -24,7 +24,7 @@ import Pilula from '../elements/Pilula.vue'
         <Fase />
       </div>
     </Card>
-    <CompraDeFase />
+    <FaseDesbloqueio />
   </div>
 </template>
 

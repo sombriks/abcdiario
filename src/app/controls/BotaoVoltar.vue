@@ -2,6 +2,7 @@
 import Botao from '../elements/Botao.vue'
 import { useActiveComponent } from '../composables/useActiveComponent.js'
 import { computed } from 'vue'
+import Icone from '../elements/Icone.vue'
 
 const { composicaoAtual } = useActiveComponent()
 const retorno = computed(() =>
@@ -9,5 +10,7 @@ const retorno = computed(() =>
 )
 </script>
 <template>
-  <Botao @click="composicaoAtual = retorno">&#x2190;</Botao>
+  <Botao @click="composicaoAtual = retorno">
+    <Icone categoria="voltar" />
+  </Botao>
 </template>

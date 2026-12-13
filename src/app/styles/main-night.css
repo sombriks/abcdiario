@@ -4,11 +4,11 @@
   --bg-card: color-mix(in srgb, var(--bg) 50%, black);
   --shadow-card: 0.35rem 0.35rem 0.45rem
     color-mix(in srgb, var(--fg) 85%, transparent);
-  --unknown: #ceb2b2;
-  --sbstantive: blue;
-  --verb: orange;
-  --adjective: violet;
-  --adverb: green;
-  --any: lightyellow;
-  --rare: cyan;
+  --unknown: #684957;
+  --any-word: #65532d;
+  --substantive: #354b81;
+  --verb: #74452c;
+  --adjective: #623b75;
+  --adverb: #315b47;
+  --rare: #23646c;
 }

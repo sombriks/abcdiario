@@ -1,52 +1,41 @@
 <script setup>
 import { computed, defineProps } from 'vue'
+import Icone from './Icone.vue'
 
 const props = defineProps({
-  categoria: { type: String, default: 'desconhecido' },
+  categoria: String,
 })
 
-const cat = computed(() => {
+const cor = computed(() => {
   switch (props.categoria) {
-    case 'palavra': // estrela
-      return '\u2606'
-    case 'substantivo': // cubo
-      return '\u25A3'
+    case 'palavra':
+      return '--any-word'
+    case 'substantivo':
+      return '--substantive'
     case 'verbo':
-      return '\u26A1\uFE0E'
+      return '--verb'
     case 'adjetivo':
-      return '\u2740'
+      return '--adjective'
     case 'adverbio':
-      return '\u2725'
+      return '--adverb'
     case 'incomum':
-      return '\u25C7'
-    case 'tema':
-      return '\u{1F3A8}\uFE0E'
-    case 'dicionario':
-      return '\u{1F4D6}\uFE0E'
-    case 'desbloqueio':
-      return '\u{1F512}\uFE0E'
-    case 'objetivo':
-      return '\u25CE'
-    case 'derrota':
-      return '\u{1F494}\uFE0E'
-    case 'vitoria':
-      return '\u265B'
-    case 'tempo':
-      return '\u25F7'
-    case 'nenhuma':
-      return ''
-    default: // desconhecido
-      return '?'
+      return '--rare'
+    case 'desconhecida':
+      return '--unknown'
+    default:
+      return '--bg-card'
   }
 })
 </script>
 <template>
-  <button type="button" class="pilula">
-    <div>{{ cat }}</div>
-    <div>
+  <button type="button" class="pilula" :style="`background-color:var(${cor})`">
+    <div v-if="!!props.categoria">
+      <Icone :categoria="props.categoria" />
+    </div>
+    <div v-if="$slots.default">
       <slot />
     </div>
-    <div>
+    <div v-if="$slots.detalhe">
       <slot name="detalhe" />
     </div>
   </button>
@@ -69,6 +58,11 @@ const cat = computed(() => {
     color 0.4s ease,
     border-color 0.4s ease,
     box-shadow 0.4s ease;
+}
+
+.pilula > div {
+  display: flex;
+  justify-content: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
