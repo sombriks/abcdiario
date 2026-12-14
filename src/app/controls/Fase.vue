@@ -1,5 +1,5 @@
 <script setup>
-import { computed, defineProps } from 'vue'
+import { computed, defineProps, defineEmits } from 'vue'
 import Card from '../elements/Card.vue'
 import Icone from '../elements/Icone.vue'
 import { useActiveComponent } from '../composables/useActiveComponent.js'
@@ -12,6 +12,9 @@ const props = defineProps({
   },
 })
 
+defineEmits(['selecionada'])
+
+// TODO isso aqui e as coisas das categorias talvez possam ser consolidadas num composable
 const coresPorCategoria = {
   substantivo: 'var(--substantive)',
   verbo: 'var(--verb)',
@@ -35,17 +38,9 @@ const cor = computed(() => {
 
   return `linear-gradient(80deg, ${cores.join(', ')})`
 })
-
-const { composicaoAtual } = useActiveComponent()
-const { current } = useActiveStage()
-
-function preparaJogo() {
-  current.value = props.fase
-  composicaoAtual.value = 'Jogo'
-}
 </script>
 <template>
-  <Card @click="preparaJogo()" :background="cor">
+  <Card @click="$emit('selecionada', props.fase)" :background="cor">
     <div class="miolo">
       <div>
         <h1>{{ props.fase.id }}</h1>
@@ -68,9 +63,5 @@ div {
 
 .miolo {
   flex-direction: column;
-}
-
-.miolo > :first-child {
-  grid-column: 1 / -1;
 }
 </style>

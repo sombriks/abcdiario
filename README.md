@@ -4,6 +4,8 @@
 
 Jogo de presente para minha sobrinha Letícia
 
+Palavras-cruzadas diárias.
+
 ## Tecnologias
 
 - [node][node] 26 LTS / [nvm][nvm]

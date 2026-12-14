@@ -4,8 +4,15 @@ import Card from '../elements/Card.vue'
 import Fase from '../controls/Fase.vue'
 import Pilula from '../elements/Pilula.vue'
 import { useActiveStage } from '../composables/useActiveStage.js'
+import { useActiveComponent } from '../composables/useActiveComponent.js'
 
-const { stages } = useActiveStage()
+const { composicaoAtual } = useActiveComponent()
+const { stages, current } = useActiveStage()
+
+function preparaJogo(fase) {
+  current.value = fase
+  composicaoAtual.value = 'Jogo'
+}
 </script>
 
 <template>
@@ -15,7 +22,12 @@ const { stages } = useActiveStage()
         <Pilula categoria="palavra">x 0</Pilula>
       </template>
       <div class="grade-fases">
-        <Fase v-for="stg in stages" :key="stg.id" :fase="stg" />
+        <Fase
+          :fase="stg"
+          :key="stg.id"
+          v-for="stg in stages"
+          @selecionada="preparaJogo"
+        />
       </div>
     </Card>
     <FaseDesbloqueio />
