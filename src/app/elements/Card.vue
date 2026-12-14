@@ -11,7 +11,7 @@ const props = defineProps({
 
 <template>
   <fieldset :style="{ background: props.background }">
-    <legend>
+    <legend v-if="!!$slots.title">
       <slot name="title" />
     </legend>
     <slot />
@@ -24,6 +24,7 @@ fieldset {
   margin: 0;
   padding: 1rem;
   color: var(--fg);
+  cursor: pointer;
   border: 2px solid var(--fg);
   border-radius: 0.5rem;
   box-shadow: var(--shadow-card);

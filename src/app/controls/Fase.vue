@@ -1,28 +1,28 @@
 <script setup>
+import { computed, defineProps } from 'vue'
 import Card from '../elements/Card.vue'
-import { useActiveComponent } from '../composables/useActiveComponent.js'
-import { computed, reactive } from 'vue'
 import Icone from '../elements/Icone.vue'
+import { useActiveComponent } from '../composables/useActiveComponent.js'
+import { useActiveStage } from '../composables/useActiveStage.js'
 
-const fase = reactive({
-  id: 1,
-  liberada: true,
-  missoes: [
-    { categoria: 'substantivo', quantidade: 6 },
-    { categoria: 'verbo', quantidade: 4 },
-    { categoria: 'adjetivo', quantidade: 2 },
-  ],
+const props = defineProps({
+  fase: {
+    required: true,
+    type: Object,
+  },
 })
 
 const coresPorCategoria = {
   substantivo: 'var(--substantive)',
   verbo: 'var(--verb)',
   adjetivo: 'var(--adjective)',
+  adverbio: 'var(--adverb)',
+  palavra: 'var(--any-word)',
 }
 
 const cor = computed(() => {
   const cores =
-    fase?.missoes?.map((missao) => {
+    props.fase?.missoes?.map((missao) => {
       return coresPorCategoria[missao.categoria]
     }) ?? []
 
@@ -33,12 +33,14 @@ const cor = computed(() => {
     cores.push(cores[0])
   }
 
-  return `linear-gradient(-85deg, ${cores.join(', ')})`
+  return `linear-gradient(80deg, ${cores.join(', ')})`
 })
 
 const { composicaoAtual } = useActiveComponent()
+const { current } = useActiveStage()
 
 function preparaJogo() {
+  current.value = props.fase
   composicaoAtual.value = 'Jogo'
 }
 </script>
@@ -46,27 +48,26 @@ function preparaJogo() {
   <Card @click="preparaJogo()" :background="cor">
     <div class="miolo">
       <div>
-        <h1>{{ fase.id }}</h1>
+        <h1>{{ props.fase.id }}</h1>
       </div>
-      <div v-for="c in fase.missoes" :key="c.categoria">
-        <Icone :categoria="c.categoria" />
+      <div>
+        <div v-for="c in props.fase.missoes" :key="c.categoria">
+          <Icone :categoria="c.categoria" />
+        </div>
       </div>
     </div>
   </Card>
 </template>
 <style scoped>
-.miolo {
-  display: grid;
-  gap: 0.2rem;
-
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-rows: 4fr 1fr;
-}
-
-.miolo > div {
+div {
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 0.2rem;
+}
+
+.miolo {
+  flex-direction: column;
 }
 
 .miolo > :first-child {

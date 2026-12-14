@@ -6,7 +6,7 @@ import Icone from '../elements/Icone.vue'
 
 const { composicaoAtual } = useActiveComponent()
 const retorno = computed(() =>
-  composicaoAtual.value === 'SelecaoDeFase' ? 'Abertura' : 'SelecaoDeFase',
+  composicaoAtual.value === 'FaseSelecao' ? 'Abertura' : 'FaseSelecao',
 )
 </script>
 <template>

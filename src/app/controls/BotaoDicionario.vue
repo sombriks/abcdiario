@@ -6,7 +6,7 @@ import Icone from '../elements/Icone.vue'
 const { composicaoAtual } = useActiveComponent()
 </script>
 <template>
-  <Botao @click="composicaoAtual = 'ColecaoPalavras'">
+  <Botao @click="composicaoAtual = 'Dicionario'">
     <Icone categoria="dicionario" />
   </Botao>
 </template>

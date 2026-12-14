@@ -9,7 +9,7 @@ const { composicaoAtual } = useActiveComponent()
   <div class="abertura">
     <div class="logo" role="img" aria-label="Logo do ABC Diário"></div>
     <div class="acao">
-      <Botao @click="composicaoAtual = 'SelecaoDeFase'">
+      <Botao @click="composicaoAtual = 'FaseSelecao'">
         <Icone categoria="iniciar" />
       </Botao>
     </div>

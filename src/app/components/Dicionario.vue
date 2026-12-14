@@ -4,6 +4,11 @@ import DicionarioVerbete from './DicionarioVerbete.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
 import Letra from '../controls/Letra.vue'
+import { usePontuacao } from '../composables/usePontuacao.js'
+import { useDicionario } from '../composables/useDicionario.js'
+
+const { placar } = usePontuacao()
+const { palavras } = useDicionario()
 
 const modoFiltro = ref('categoria') // alfabeto
 const espacoFiltro = ref(null)
@@ -45,12 +50,12 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
             <Pilula @click="modoFiltro = 'alfabeto'"> A - Z </Pilula>
           </template>
           <div class="categorias">
-            <Pilula categoria="palavra">x 0</Pilula>
-            <Pilula categoria="substantivo">x 0</Pilula>
-            <Pilula categoria="verbo">x 0</Pilula>
-            <Pilula categoria="adjetivo">x 0</Pilula>
-            <Pilula categoria="adverbio">x 0</Pilula>
-            <Pilula categoria="incomum">x 0</Pilula>
+            <Pilula categoria="palavra">x {{ placar.total }}</Pilula>
+            <Pilula categoria="substantivo">x {{ placar.substantivo }}</Pilula>
+            <Pilula categoria="verbo">x {{ placar.verbo }}</Pilula>
+            <Pilula categoria="adjetivo">x {{ placar.adjetivo }}</Pilula>
+            <Pilula categoria="adverbio">x {{ placar.adverbio }}</Pilula>
+            <Pilula categoria="incomum">x {{ placar.incomum }}</Pilula>
           </div>
         </Card>
         <Card v-else>

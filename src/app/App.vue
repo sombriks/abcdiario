@@ -9,9 +9,9 @@ import { useActiveComponent } from './composables/useActiveComponent.js'
 
 const composicoes = {
   Abertura,
-  SelecaoDeFase: FaseSelecao,
+  FaseSelecao,
   Jogo,
-  ColecaoPalavras: Dicionario,
+  Dicionario,
   Configuracoes,
 }
 
@@ -39,6 +39,7 @@ const { composicaoAtual } = useActiveComponent()
 .conteudo {
   width: min(95vw, 27rem);
 }
+
 .composicao-enter-active,
 .composicao-leave-active {
   transition:

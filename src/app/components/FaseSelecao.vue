@@ -3,6 +3,9 @@ import FaseDesbloqueio from './FaseDesbloqueio.vue'
 import Card from '../elements/Card.vue'
 import Fase from '../controls/Fase.vue'
 import Pilula from '../elements/Pilula.vue'
+import { useActiveStage } from '../composables/useActiveStage.js'
+
+const { stages } = useActiveStage()
 </script>
 
 <template>
@@ -12,16 +15,7 @@ import Pilula from '../elements/Pilula.vue'
         <Pilula categoria="palavra">x 0</Pilula>
       </template>
       <div class="grade-fases">
-        <Fase />
-        <Fase />
-        <Fase />
-        <Fase />
-        <Fase />
-        <Fase />
-        <Fase />
-        <Fase />
-        <Fase />
-        <Fase />
+        <Fase v-for="stg in stages" :key="stg.id" :fase="stg" />
       </div>
     </Card>
     <FaseDesbloqueio />
