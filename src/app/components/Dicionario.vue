@@ -1,77 +1,68 @@
 <script setup>
-import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
+import { ref } from 'vue'
 import DicionarioVerbete from './DicionarioVerbete.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
 import Letra from '../controls/Letra.vue'
 import { usePontuacao } from '../composables/usePontuacao.js'
 import { useDicionario } from '../composables/useDicionario.js'
-import { useDivElastica } from '../composables/useDivElastica.js'
+import DivElastica from '../elements/DivElastica.vue'
 
 const { placar } = usePontuacao()
 const { palavras } = useDicionario()
 
 const modoFiltro = ref('categoria') // alfabeto
-
-const espacoFiltro = ref(null)
-const { alturaFiltro, observarFiltro } = useDivElastica(espacoFiltro)
 </script>
 
 <template>
   <div class="corpo">
-    <div
-      class="espaco espaco-filtro"
-      ref="espacoFiltro"
-      :style="{ height: `${alturaFiltro}px` }"
-    >
-      <Transition name="filtro" mode="out-in" @enter="observarFiltro">
-        <Card v-if="modoFiltro === 'categoria'">
-          <template #title>
-            <Pilula @click="modoFiltro = 'alfabeto'"> A - Z </Pilula>
-          </template>
-          <div class="categorias">
-            <Pilula categoria="palavra">x {{ placar.total }}</Pilula>
-            <Pilula categoria="substantivo">x {{ placar.substantivo }}</Pilula>
-            <Pilula categoria="verbo">x {{ placar.verbo }}</Pilula>
-            <Pilula categoria="adjetivo">x {{ placar.adjetivo }}</Pilula>
-            <Pilula categoria="adverbio">x {{ placar.adverbio }}</Pilula>
-            <Pilula categoria="incomum">x {{ placar.incomum }}</Pilula>
-          </div>
-        </Card>
-        <Card v-else>
-          <template #title>
-            <Pilula @click="modoFiltro = 'categoria'">
-              &#x25A3; - &#x26A1;&#xFE0E;
-            </Pilula>
-          </template>
-          <div class="letras">
-            <Letra valor="A" />
-            <Letra valor="B" />
-            <Letra valor="C" />
-            <Letra valor="D" />
-            <Letra valor="E" />
-            <Letra valor="F" />
-            <Letra valor="G" />
-            <Letra valor="H" />
-            <Letra valor="I" />
-            <Letra valor="J" />
-            <Letra valor="L" />
-            <Letra valor="M" />
-            <Letra valor="N" />
-            <Letra valor="O" />
-            <Letra valor="P" />
-            <Letra valor="Q" />
-            <Letra valor="R" />
-            <Letra valor="S" />
-            <Letra valor="T" />
-            <Letra valor="U" />
-            <Letra valor="V" />
-            <Letra valor="X" />
-            <Letra valor="Z" />
-          </div>
-        </Card>
-      </Transition>
-    </div>
+    <DivElastica>
+      <Card v-if="modoFiltro === 'categoria'">
+        <template #title>
+          <Pilula @click="modoFiltro = 'alfabeto'"> A - Z </Pilula>
+        </template>
+        <div class="categorias">
+          <Pilula categoria="palavra">x {{ placar.total }}</Pilula>
+          <Pilula categoria="substantivo">x {{ placar.substantivo }}</Pilula>
+          <Pilula categoria="verbo">x {{ placar.verbo }}</Pilula>
+          <Pilula categoria="adjetivo">x {{ placar.adjetivo }}</Pilula>
+          <Pilula categoria="adverbio">x {{ placar.adverbio }}</Pilula>
+          <Pilula categoria="incomum">x {{ placar.incomum }}</Pilula>
+        </div>
+      </Card>
+      <Card v-else>
+        <template #title>
+          <Pilula @click="modoFiltro = 'categoria'">
+            &#x25A3; - &#x26A1;&#xFE0E;
+          </Pilula>
+        </template>
+        <div class="letras">
+          <Letra valor="A" />
+          <Letra valor="B" />
+          <Letra valor="C" />
+          <Letra valor="D" />
+          <Letra valor="E" />
+          <Letra valor="F" />
+          <Letra valor="G" />
+          <Letra valor="H" />
+          <Letra valor="I" />
+          <Letra valor="J" />
+          <Letra valor="L" />
+          <Letra valor="M" />
+          <Letra valor="N" />
+          <Letra valor="O" />
+          <Letra valor="P" />
+          <Letra valor="Q" />
+          <Letra valor="R" />
+          <Letra valor="S" />
+          <Letra valor="T" />
+          <Letra valor="U" />
+          <Letra valor="V" />
+          <Letra valor="X" />
+          <Letra valor="Z" />
+        </div>
+      </Card>
+    </DivElastica>
     <div class="espaco">
       <Card>
         <template #title>
@@ -90,14 +81,6 @@ const { alturaFiltro, observarFiltro } = useDivElastica(espacoFiltro)
   gap: 2rem;
 }
 
-.espaco {
-  min-height: 6rem;
-}
-
-.espaco-filtro {
-  transition: height 0.4s ease;
-}
-
 .categorias {
   display: flex;
   flex-wrap: wrap;
@@ -108,33 +91,5 @@ const { alturaFiltro, observarFiltro } = useDivElastica(espacoFiltro)
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 0.5rem;
-}
-
-.filtro-enter-active,
-.filtro-leave-active {
-  transition:
-    opacity 0.4s ease,
-    transform 0.4s ease;
-}
-
-.filtro-enter-from {
-  opacity: 0;
-  transform: translateY(-20px);
-}
-
-.filtro-leave-to {
-  opacity: 0;
-  transform: translateY(20px);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .filtro-enter-active,
-  .filtro-leave-active {
-    transition-duration: 0.01ms;
-  }
-
-  .espaco-filtro {
-    transition-duration: 0.01ms;
-  }
 }
 </style>
