@@ -6,42 +6,22 @@ import Pilula from '../elements/Pilula.vue'
 import Letra from '../controls/Letra.vue'
 import { usePontuacao } from '../composables/usePontuacao.js'
 import { useDicionario } from '../composables/useDicionario.js'
+import { useDivElastica } from '../composables/useDivElastica.js'
 
 const { placar } = usePontuacao()
 const { palavras } = useDicionario()
 
 const modoFiltro = ref('categoria') // alfabeto
+
 const espacoFiltro = ref(null)
-const alturaFiltro = ref(0)
-let observadorFiltro
-
-function observarFiltro(elemento) {
-  if (!observadorFiltro) return
-
-  observadorFiltro.disconnect()
-  observadorFiltro.observe(elemento)
-  alturaFiltro.value = elemento.getBoundingClientRect().height
-}
-
-onMounted(() => {
-  observadorFiltro = new ResizeObserver(([entrada]) => {
-    alturaFiltro.value = entrada.target.getBoundingClientRect().height
-  })
-
-  nextTick(() => {
-    const filtroInicial = espacoFiltro.value?.firstElementChild
-    if (filtroInicial) observarFiltro(filtroInicial)
-  })
-})
-
-onBeforeUnmount(() => observadorFiltro?.disconnect())
+const { alturaFiltro, observarFiltro } = useDivElastica(espacoFiltro)
 </script>
 
 <template>
   <div class="corpo">
     <div
-      ref="espacoFiltro"
       class="espaco espaco-filtro"
+      ref="espacoFiltro"
       :style="{ height: `${alturaFiltro}px` }"
     >
       <Transition name="filtro" mode="out-in" @enter="observarFiltro">
@@ -119,8 +99,6 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
 }
 
 .categorias {
-  /*display: grid;*/
-  /*grid-template-columns: 1fr 1fr 1fr;*/
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
