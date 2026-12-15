@@ -1,5 +1,5 @@
 <script setup>
-import { reactive, ref } from 'vue'
+import { computed, reactive, ref } from 'vue'
 import DivElastica from '../elements/DivElastica.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
@@ -45,6 +45,26 @@ const filtro = reactive({
 const { placar } = usePontuacao()
 const { palavras } = useDicionario()
 
+const palavrasFiltradas = computed(() => {
+  return palavras.value
+    .filter((p) => {
+      if (!filtro.categoria) return true
+      return filtro.categoria === p.categoria
+    })
+    .filter((p) => {
+      if (!filtro.letra) return true
+      return p.verbete.toLowerCase().startsWith(filtro.letra.toLowerCase())
+    })
+})
+
+const palavrasDescobertas = computed(() => {
+  return palavrasFiltradas.value.filter((p) => {
+    return p.quantasDescobertas > 0
+  })
+})
+
+const palavraSelecionada = ref(null)
+
 function selecionarCategoria(valor) {
   filtro.categoria = valor !== filtro.categoria ? valor : null
   modo.value = 'busca'
@@ -75,7 +95,9 @@ function selecionarLetra(valor) {
             v-for="(valor, categoria) in placar"
             :key="categoria"
             :categoria="categoria"
-            @click="selecionarCategoria(categoria)"
+            @click="
+              selecionarCategoria(categoria === 'palavra' ? null : categoria)
+            "
           >
             x {{ valor }}
           </Pilula>
@@ -100,12 +122,15 @@ function selecionarLetra(valor) {
     <div>
       <Card>
         <template #title>
-          <Pilula categoria="dicionario">0 / {{ palavras.length }}</Pilula>
+          <Pilula categoria="dicionario">
+            {{ palavrasDescobertas.length }} / {{ palavrasFiltradas.length }}
+          </Pilula>
         </template>
         <div class="palavras">
           <Pilula
             :categoria="!!p.primeiraDescoberta ? p.categoria : 'desconhecida'"
-            v-for="p in palavras"
+            @click="palavraSelecionada = !!p.primeiraDescoberta ? p : null"
+            v-for="p in palavrasFiltradas"
             :key="p.id"
           >
             <span v-if="!!p.primeiraDescoberta" class="verbete">
@@ -121,7 +146,7 @@ function selecionarLetra(valor) {
         </div>
       </Card>
     </div>
-    <DicionarioVerbete />
+    <DicionarioVerbete v-model="palavraSelecionada" />
   </div>
 </template>
 

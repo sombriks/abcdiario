@@ -1,3 +1,42 @@
+<script setup>
+import { defineModel } from 'vue'
+import FundoDialogo from '../elements/FundoDialogo.vue'
+import Card from '../elements/Card.vue'
+import Pilula from '../elements/Pilula.vue'
+import Botao from '../elements/Botao.vue'
+import Icone from '../elements/Icone.vue'
+
+const palavra = defineModel({ type: Object })
+</script>
 <template>
-  <h1>DetalheDaPalavra</h1>
+  <FundoDialogo :visivel="!!palavra">
+    <Card>
+      <template #title>
+        <Pilula :categoria="palavra?.categoria">
+          x {{ palavra?.quantasDescobertas }}
+        </Pilula>
+      </template>
+      <div class="definicao">
+        <h1>{{ palavra?.verbete }}</h1>
+        <p>
+          <i>{{ palavra?.silabas?.join(' - ') }}</i>
+        </p>
+        <p>{{ palavra.descricao }}</p>
+        <p>
+          <i>{{ palavra.exemplo }}</i>
+        </p>
+        <Botao @click="palavra = null">
+          <Icone categoria="confirmar" />
+        </Botao>
+      </div>
+    </Card>
+  </FundoDialogo>
 </template>
+<style scoped>
+.definicao {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+</style>

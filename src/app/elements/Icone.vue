@@ -43,6 +43,10 @@ const cat = computed(() => {
       return '\u25B7'
     case 'avancar':
       return '\u2192'
+    case 'confirmar':
+      return '\u2713'
+    case 'cancelar':
+      return '\u2715'
     case 'voltar':
       return '\u2190'
     case 'recarregar':

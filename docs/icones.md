@@ -19,5 +19,7 @@
 | paleta de cores | 🎨︎      | Seleção de temas         | `&#x1F3A8;&#xFE0E;` | `\u{1F3A8}\uFE0E`       |
 | iniciar         | ▷       | Iniciar                  | `&#x25B7;`          | `\u25B7`                |
 | avançar         | →       | Avançar                  | `&#x2192;`          | `\u2192`                |
+| confirmar       | ✓       | Confirmar                | `&#x2713;`          | `\u2713`                |
+| cancelar        | ✕       | Cancelar                 | `&#x2715;`          | `\u2715`                |
 | tentar novamente | ↻       | Repetir tentativa        | `&#x21BB;`          | `\u21BB`                |
 | voltar          | ←       | Voltar                   | `&#x2190;`          | `\u2190`                |

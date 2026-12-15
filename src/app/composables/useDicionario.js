@@ -21,6 +21,28 @@ const palavras = ref([
     exemplo: 'Amor é o fogo que arde sem se ver',
     quantasDescobertas: 0,
   },
+  {
+    id: 3,
+    verbete: 'dizer',
+    categoria: 'verbo',
+    silabas: ['di', 'zer'],
+    descricao: 'falar, afirmar, comunicar algo',
+    exemplo: 'Como vovó já dizia',
+    primeiraDescoberta: '2026-12-15',
+    ultimaDescoberta: '2026-12-15',
+    quantasDescobertas: 1,
+  },
+  {
+    id: 4,
+    verbete: 'feliz',
+    categoria: 'adjetivo',
+    silabas: ['fe', 'liz'],
+    descricao: 'estado de alegria, satisfação',
+    exemplo: 'Um dia feliz às vezes é muito raro',
+    primeiraDescoberta: '2026-12-15',
+    ultimaDescoberta: '2026-12-15',
+    quantasDescobertas: 2,
+  },
 ])
 
 export function useDicionario() {
