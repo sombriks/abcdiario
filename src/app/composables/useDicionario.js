@@ -1,5 +1,19 @@
 import { ref } from 'vue'
 
+/**
+ * @typedef {Object} Palavra
+ * @property {number} id
+ * @property {string} verbete
+ * @property {string} categoria
+ * @property {string[]} silabas
+ * @property {string} descricao
+ * @property {string} exemplo
+ * @property {string} [primeiraDescoberta]
+ * @property {string} [ultimaDescoberta]
+ * @property {number} quantasDescobertas
+ */
+
+/** @type {import('vue').Ref<Palavra[]>} */
 const palavras = ref([
   {
     id: 1,

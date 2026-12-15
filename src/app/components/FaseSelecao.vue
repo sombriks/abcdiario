@@ -1,17 +1,26 @@
 <script setup>
-import FaseDesbloqueio from './FaseDesbloqueio.vue'
+import { ref } from 'vue'
 import Card from '../elements/Card.vue'
-import Fase from '../controls/Fase.vue'
 import Pilula from '../elements/Pilula.vue'
+import Fase from '../controls/Fase.vue'
+import FaseDesbloqueio from './FaseDesbloqueio.vue'
 import { useActiveStage } from '../composables/useActiveStage.js'
 import { useActiveComponent } from '../composables/useActiveComponent.js'
+
+const faseBloqueada = ref(null)
 
 const { composicaoAtual } = useActiveComponent()
 const { stages, current } = useActiveStage()
 
-function preparaJogo(fase) {
-  current.value = fase
-  composicaoAtual.value = 'Jogo'
+/** @typedef {import('../composables/useActiveStage.js').Fase} Fase */
+/** @param {Fase} fase */
+function preparaFase(fase) {
+  if (!fase.liberada) {
+    faseBloqueada.value = fase
+  } else {
+    current.value = fase
+    composicaoAtual.value = 'Jogo'
+  }
 }
 </script>
 
@@ -26,11 +35,11 @@ function preparaJogo(fase) {
           :fase="stg"
           :key="stg.id"
           v-for="stg in stages"
-          @selecionada="preparaJogo"
+          @selecionada="preparaFase"
         />
       </div>
     </Card>
-    <FaseDesbloqueio />
+    <FaseDesbloqueio v-model="faseBloqueada" />
   </div>
 </template>
 

@@ -1,10 +1,10 @@
 <script setup>
-import { computed, defineProps, defineEmits } from 'vue'
+import { computed, defineEmits, defineProps } from 'vue'
 import Card from '../elements/Card.vue'
 import Icone from '../elements/Icone.vue'
-import { useActiveComponent } from '../composables/useActiveComponent.js'
-import { useActiveStage } from '../composables/useActiveStage.js'
 
+/** @typedef {import('../composables/useActiveStage.js').Fase} Fase */
+/** @type {{fase:Fase}} */
 const props = defineProps({
   fase: {
     required: true,
@@ -14,16 +14,19 @@ const props = defineProps({
 
 defineEmits(['selecionada'])
 
-// TODO isso aqui e as coisas das categorias talvez possam ser consolidadas num composable
 const coresPorCategoria = {
   substantivo: 'var(--substantive)',
   verbo: 'var(--verb)',
   adjetivo: 'var(--adjective)',
   adverbio: 'var(--adverb)',
   palavra: 'var(--any-word)',
+  desconhecida: 'var*(--unknown)',
 }
 
-const cor = computed(() => {
+const background = computed(() => {
+  if (!props.fase.liberada) {
+    return coresPorCategoria.desconhecida
+  }
   const cores =
     props.fase?.missoes?.map((missao) => {
       return coresPorCategoria[missao.categoria]
@@ -35,17 +38,20 @@ const cor = computed(() => {
   if (cores.length === 1) {
     cores.push(cores[0])
   }
-
   return `linear-gradient(80deg, ${cores.join(', ')})`
 })
 </script>
+
 <template>
-  <Card @click="$emit('selecionada', props.fase)" :background="cor">
+  <Card @click="$emit('selecionada', props.fase)" :background>
     <div class="miolo">
       <div>
-        <h1>{{ props.fase.id }}</h1>
+        <h1>
+          <span v-if="props.fase.liberada">{{ props.fase.id }}</span>
+          <Icone v-else categoria="desbloqueio" />
+        </h1>
       </div>
-      <div>
+      <div v-if="props.fase.liberada">
         <div v-for="c in props.fase.missoes" :key="c.categoria">
           <Icone :categoria="c.categoria" />
         </div>
@@ -53,6 +59,7 @@ const cor = computed(() => {
     </div>
   </Card>
 </template>
+
 <style scoped>
 div {
   display: flex;

@@ -6,6 +6,8 @@ import Pilula from '../elements/Pilula.vue'
 import Botao from '../elements/Botao.vue'
 import Icone from '../elements/Icone.vue'
 
+/** @typedef {import('../composables/useDicionario.js').Palavra} Palavra */
+/** @type {import('vue').Ref<Palavra | null | undefined>} */
 const palavra = defineModel({ type: Object })
 </script>
 <template>
@@ -38,5 +40,6 @@ const palavra = defineModel({ type: Object })
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  padding: 1rem;
 }
 </style>

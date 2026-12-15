@@ -4,7 +4,7 @@
   --bg-card: color-mix(in srgb, var(--bg) 70%, white);
   --shadow-card: 0.3rem 0.3rem 0.4rem
     color-mix(in srgb, var(--fg) 35%, transparent);
-  /* categorias básicas*/
+  /* categorias básicas */
   --unknown: color-mix(in srgb, #dab7c0 80%, var(--bg) 20%);
   --any-word: color-mix(in srgb, #ffe8aa 80%, var(--bg) 20%);
   --substantive: color-mix(in srgb, #bdccf3 80%, var(--bg) 20%);

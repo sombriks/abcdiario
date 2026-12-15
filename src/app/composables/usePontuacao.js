@@ -6,6 +6,7 @@ const saldos = reactive({
   adjetivo: 16,
   adverbio: 4,
 })
+
 const incomum = ref(0)
 
 const total = computed(() => {
@@ -26,11 +27,18 @@ const placar = computed(() => {
   }
 })
 
+function debitar(custos) {
+  custos.forEach((custo) => {
+    saldos[custo.categoria] -= custo.quantidade
+  })
+}
+
 export function usePontuacao() {
   return {
     saldos,
     incomum,
     total,
     placar,
+    debitar,
   }
 }

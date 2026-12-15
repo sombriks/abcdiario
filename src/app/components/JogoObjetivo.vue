@@ -46,6 +46,7 @@ div {
 .corpo {
   flex-direction: column;
   min-width: min(80vw, 15rem);
+  padding: 1rem;
 }
 
 .objetivos {
