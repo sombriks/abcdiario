@@ -5,7 +5,7 @@ import FaseSelecao from './components/FaseSelecao.vue'
 import Jogo from './components/Jogo.vue'
 import Dicionario from './components/Dicionario.vue'
 import Configuracoes from './components/Configuracoes.vue'
-import { useActiveComponent } from './composables/useActiveComponent.js'
+import { useComponente } from './composables/useComponente.js'
 
 const composicoes = {
   Abertura,
@@ -15,7 +15,7 @@ const composicoes = {
   Configuracoes,
 }
 
-const { composicaoAtual } = useActiveComponent()
+const { composicaoAtual } = useComponente()
 </script>
 
 <template>

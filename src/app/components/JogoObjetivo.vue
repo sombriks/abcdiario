@@ -5,11 +5,11 @@ import Icone from '../elements/Icone.vue'
 import Botao from '../elements/Botao.vue'
 import FundoDialogo from '../elements/FundoDialogo.vue'
 import Pilula from '../elements/Pilula.vue'
-import { useActiveStage } from '../composables/useActiveStage.js'
+import { useFase } from '../composables/useFase.js'
 
 const visivel = defineModel('pausado', { type: Boolean, required: true })
 
-const { current } = useActiveStage()
+const { current } = useFase()
 </script>
 
 <template>

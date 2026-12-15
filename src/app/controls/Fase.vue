@@ -3,7 +3,7 @@ import { computed, defineEmits, defineProps } from 'vue'
 import Card from '../elements/Card.vue'
 import Icone from '../elements/Icone.vue'
 
-/** @typedef {import('../composables/useActiveStage.js').Fase} Fase */
+/** @typedef {import('../composables/useFase.js').Fase} Fase */
 /** @type {{fase:Fase}} */
 const props = defineProps({
   fase: {

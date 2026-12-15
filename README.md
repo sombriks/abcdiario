@@ -22,11 +22,12 @@ Palavras-cruzadas diárias.
 ## Configuração inicial
 
 ```bash
-nvm useActiveComponent.js
+nvm use
 echo "{}" > package.json
 npm pkg set type=module
 npm pkg set private=true
 npm pkg set name=abcdiario
+npm pkg set 'engines.node=>=26.0.0'
 npm i vue
 npm i -D vite @vitejs/plugin-vue
 npm i -D prettier

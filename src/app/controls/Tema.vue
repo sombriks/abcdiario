@@ -1,12 +1,12 @@
 <script setup>
 import { computed, defineProps } from 'vue'
 import Card from '../elements/Card.vue'
-import { useActiveTheme } from '../composables/useActiveTheme.js'
+import { useTema } from '../composables/useTema.js'
 import Letra from './Letra.vue'
 import Pilula from '../elements/Pilula.vue'
 import Icone from '../elements/Icone.vue'
 
-const { atual } = useActiveTheme()
+const { atual } = useTema()
 
 const props = defineProps({ tema: String })
 const selecionado = computed(() => props.tema === atual.value)

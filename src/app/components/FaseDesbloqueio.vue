@@ -7,7 +7,7 @@ import Botao from '../elements/Botao.vue'
 import Icone from '../elements/Icone.vue'
 import { usePontuacao } from '../composables/usePontuacao.js'
 
-/** @typedef {import('../composables/useActiveStage.js').Fase} Fase */
+/** @typedef {import('../composables/useFase.js').Fase} Fase */
 /** @type {import('vue').Ref<Fase | null | undefined>} */
 const faseBloqueada = defineModel({ type: Object })
 

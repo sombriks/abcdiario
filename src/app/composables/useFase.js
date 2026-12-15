@@ -93,6 +93,6 @@ const stages = ref([
 
 const current = ref(null)
 
-export function useActiveStage() {
+export function useFase() {
   return { stages, current }
 }

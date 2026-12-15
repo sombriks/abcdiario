@@ -19,6 +19,6 @@ const atual = computed({
   },
 })
 
-export function useActiveTheme() {
+export function useTema() {
   return { atual }
 }

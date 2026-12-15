@@ -2,6 +2,6 @@ import { ref } from 'vue'
 
 const composicaoAtual = ref('Abertura')
 
-export function useActiveComponent() {
+export function useComponente() {
   return { composicaoAtual }
 }

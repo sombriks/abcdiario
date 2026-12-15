@@ -2,22 +2,25 @@
   "type": "module",
   "private": "true",
   "name": "abcdiario",
+  "engines": {
+    "node": ">=26.0.0"
+  },
   "dependencies": {
     "vue": "^3.5.47"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
-    "prettier": "^3.10.2",
-    "vite": "^8.4.2"
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "semi": false
   },
   "scripts": {
     "dev": "vite --config src/config/vite.config.js",
     "build": "vite build --config src/config/vite.config.js",
     "preview": "vite preview --config src/config/vite.config.js",
     "format": "prettier --write src"
-  },
-  "prettier": {
-    "singleQuote": true,
-    "semi": false
   }
 }

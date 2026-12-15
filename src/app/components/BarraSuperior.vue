@@ -3,9 +3,9 @@ import BotaoVoltar from '../controls/BotaoVoltar.vue'
 import BotaoSom from '../controls/BotaoSom.vue'
 import BotaoDicionario from '../controls/BotaoDicionario.vue'
 import BotaoConfiguracao from '../controls/BotaoConfiguracao.vue'
-import { useActiveComponent } from '../composables/useActiveComponent.js'
+import { useComponente } from '../composables/useComponente.js'
 
-const { composicaoAtual } = useActiveComponent()
+const { composicaoAtual } = useComponente()
 </script>
 <template>
   <div class="barra" :class="{ 'tem-voltar': composicaoAtual !== 'Abertura' }">

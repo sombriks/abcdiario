@@ -1,10 +1,10 @@
 <script setup>
 import Botao from '../elements/Botao.vue'
-import { useActiveComponent } from '../composables/useActiveComponent.js'
+import { useComponente } from '../composables/useComponente.js'
 import { computed } from 'vue'
 import Icone from '../elements/Icone.vue'
 
-const { composicaoAtual } = useActiveComponent()
+const { composicaoAtual } = useComponente()
 const retorno = computed(() =>
   composicaoAtual.value === 'FaseSelecao' ? 'Abertura' : 'FaseSelecao',
 )

@@ -27,6 +27,8 @@ const placar = computed(() => {
   }
 })
 
+/** @typedef {import('./useFase.js').Custo} Custo */
+/** @param {Custo[]} custos */
 function debitar(custos) {
   custos.forEach((custo) => {
     saldos[custo.categoria] -= custo.quantidade

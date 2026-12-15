@@ -4,11 +4,11 @@ import JogoObjetivo from './JogoObjetivo.vue'
 import JogoResultado from './JogoResultado.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
-import { useActiveStage } from '../composables/useActiveStage.js'
+import { useFase } from '../composables/useFase.js'
 
 const pausado = ref(true)
 
-const { current } = useActiveStage()
+const { current } = useFase()
 </script>
 
 <template>
