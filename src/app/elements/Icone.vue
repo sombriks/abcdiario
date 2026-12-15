@@ -47,6 +47,8 @@ const cat = computed(() => {
       return '\u2190'
     case 'recarregar':
       return '\u21BB'
+    case 'busca':
+      return '\u{1F50D}\uFE0E'
     case 'nenhuma':
       return ''
     default: // desconhecido
