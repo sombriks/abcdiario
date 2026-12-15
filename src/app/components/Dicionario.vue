@@ -1,5 +1,5 @@
 <script setup>
-import { computed, reactive, ref } from 'vue'
+import { reactive, ref } from 'vue'
 import DivElastica from '../elements/DivElastica.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
@@ -7,9 +7,33 @@ import Letra from '../controls/Letra.vue'
 import DicionarioVerbete from './DicionarioVerbete.vue'
 import { usePontuacao } from '../composables/usePontuacao.js'
 import { useDicionario } from '../composables/useDicionario.js'
+import Icone from '../elements/Icone.vue'
 
-const { placar } = usePontuacao()
-const { palavras } = useDicionario()
+const letras = [
+  'A',
+  'B',
+  'C',
+  'D',
+  'E',
+  'F',
+  'G',
+  'H',
+  'I',
+  'J',
+  'L',
+  'M',
+  'N',
+  'O',
+  'P',
+  'Q',
+  'R',
+  'S',
+  'T',
+  'U',
+  'V',
+  'X',
+  'Z',
+]
 
 const modo = ref('busca') // categoria, alfabeto
 
@@ -18,94 +42,83 @@ const filtro = reactive({
   letra: null,
 })
 
-const filtroCategoria = computed({
-  get: () => filtro.categoria,
-  set: (v) => {
-    filtro.categoria = v !== filtro.categoria ? v : null
-    modo.value = 'busca'
-  },
-})
+const { placar } = usePontuacao()
+const { palavras } = useDicionario()
 
-const filtroLetra = computed({
-  get: () => filtro.letra,
-  set: (v) => {
-    filtro.letra = v !== filtro.letra ? v : null
-    modo.value = 'busca'
-  },
-})
+function selecionarCategoria(valor) {
+  filtro.categoria = valor !== filtro.categoria ? valor : null
+  modo.value = 'busca'
+}
+
+function selecionarLetra(valor) {
+  filtro.letra = valor !== filtro.letra ? valor : null
+  modo.value = 'busca'
+}
 </script>
 
 <template>
   <div class="corpo">
     <DivElastica>
-      <div class="busca" v-if="modo === 'busca'" @click="modo = 'categoria'">
-        <Pilula categoria="busca" />
+      <div v-if="modo === 'busca'" class="busca">
+        <Pilula categoria="busca" @click="modo = 'categoria'">
+          <Icone v-if="filtro.categoria" :categoria="filtro.categoria" />
+          <span>|</span>
+          <span v-if="filtro.letra">{{ filtro.letra }}</span>
+        </Pilula>
       </div>
       <Card v-else-if="modo === 'categoria'">
         <template #title>
           <Pilula @click="modo = 'alfabeto'"> A - Z </Pilula>
         </template>
         <div class="categorias">
-          <Pilula categoria="palavra" @click="filtroCategoria = null">
-            x {{ placar.total }}</Pilula
-          >
           <Pilula
-            categoria="substantivo"
-            @click="filtroCategoria = 'substantivo'"
+            v-for="(valor, categoria) in placar"
+            :key="categoria"
+            :categoria="categoria"
+            @click="selecionarCategoria(categoria)"
           >
-            x {{ placar.substantivo }}
-          </Pilula>
-          <Pilula categoria="verbo" @click="filtroCategoria = 'verbo'">
-            x {{ placar.verbo }}
-          </Pilula>
-          <Pilula categoria="adjetivo" @click="filtroCategoria = 'adjetivo'">
-            x {{ placar.adjetivo }}
-          </Pilula>
-          <Pilula categoria="adverbio" @click="filtroCategoria = 'adverbio'">
-            x {{ placar.adverbio }}
-          </Pilula>
-          <Pilula categoria="incomum" @click="filtroCategoria = 'incomum'">
-            x {{ placar.incomum }}
+            x {{ valor }}
           </Pilula>
         </div>
       </Card>
       <Card v-else>
         <template #title>
-          <Pilula @click="modo = 'busca'"> &#x25A3; - &#x26A1;&#xFE0E; </Pilula>
+          <Pilula @click="modo = 'categoria'">
+            &#x25A3; - &#x26A1;&#xFE0E;
+          </Pilula>
         </template>
         <div class="letras">
-          <Letra valor="A" />
-          <Letra valor="B" />
-          <Letra valor="C" />
-          <Letra valor="D" />
-          <Letra valor="E" />
-          <Letra valor="F" />
-          <Letra valor="G" />
-          <Letra valor="H" />
-          <Letra valor="I" />
-          <Letra valor="J" />
-          <Letra valor="L" />
-          <Letra valor="M" />
-          <Letra valor="N" />
-          <Letra valor="O" />
-          <Letra valor="P" />
-          <Letra valor="Q" />
-          <Letra valor="R" />
-          <Letra valor="S" />
-          <Letra valor="T" />
-          <Letra valor="U" />
-          <Letra valor="V" />
-          <Letra valor="X" />
-          <Letra valor="Z" />
+          <Letra
+            @click="selecionarLetra(letra)"
+            v-for="letra in letras"
+            :valor="letra"
+            :key="letra"
+          />
         </div>
       </Card>
     </DivElastica>
     <div>
       <Card>
         <template #title>
-          <Pilula categoria="dicionario">0 / 0</Pilula>
+          <Pilula categoria="dicionario">0 / {{ palavras.length }}</Pilula>
         </template>
-        {{ filtro }}
+        <div class="palavras">
+          <Pilula
+            :categoria="!!p.primeiraDescoberta ? p.categoria : 'desconhecida'"
+            v-for="p in palavras"
+            :key="p.id"
+          >
+            <span v-if="!!p.primeiraDescoberta" class="verbete">
+              {{ p.verbete }}
+            </span>
+            <Icone v-else categoria="desbloqueio" />
+            <template #detalhe>
+              <Pilula>
+                {{ p.quantasDescobertas }}
+              </Pilula>
+            </template>
+          </Pilula>
+        </div>
       </Card>
     </div>
     <DicionarioVerbete />
@@ -137,5 +150,16 @@ const filtroLetra = computed({
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 0.5rem;
+}
+
+.palavras {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.verbete {
+  font-weight: bold;
+  font-size: 1.3rem;
 }
 </style>

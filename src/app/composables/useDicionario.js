@@ -12,6 +12,15 @@ const palavras = ref([
     ultimaDescoberta: '2026-12-14',
     quantasDescobertas: 4,
   },
+  {
+    id: 2,
+    verbete: 'fogo',
+    categoria: 'substantivo',
+    silabas: ['fo', 'go'],
+    descricao: 'chama, luz que queima',
+    exemplo: 'Amor é o fogo que arde sem se ver',
+    quantasDescobertas: 0,
+  },
 ])
 
 export function useDicionario() {

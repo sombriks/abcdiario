@@ -17,12 +17,12 @@ const total = computed(() => {
 
 const placar = computed(() => {
   return {
-    total: total.value,
-    incomum: incomum.value,
+    palavra: total.value,
     substantivo: saldos.substantivo,
     verbo: saldos.verbo,
     adjetivo: saldos.adjetivo,
     adverbio: saldos.adverbio,
+    incomum: incomum.value,
   }
 })
 

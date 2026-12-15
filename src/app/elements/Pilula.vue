@@ -44,7 +44,7 @@ const cor = computed(() => {
 .pilula {
   display: flex;
   justify-content: space-between;
-  align-content: center;
+  align-items: center;
   gap: 0.5rem;
   padding: 0.4rem 0.9rem 0.4rem 0.9rem;
   box-shadow: var(--shadow-card);
