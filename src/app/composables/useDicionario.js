@@ -25,10 +25,42 @@ const palavras = ref(palavrasSalvas)
 const url = ref(`${import.meta.env.BASE_URL}palavras.json`)
 const { resultado } = useFetch(url)
 
+function reconciliarPalavras(locais, recebidas) {
+  const progresso = [
+    'primeiraDescoberta',
+    'ultimaDescoberta',
+    'quantasDescobertas',
+  ]
+  const indices = new Map()
+  const reconciliadas = locais.map((palavra, indice) => {
+    if (palavra.id != null) indices.set(palavra.id, indice)
+    return { ...palavra }
+  })
+
+  for (const recebida of recebidas) {
+    const indice = indices.get(recebida.id)
+    if (indice === undefined) {
+      if (recebida.id != null) indices.set(recebida.id, reconciliadas.length)
+      reconciliadas.push({ ...recebida })
+      continue
+    }
+
+    const existente = reconciliadas[indice]
+    reconciliadas[indice] = { ...existente, ...recebida }
+    for (const atributo of progresso) {
+      if (Object.hasOwn(existente, atributo)) {
+        reconciliadas[indice][atributo] = existente[atributo]
+      }
+    }
+  }
+
+  return reconciliadas
+}
+
 watch(resultado, () => {
-  // fazer reconciliação, valores já salvos tem informações adicionais que
-  // não devem ser perdidas
-  palavras.value = resultado.value
+  if (!Array.isArray(resultado.value)) return
+  palavras.value = reconciliarPalavras(palavras.value, resultado.value)
+  localStorage.setItem(chave, JSON.stringify(palavras.value))
 })
 
 /**
