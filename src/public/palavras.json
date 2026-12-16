@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "incomum": false,
+    "verbete": "casa",
+    "formasAlternativas": ["casas"],
+    "categoria": "substantivo",
+    "silabas": ["ca", "sa"],
+    "descricao": "lugar onde moramos",
+    "exemplo": "Eu sou minha própria casa."
+  },
+  {
+    "id": 2,
+    "verbete": "fogo",
+    "formasAlternativas": ["fogos"],
+    "categoria": "substantivo",
+    "silabas": ["fo", "go"],
+    "descricao": "chama, luz que queima",
+    "exemplo": "Amor é um fogo que arde sem se ver"
+  },
+  {
+    "id": 3,
+    "verbete": "dizer",
+    "categoria": "verbo",
+    "silabas": ["di", "zer"],
+    "descricao": "falar, afirmar, comunicar algo",
+    "exemplo": "Como vovó já dizia",
+    "primeiraDescoberta": "2026-12-15",
+    "ultimaDescoberta": "2026-12-15",
+    "quantasDescobertas": 1
+  },
+  {
+    "id": 4,
+    "verbete": "feliz",
+    "formasAlternativas": ["felizes"],
+    "categoria": "adjetivo",
+    "silabas": ["fe", "liz"],
+    "descricao": "estado de alegria, satisfação",
+    "exemplo": "Um dia feliz às vezes é muito raro",
+    "primeiraDescoberta": "2026-12-15",
+    "ultimaDescoberta": "2026-12-15",
+    "quantasDescobertas": 2
+  },
+  {
+    "id": 5,
+    "incomum": true,
+    "verbete": "milagreiro",
+    "formasAlternativas": ["milagreiros"],
+    "categoria": "substantivo",
+    "silabas": ["mi", "la", "grei", "ro"],
+    "descricao": "aquele cujo trabalho é fazer milagres",
+    "exemplo": "O milagreiro esculpe santos para evitar que o rancor suas ervas espalhe",
+    "primeiraDescoberta": "2026-12-15",
+    "ultimaDescoberta": "2026-12-15",
+    "quantasDescobertas": 1
+  }
+]

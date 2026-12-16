@@ -146,7 +146,7 @@ function selecionarLetra(valor) {
             <Icone v-else categoria="desbloqueio" />
             <template #detalhe>
               <Pilula>
-                {{ p.quantasDescobertas }}
+                {{ p.quantasDescobertas ?? 0 }}
               </Pilula>
             </template>
           </Pilula>
