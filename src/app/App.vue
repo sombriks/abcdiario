@@ -37,7 +37,7 @@ const { composicaoAtual } = useComponente()
 }
 
 .conteudo {
-  width: min(95vw, 27rem);
+  width: var(--largura);
 }
 
 .composicao-enter-active,

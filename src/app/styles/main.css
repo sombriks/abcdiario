@@ -5,6 +5,8 @@
 @import './main-night.css';
 
 :root {
+  --largura: min(95vw, 27rem);
+
   font-family: 'Courier Prime', 'Roboto Mono', Courier, monospace;
   overflow-x: hidden;
   margin: 0;

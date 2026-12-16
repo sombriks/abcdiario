@@ -128,7 +128,13 @@ function selecionarLetra(valor) {
         </template>
         <div class="palavras">
           <Pilula
-            :categoria="!!p.primeiraDescoberta ? p.categoria : 'desconhecida'"
+            :categoria="
+              !!p.primeiraDescoberta
+                ? !p.incomum
+                  ? p.categoria
+                  : 'incomum'
+                : 'desconhecida'
+            "
             @click="palavraSelecionada = !!p.primeiraDescoberta ? p : null"
             v-for="p in palavrasFiltradas"
             :key="p.id"

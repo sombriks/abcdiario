@@ -4,7 +4,9 @@ import { ref } from 'vue'
  * @typedef {Object} Palavra
  * @property {number} id
  * @property {string} verbete
+ * @property {string[]} [formasAlternativas]
  * @property {string} categoria
+ * @property {boolean} [incomum]
  * @property {string[]} silabas
  * @property {string} descricao
  * @property {string} exemplo
@@ -18,6 +20,7 @@ const palavras = ref([
   {
     id: 1,
     verbete: 'casa',
+    formasAlternativas: ['casas'],
     categoria: 'substantivo',
     silabas: ['ca', 'sa'],
     descricao: 'lugar onde moramos',
@@ -29,6 +32,7 @@ const palavras = ref([
   {
     id: 2,
     verbete: 'fogo',
+    formasAlternativas: ['fogos'],
     categoria: 'substantivo',
     silabas: ['fo', 'go'],
     descricao: 'chama, luz que queima',
@@ -49,6 +53,7 @@ const palavras = ref([
   {
     id: 4,
     verbete: 'feliz',
+    formasAlternativas: ['felizes'],
     categoria: 'adjetivo',
     silabas: ['fe', 'liz'],
     descricao: 'estado de alegria, satisfação',
@@ -57,8 +62,33 @@ const palavras = ref([
     ultimaDescoberta: '2026-12-15',
     quantasDescobertas: 2,
   },
+  {
+    id: 5,
+    incomum: true,
+    verbete: 'milagreiro',
+    formasAlternativas: ['milagreiros'],
+    categoria: 'substantivo',
+    silabas: ['mi', 'la', 'grei', 'ro'],
+    descricao: 'aquele cujo trabalho é fazer milagres',
+    exemplo:
+      'O milagreiro esculpe santos para evitar que o rancor suas ervas espalhe',
+    primeiraDescoberta: '2026-12-15',
+    ultimaDescoberta: '2026-12-15',
+    quantasDescobertas: 1,
+  },
 ])
 
+/**
+ * @param {string} palavra
+ * @returns {boolean}
+ */
+function palavraValida(palavra) {
+  return palavras.value.some(
+    (item) =>
+      item.verbete === palavra || item.formasAlternativas?.includes(palavra),
+  )
+}
+
 export function useDicionario() {
-  return { palavras }
+  return { palavras, palavraValida }
 }

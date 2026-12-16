@@ -45,4 +45,4 @@ npm pkg set 'scripts.format=prettier --write src'
 npm run dev
 ```
 
-## Motas
+## Notas

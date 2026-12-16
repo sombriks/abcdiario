@@ -8,10 +8,12 @@ const props = defineProps({
   errada: Boolean,
 })
 
-// TODO vamos precisar tratar a acentuação
 const letra = computed(() => props.valor?.toUpperCase())
 
-const cor = computed(() => `--${letra.value}`)
+const cor = computed(() => {
+  const base = letra.value?.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  return `--${base}`
+})
 </script>
 <template>
   <button type="button" :style="`background-color:var(${cor})`">

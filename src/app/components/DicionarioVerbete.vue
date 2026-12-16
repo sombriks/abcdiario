@@ -14,7 +14,7 @@ const palavra = defineModel({ type: Object })
   <FundoDialogo :visivel="!!palavra">
     <Card>
       <template #title>
-        <Pilula :categoria="palavra?.categoria">
+        <Pilula :categoria="palavra?.incomum ? 'incomum' : palavra?.categoria">
           x {{ palavra?.quantasDescobertas }}
         </Pilula>
       </template>
@@ -41,5 +41,6 @@ const palavra = defineModel({ type: Object })
   justify-content: center;
   align-items: center;
   padding: 1rem;
+  max-width: calc(var(--largura) - 5vw);
 }
 </style>
