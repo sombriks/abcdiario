@@ -17,7 +17,7 @@ import { useFetch } from './useFetch.js'
  */
 
 const chave = 'abcdiario:palavras'
-const palavrasSalvas = JSON.parse(localStorage.getItem(chave) ?? '[]') || []
+const palavrasSalvas = JSON.parse(localStorage.getItem(chave) ?? '[]') ?? []
 
 /** @type {import('vue').Ref<Palavra[]>} */
 const palavras = ref(palavrasSalvas)
