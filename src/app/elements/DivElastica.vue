@@ -29,11 +29,11 @@ onBeforeUnmount(() => observadorFiltro?.disconnect())
 
 <template>
   <div
-    class="espaco espaco-filtro"
     ref="espacoFiltro"
     :style="{ height: `${alturaFiltro}px` }"
+    class="espaco espaco-filtro"
   >
-    <Transition name="filtro" mode="out-in" @enter="observarFiltro">
+    <Transition mode="out-in" name="filtro" @enter="observarFiltro">
       <slot />
     </Transition>
   </div>

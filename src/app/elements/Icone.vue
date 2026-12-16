@@ -2,10 +2,10 @@
 import { computed, defineProps } from 'vue'
 
 const props = defineProps({
-  categoria: { type: String, default: 'desconhecido' },
+  categoria: { type: String, default: 'desconhecida' },
 })
 
-const cat = computed(() => {
+const glifo = computed(() => {
   switch (props.categoria) {
     case 'palavra': // estrela
       return '\u2606'
@@ -55,14 +55,14 @@ const cat = computed(() => {
       return '\u{1F50D}\uFE0E'
     case 'nenhuma':
       return ''
-    default: // desconhecido
+    default: // desconhecida
       return '?'
   }
 })
 </script>
 
 <template>
-  <span>{{ cat }}</span>
+  <span>{{ glifo }}</span>
 </template>
 
 <!--<style scoped></style>-->

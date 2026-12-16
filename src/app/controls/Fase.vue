@@ -2,6 +2,7 @@
 import { computed, defineEmits, defineProps } from 'vue'
 import Card from '../elements/Card.vue'
 import Icone from '../elements/Icone.vue'
+import { useCategoria } from '../composables/useCategoria.js'
 
 /** @typedef {import('../composables/useFase.js').Fase} Fase */
 /** @type {{fase:Fase}} */
@@ -14,22 +15,15 @@ const props = defineProps({
 
 defineEmits(['selecionada'])
 
-const coresPorCategoria = {
-  substantivo: 'var(--substantive)',
-  verbo: 'var(--verb)',
-  adjetivo: 'var(--adjective)',
-  adverbio: 'var(--adverb)',
-  palavra: 'var(--any-word)',
-  desconhecida: 'var*(--unknown)',
-}
+const { corCategoria } = useCategoria()
 
 const background = computed(() => {
   if (!props.fase.liberada) {
-    return coresPorCategoria.desconhecida
+    return `var(${corCategoria('desconhecida')})`
   }
   const cores =
     props.fase?.missoes?.map((missao) => {
-      return coresPorCategoria[missao.categoria]
+      return `var(${corCategoria(missao.categoria)})`
     }) ?? []
 
   if (cores.length === 0) {
@@ -43,7 +37,7 @@ const background = computed(() => {
 </script>
 
 <template>
-  <Card @click="$emit('selecionada', props.fase)" :background>
+  <Card :background @click="$emit('selecionada', props.fase)">
     <div class="miolo">
       <div>
         <h1>

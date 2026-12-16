@@ -12,6 +12,12 @@
   --adjective: color-mix(in srgb, #e4b8ea 80%, var(--bg) 20%);
   --adverb: color-mix(in srgb, #bcdfac 80%, var(--bg) 20%);
   --rare: color-mix(in srgb, #aee2e5 80%, var(--bg) 20%);
+  --game-start: color-mix(in srgb, #7cd98e 85%, var(--bg) 15%);
+  --try-again: color-mix(in srgb, #f7a964 85%, var(--bg) 15%);
+  --next-step: color-mix(in srgb, #7ebde8 85%, var(--bg) 15%);
+  --previous-step: color-mix(in srgb, #7ebde8 85%, var(--bg) 15%);
+  --ok: color-mix(in srgb, #a3e635 85%, var(--bg) 15%);
+  --cancel: color-mix(in srgb, #ed7b84 85%, var(--bg) 15%);
   /* alfabeto */
   --alphabet-tint: color-mix(in srgb, var(--bg) 25%, white 75%);
   --A: color-mix(in srgb, #ff0000 20%, var(--alphabet-tint) 80%);

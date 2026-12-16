@@ -7,9 +7,9 @@ const { composicaoAtual } = useComponente()
 </script>
 <template>
   <div class="abertura">
-    <div class="logo" role="img" aria-label="Logo do ABC Diário"></div>
+    <div aria-label="Logo do ABC Diário" class="logo" role="img"></div>
     <div class="acao">
-      <Botao @click="composicaoAtual = 'FaseSelecao'">
+      <Botao categoria="iniciar" @click="composicaoAtual = 'FaseSelecao'">
         <Icone categoria="iniciar" />
       </Botao>
     </div>

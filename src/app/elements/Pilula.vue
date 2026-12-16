@@ -1,34 +1,16 @@
 <script setup>
-import { computed, defineProps } from 'vue'
+import { defineProps, toRef } from 'vue'
 import Icone from './Icone.vue'
+import { useCategoria } from '../composables/useCategoria.js'
 
 const props = defineProps({
   categoria: String,
 })
 
-const cor = computed(() => {
-  switch (props.categoria) {
-    case 'palavra':
-      return '--any-word'
-    case 'substantivo':
-      return '--substantive'
-    case 'verbo':
-      return '--verb'
-    case 'adjetivo':
-      return '--adjective'
-    case 'adverbio':
-      return '--adverb'
-    case 'incomum':
-      return '--rare'
-    case 'desconhecida':
-      return '--unknown'
-    default:
-      return '--bg-card'
-  }
-})
+const { cor } = useCategoria(toRef(props, 'categoria'))
 </script>
 <template>
-  <button type="button" class="pilula" :style="`background-color:var(${cor})`">
+  <button :style="`background-color:var(${cor})`" class="pilula" type="button">
     <div v-if="!!props.categoria">
       <Icone :categoria="props.categoria" />
     </div>

@@ -48,7 +48,8 @@ const { palavras } = useDicionario()
 const palavrasFiltradas = computed(() => {
   return palavras.value
     .filter((p) => {
-      if (!filtro.categoria) return true
+      if (!filtro.categoria || (filtro.categoria === 'incomum' && p.incomum))
+        return true
       return filtro.categoria === p.categoria
     })
     .filter((p) => {
@@ -111,10 +112,10 @@ function selecionarLetra(valor) {
         </template>
         <div class="letras">
           <Letra
-            @click="selecionarLetra(letra)"
             v-for="letra in letras"
-            :valor="letra"
             :key="letra"
+            :valor="letra"
+            @click="selecionarLetra(letra)"
           />
         </div>
       </Card>
@@ -128,6 +129,8 @@ function selecionarLetra(valor) {
         </template>
         <div class="palavras">
           <Pilula
+            v-for="p in palavrasFiltradas"
+            :key="p.id"
             :categoria="
               !!p.primeiraDescoberta
                 ? !p.incomum
@@ -136,8 +139,6 @@ function selecionarLetra(valor) {
                 : 'desconhecida'
             "
             @click="palavraSelecionada = !!p.primeiraDescoberta ? p : null"
-            v-for="p in palavrasFiltradas"
-            :key="p.id"
           >
             <span v-if="!!p.primeiraDescoberta" class="verbete">
               {{ p.verbete }}

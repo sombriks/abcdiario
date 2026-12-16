@@ -16,7 +16,7 @@ const cor = computed(() => {
 })
 </script>
 <template>
-  <button type="button" :style="`background-color:var(${cor})`">
+  <button :style="`background-color:var(${cor})`" type="button">
     {{ letra }}
   </button>
 </template>

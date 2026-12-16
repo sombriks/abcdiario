@@ -36,10 +36,10 @@ function comprar() {
       </div>
       <hr />
       <div class="acao">
-        <Botao @click="faseBloqueada = null">
+        <Botao @click="faseBloqueada = null" categoria="cancelar">
           <Icone categoria="cancelar" />
         </Botao>
-        <Botao @click="comprar">
+        <Botao @click="comprar" categoria="confirmar">
           <Icone categoria="confirmar" />
         </Botao>
       </div>

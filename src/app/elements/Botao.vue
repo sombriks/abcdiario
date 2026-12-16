@@ -1,6 +1,15 @@
-<script setup></script>
+<script setup>
+import { defineProps, toRef } from 'vue'
+import { useCategoria } from '../composables/useCategoria.js'
+
+const props = defineProps({
+  categoria: String,
+})
+
+const { cor } = useCategoria(toRef(props, 'categoria'))
+</script>
 <template>
-  <button type="button">
+  <button :style="`background-color:var(${cor})`" type="button">
     <slot />
   </button>
 </template>

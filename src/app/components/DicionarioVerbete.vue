@@ -27,7 +27,7 @@ const palavra = defineModel({ type: Object })
         <p>
           <i>{{ palavra.exemplo }}</i>
         </p>
-        <Botao @click="palavra = null">
+        <Botao categoria="confirmar" @click="palavra = null">
           <Icone categoria="confirmar" />
         </Botao>
       </div>

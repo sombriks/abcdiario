@@ -22,7 +22,7 @@ const { composicaoAtual } = useComponente()
   <main class="app">
     <div class="conteudo">
       <BarraSuperior />
-      <Transition name="composicao" mode="out-in">
+      <Transition mode="out-in" name="composicao">
         <component :is="composicoes[composicaoAtual]" :key="composicaoAtual" />
       </Transition>
     </div>

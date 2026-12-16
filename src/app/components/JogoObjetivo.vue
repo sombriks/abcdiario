@@ -20,14 +20,14 @@ const { current } = useFase()
       </template>
       <div class="corpo">
         <div
-          class="objetivos"
           v-for="obj in current?.missoes"
           :key="obj.categoria"
+          class="objetivos"
         >
           <Pilula :categoria="obj.categoria">x {{ obj.quantidade }}</Pilula>
         </div>
         <div>
-          <Botao @click="visivel = false">
+          <Botao @click="visivel = false" categoria="iniciar">
             <Icone categoria="iniciar" />
           </Botao>
         </div>

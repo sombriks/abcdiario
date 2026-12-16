@@ -8,7 +8,7 @@ import { useComponente } from '../composables/useComponente.js'
 const { composicaoAtual } = useComponente()
 </script>
 <template>
-  <div class="barra" :class="{ 'tem-voltar': composicaoAtual !== 'Abertura' }">
+  <div :class="{ 'tem-voltar': composicaoAtual !== 'Abertura' }" class="barra">
     <div class="celula">
       <Transition name="voltar">
         <BotaoVoltar v-if="composicaoAtual !== 'Abertura'" />

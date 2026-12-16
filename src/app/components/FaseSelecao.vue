@@ -32,9 +32,9 @@ function preparaFase(fase) {
       </template>
       <div class="grade-fases">
         <Fase
-          :fase="stg"
-          :key="stg.id"
           v-for="stg in stages"
+          :key="stg.id"
+          :fase="stg"
           @selecionada="preparaFase"
         />
       </div>

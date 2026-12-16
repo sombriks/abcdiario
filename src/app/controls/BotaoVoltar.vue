@@ -10,7 +10,7 @@ const retorno = computed(() =>
 )
 </script>
 <template>
-  <Botao @click="composicaoAtual = retorno">
+  <Botao categoria="voltar" @click="composicaoAtual = retorno">
     <Icone categoria="voltar" />
   </Botao>
 </template>
