@@ -31,6 +31,7 @@ export function useFetch(req) {
       }
     } catch (e) {
       if (ativo) erro.value = e
+      console.error(e)
     } finally {
       if (ativo) carregando.value = false
     }

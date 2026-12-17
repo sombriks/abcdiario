@@ -1,11 +1,12 @@
-import { ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useFetch } from './useFetch.js'
 
 /**
  * @typedef {Object} Missao
  * @property {string} categoria
  * @property {number} quantidade
- * @property {boolean} completa
+ * @property {number} [obtido]
+ * @property {boolean} [completa]
  */
 
 /**
@@ -20,13 +21,14 @@ import { useFetch } from './useFetch.js'
  * @property {boolean} liberada
  * @property {Missao[]} missoes
  * @property {Custo[]} custos
+ * @property {string[]} letra
  */
 
 const chave = 'abcdiario:fases'
 const fasesSalvas = JSON.parse(localStorage.getItem(chave) ?? '[]') ?? []
 
 /** @type {import('vue').Ref<Fase[]|null|undefined>} */
-const stages = ref(fasesSalvas)
+const fases = ref(fasesSalvas)
 
 const [ano, mes, dia] = new Date().toJSON().split('T')[0].split('-')
 const url = ref(`${import.meta.env.BASE_URL}fases/${ano}/${mes}/${dia}.json`)
@@ -109,12 +111,31 @@ watch(resultado, () => {
     return
   }
 
-  stages.value = reconciliarFases(stages.value, recebida)
-  localStorage.setItem(chave, JSON.stringify(stages.value))
+  fases.value = reconciliarFases(fases.value, recebida)
+  localStorage.setItem(chave, JSON.stringify(fases.value))
 })
 
-const current = ref(null)
+const diarioFases = computed(() => {
+  if (!Array.isArray(fases.value)) return []
+
+  const ordenadas = [...fases.value]
+    .filter((fase) => fase?.id != null)
+    .sort((a, b) => b.id - a.id)
+
+  const grupos = new Map()
+  for (const fase of ordenadas) {
+    const idStr = String(fase.id)
+    const grupo = `${idStr.slice(0, 4)}/${idStr.slice(4, 6)}`
+    if (!grupos.has(grupo)) grupos.set(grupo, [])
+    grupos.get(grupo).push(fase)
+  }
+
+  return Array.from(grupos, ([anoMes, fases]) => ({ grupo: anoMes, fases }))
+})
+
+/** @type {import('vue').Ref<Fase|null|undefined>}  */
+const faseAtual = ref(null)
 
 export function useFase() {
-  return { stages, current }
+  return { diarioFases, fases, faseAtual }
 }

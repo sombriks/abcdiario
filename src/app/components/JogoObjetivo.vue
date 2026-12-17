@@ -9,18 +9,18 @@ import { useFase } from '../composables/useFase.js'
 
 const visivel = defineModel('pausado', { type: Boolean, required: true })
 
-const { current } = useFase()
+const { faseAtual } = useFase()
 </script>
 
 <template>
   <FundoDialogo :visivel>
     <Card>
       <template #title
-        ><Pilula categoria="objetivo">{{ current?.id }}</Pilula>
+        ><Pilula categoria="objetivo">{{ faseAtual?.id }}</Pilula>
       </template>
       <div class="corpo">
         <div
-          v-for="obj in current?.missoes"
+          v-for="obj in faseAtual?.missoes"
           :key="obj.categoria"
           class="objetivos"
         >

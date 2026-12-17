@@ -17,6 +17,8 @@ defineEmits(['selecionada'])
 
 const { corCategoria } = useCategoria()
 
+const dia = computed(() => String(props.fase?.id).slice(6, 8))
+
 const background = computed(() => {
   if (!props.fase.liberada) {
     return `var(${corCategoria('desconhecida')})`
@@ -41,7 +43,7 @@ const background = computed(() => {
     <div class="miolo">
       <div>
         <h1>
-          <span v-if="props.fase.liberada">{{ props.fase.id }}</span>
+          <span v-if="props.fase.liberada">{{ dia }}</span>
           <Icone v-else categoria="desbloqueio" />
         </h1>
       </div>

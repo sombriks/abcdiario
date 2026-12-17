@@ -10,7 +10,7 @@ import { useComponente } from '../composables/useComponente.js'
 const faseBloqueada = ref(null)
 
 const { composicaoAtual } = useComponente()
-const { stages, current } = useFase()
+const { diarioFases, fases, faseAtual } = useFase()
 
 /** @typedef {import('../composables/useFase.js').Fase} Fase */
 /** @param {Fase} fase */
@@ -18,7 +18,7 @@ function preparaFase(fase) {
   if (!fase.liberada) {
     faseBloqueada.value = fase
   } else {
-    current.value = fase
+    faseAtual.value = fase
     composicaoAtual.value = 'Jogo'
   }
 }
@@ -26,13 +26,13 @@ function preparaFase(fase) {
 
 <template>
   <div>
-    <Card>
+    <Card v-for="d in diarioFases" :key="d.grupo">
       <template #title>
-        <Pilula categoria="palavra">x 0</Pilula>
+        <Pilula categoria="palavra">{{ d.grupo }}</Pilula>
       </template>
-      <div class="grade-fases">
+      <div class="diario-fases">
         <Fase
-          v-for="stg in stages"
+          v-for="stg in d.fases"
           :key="stg.id"
           :fase="stg"
           @selecionada="preparaFase"
@@ -44,7 +44,7 @@ function preparaFase(fase) {
 </template>
 
 <style scoped>
-.grade-fases {
+.diario-fases {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 1rem;
