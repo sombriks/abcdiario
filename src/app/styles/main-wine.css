@@ -1,0 +1,48 @@
+[tema='wine'] {
+  --bg: #783447;
+  --fg: #f7e9ed;
+  --bg-card: color-mix(in srgb, var(--bg) 75%, black);
+  --shadow-card: 0.25rem 0.25rem 0.4rem
+    color-mix(in srgb, #291019 70%, transparent);
+  /* categorias básicas */
+  --unknown: color-mix(in srgb, #76545e 80%, var(--bg) 20%);
+  --any-word: color-mix(in srgb, #786445 80%, var(--bg) 20%);
+  --substantive: color-mix(in srgb, #4f6382 80%, var(--bg) 20%);
+  --verb: color-mix(in srgb, #80523e 80%, var(--bg) 20%);
+  --adjective: color-mix(in srgb, #76517a 80%, var(--bg) 20%);
+  --adverb: color-mix(in srgb, #4c6b50 80%, var(--bg) 20%);
+  --rare: color-mix(in srgb, #3f7070 80%, var(--bg) 20%);
+  --game-start: color-mix(in srgb, #83b958 85%, var(--bg) 15%);
+  --try-again: color-mix(in srgb, #d99152 85%, var(--bg) 15%);
+  --next-step: color-mix(in srgb, #78acd2 85%, var(--bg) 15%);
+  --previous-step: color-mix(in srgb, #78acd2 85%, var(--bg) 15%);
+  --ok: color-mix(in srgb, #a3e635 85%, var(--bg) 15%);
+  --cancel: color-mix(in srgb, #d96f80 85%, var(--bg) 15%);
+  /* alfabeto */
+  --A: color-mix(in srgb, #ff0000 20%, var(--bg) 80%);
+  --B: color-mix(in srgb, #ea1500 20%, var(--bg) 80%);
+  --C: color-mix(in srgb, #d42a00 20%, var(--bg) 80%);
+  --D: color-mix(in srgb, #bf4000 20%, var(--bg) 80%);
+  --E: color-mix(in srgb, #aa5500 20%, var(--bg) 80%);
+  --F: color-mix(in srgb, #956a00 20%, var(--bg) 80%);
+  --G: color-mix(in srgb, #808000 20%, var(--bg) 80%);
+  --H: color-mix(in srgb, #6a9500 20%, var(--bg) 80%);
+  --I: color-mix(in srgb, #55aa00 20%, var(--bg) 80%);
+  --J: color-mix(in srgb, #40bf00 20%, var(--bg) 80%);
+  --K: color-mix(in srgb, #2ad400 20%, var(--bg) 80%);
+  --L: color-mix(in srgb, #15ea00 20%, var(--bg) 80%);
+  --M: color-mix(in srgb, #00ff00 20%, var(--bg) 80%);
+  --N: color-mix(in srgb, #00eb14 20%, var(--bg) 80%);
+  --O: color-mix(in srgb, #00d827 20%, var(--bg) 80%);
+  --P: color-mix(in srgb, #00c43b 20%, var(--bg) 80%);
+  --Q: color-mix(in srgb, #00b14e 20%, var(--bg) 80%);
+  --R: color-mix(in srgb, #009d62 20%, var(--bg) 80%);
+  --S: color-mix(in srgb, #008976 20%, var(--bg) 80%);
+  --T: color-mix(in srgb, #007689 20%, var(--bg) 80%);
+  --U: color-mix(in srgb, #00629d 20%, var(--bg) 80%);
+  --V: color-mix(in srgb, #004eb1 20%, var(--bg) 80%);
+  --W: color-mix(in srgb, #003bc4 20%, var(--bg) 80%);
+  --X: color-mix(in srgb, #0027d8 20%, var(--bg) 80%);
+  --Y: color-mix(in srgb, #0014eb 20%, var(--bg) 80%);
+  --Z: color-mix(in srgb, #0000ff 20%, var(--bg) 80%);
+}

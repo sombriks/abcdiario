@@ -3,6 +3,7 @@
 @import './main-garden.css';
 @import './main-lavender.css';
 @import './main-night.css';
+@import './main-wine.css';
 
 :root {
   --largura: min(95vw, 27rem);

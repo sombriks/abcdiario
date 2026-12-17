@@ -1,7 +1,14 @@
 import { computed, ref } from 'vue'
 
 const chave = 'abcdiario:tema'
-const temasDisponiveis = ['creamy', 'night', 'garden', 'candy', 'lavender']
+const temasDisponiveis = [
+  'creamy',
+  'night',
+  'garden',
+  'candy',
+  'lavender',
+  'wine',
+]
 const temaSalvo = localStorage.getItem(chave)
 const temaInicial = temasDisponiveis.includes(temaSalvo)
   ? temaSalvo

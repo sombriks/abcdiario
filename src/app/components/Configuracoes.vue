@@ -15,6 +15,7 @@ import Pilula from '../elements/Pilula.vue'
         <Tema :tema="'garden'" />
         <Tema :tema="'candy'" />
         <Tema :tema="'lavender'" />
+        <Tema :tema="'wine'" />
       </div>
     </Card>
   </div>
