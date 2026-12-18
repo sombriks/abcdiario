@@ -62,8 +62,7 @@ Arquivos em `src/app/controls/`:
 | [Letra](../src/app/controls/Letra.vue) | Apresenta uma letra como opção interativa, com propriedades para seu estado. |
 | [Palavra](../src/app/controls/Palavra.vue) | Apresenta a palavra em formação no jogo. |
 | [Tema](../src/app/controls/Tema.vue) | Apresenta uma prévia de tema e ativa o tema selecionado. |
-| [TempoFase](../src/app/controls/TempoFase.vue) | Apresenta o controle visual de tempo da fase. |
-| [TempoPalavra](../src/app/controls/TempoPalavra.vue) | Apresenta o controle visual de tempo da palavra. |
+| [Tempo](../src/app/controls/Tempo.vue) | Apresenta o controle visual de tempo usado na fase e na formação da palavra. |
 
 ## Elementos
 

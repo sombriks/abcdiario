@@ -25,9 +25,10 @@
   posição; elas não precisam estar próximas umas das outras.
 - Uma palavra válida deve ter no mínimo 3 letras.
 - As letras selecionadas ficam marcadas na grade e aparecem no campo da palavra.
-- Quando o jogo detecta que o jogador parou de selecionar letras, aguarda um
-  segundo. Se outra letra for selecionada nesse intervalo, a contagem recomeça.
-  Sem novas seleções após um segundo, a palavra é enviada para validação.
+- Quando o jogo detecta que o jogador parou de selecionar letras, aguarda
+  três segundos. Se outra letra for selecionada nesse intervalo, a contagem
+  recomeça. Sem novas seleções após três segundos, a palavra é enviada para
+  validação.
 - Se a palavra for inválida, o campo é limpo e as letras selecionadas são
   desmarcadas.
 - Se a palavra for válida, as letras selecionadas estouram e novas letras
@@ -81,12 +82,12 @@ no topo é independente desse indicador.
 ## Temporizadores
 
 - O temporizador da palavra aparece no card de formação, junto ao ícone de
-  relógio. A seleção de letras aguarda um segundo sem novas escolhas antes de
-  enviar a palavra para validação.
+  relógio. A seleção de letras aguarda três segundos sem novas escolhas antes
+  de enviar a palavra para validação.
 - O temporizador geral corre durante a fase e é independente do temporizador da
   palavra. É mostrado em um card compacto abaixo da grade, com um ícone de
-  relógio e uma barra de progresso.
-- O tempo limite total da fase ainda precisa ser definido.
+  relógio e uma barra de progresso. O tempo limite total da fase é de cinco
+  minutos.
 
 ## Fim da fase
 

@@ -14,7 +14,7 @@ const { cor } = useCategoria(toRef(props, 'categoria'))
     <div v-if="!!props.categoria">
       <Icone :categoria="props.categoria" />
     </div>
-    <div v-if="$slots.default">
+    <div v-if="$slots.default" class="pilula__conteudo">
       <slot />
     </div>
     <div v-if="$slots.detalhe">
