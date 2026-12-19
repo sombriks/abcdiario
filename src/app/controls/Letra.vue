@@ -16,7 +16,12 @@ const cor = computed(() => {
 })
 </script>
 <template>
-  <button :style="`background-color:var(${cor})`" type="button">
+  <button
+    :aria-pressed="props.selecionada"
+    :disabled="props.selecionada"
+    :style="`background-color:var(${cor})`"
+    type="button"
+  >
     {{ letra }}
   </button>
 </template>
@@ -34,6 +39,12 @@ button {
     color 0.4s ease,
     border-color 0.4s ease,
     box-shadow 0.4s ease;
+}
+
+button:disabled {
+  cursor: default;
+  filter: grayscale(1);
+  opacity: 0.6;
 }
 
 @media (prefers-reduced-motion: reduce) {

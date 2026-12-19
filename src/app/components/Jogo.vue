@@ -1,38 +1,75 @@
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import JogoObjetivo from './JogoObjetivo.vue'
 import JogoResultado from './JogoResultado.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
-import { useFase } from '../composables/useFase.js'
 import Letra from '../controls/Letra.vue'
 import Palavra from '../controls/Palavra.vue'
 import Tempo from '../controls/Tempo.vue'
+import { useFase } from '../composables/useFase.js'
+import { useDicionario } from '../composables/useDicionario.js'
 
 const pausado = ref(true)
-const tempoPalavra = ref(0)
 const tempoFase = ref(300)
+const tempoPalavra = ref(0)
 const revisaoTempoPalavra = ref(0)
-
-function reiniciarTempoPalavra() {
-  tempoPalavra.value = 3
-  revisaoTempoPalavra.value++
-}
+const letras = ref([])
+const letrasSelecionadas = ref([])
 
 const { faseAtual } = useFase()
+const { palavraValida } = useDicionario()
 
-const letras = computed(() => {
-  const musica = faseAtual.value?.letra ?? []
-  return musica.flatMap((l) => {
-    return l.length % 2 ? l.split('').reverse() : l.split('')
-  })
+const palavra = computed(() => {
+  const letrasPorId = new Map(letras.value.map(({ id, valor }) => [id, valor]))
+  return letrasSelecionadas.value
+    .map((id) => letrasPorId.get(id) ?? '')
+    .join('')
 })
 
 const missaoAtual = computed(() => {
   return faseAtual.value?.missoes.find((m) => !m.completa)
 })
 
-function teste(t) {
+watch(
+  () => [faseAtual.value, faseAtual.value?.id, faseAtual.value?.letra],
+  ([, , musica]) => {
+    let id = 0
+    letras.value = (musica ?? []).flatMap((letra) => {
+      const caracteres =
+        letra.length % 2 ? letra.split('').reverse() : letra.split('')
+      return caracteres.map((valor) => ({ id: id++, valor }))
+    })
+    letrasSelecionadas.value = []
+    tempoPalavra.value = 0
+    revisaoTempoPalavra.value++
+  },
+  { immediate: true },
+)
+
+function selecionarLetra(letra) {
+  if (pausado.value || letrasSelecionadas.value.includes(letra.id)) {
+    return
+  }
+
+  letrasSelecionadas.value.push(letra.id)
+  tempoPalavra.value = 3
+  revisaoTempoPalavra.value++
+}
+
+function verPalavra() {
+  if (
+    palavra.value.length >= 3 &&
+    palavraValida(palavra.value.toLocaleLowerCase('pt-BR'))
+  ) {
+    const idsRemovidos = new Set(letrasSelecionadas.value)
+    letras.value = letras.value.filter(({ id }) => !idsRemovidos.has(id))
+  }
+
+  letrasSelecionadas.value = []
+}
+
+function fimFase(t) {
   console.log(t)
 }
 </script>
@@ -41,13 +78,13 @@ function teste(t) {
   <div class="jogo">
     <Card>
       <div class="tempo-palavra">
-        <Palavra />
+        <Palavra :palavra="palavra" v-model:valida="palavraValida" />
         <Tempo
+          :atraso="3"
+          :pausado="pausado"
           :key="revisaoTempoPalavra"
           v-model:tempo="tempoPalavra"
-          :pausado="pausado"
-          :atraso="3"
-          @encerrado="teste('tempo palavra')"
+          @encerrado="verPalavra"
         />
       </div>
     </Card>
@@ -60,21 +97,22 @@ function teste(t) {
       <div class="letras">
         <div class="tempo-fase">
           <Tempo
-            v-model:tempo="tempoFase"
             :pausado="pausado"
-            @encerrado="teste('tempo fase')"
+            v-model:tempo="tempoFase"
+            @encerrado="fimFase('tempo fase')"
           />
         </div>
         <Letra
-          v-for="l in letras"
-          :key="l"
-          :valor="l"
-          @click="reiniciarTempoPalavra"
+          v-for="letra in letras"
+          :key="letra.id"
+          :valor="letra.valor"
+          :selecionada="letrasSelecionadas.includes(letra.id)"
+          @click="selecionarLetra(letra)"
         />
       </div>
     </Card>
     <JogoObjetivo v-model:pausado="pausado" />
-    <JogoResultado />
+    <JogoResultado :encerrado="tempoFase <= 0" />
   </div>
 </template>
 

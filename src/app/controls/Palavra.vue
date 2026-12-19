@@ -1,8 +1,12 @@
-<script setup></script>
+<script setup>
+defineProps({
+  palavra: { type: String, default: '' },
+})
+</script>
 
 <template>
   <div>
-    <h1>Palavra</h1>
+    <h1>{{ palavra || 'Palavra' }}</h1>
   </div>
 </template>
 
