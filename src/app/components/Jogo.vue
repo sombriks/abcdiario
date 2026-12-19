@@ -94,8 +94,8 @@ function fimFase(t) {
           {{ missaoAtual?.obtido ?? 0 }} / {{ missaoAtual?.quantidade ?? 0 }}
         </Pilula>
       </template>
-      <div class="letras">
-        <div class="tempo-fase">
+      <TransitionGroup name="letra" tag="div" class="letras">
+        <div key="tempo-fase" class="tempo-fase">
           <Tempo
             :pausado="pausado"
             v-model:tempo="tempoFase"
@@ -109,7 +109,7 @@ function fimFase(t) {
           :selecionada="letrasSelecionadas.includes(letra.id)"
           @click="selecionarLetra(letra)"
         />
-      </div>
+      </TransitionGroup>
     </Card>
     <JogoObjetivo v-model:pausado="pausado" />
     <JogoResultado :encerrado="tempoFase <= 0" />
@@ -134,5 +134,23 @@ function fimFase(t) {
   grid-column: span 5;
   display: flex;
   flex-direction: column;
+}
+
+.letra-leave-active {
+  pointer-events: none;
+  transition:
+    transform 0.35s ease,
+    opacity 0.35s ease;
+}
+
+.letra-leave-to {
+  opacity: 0;
+  transform: scale(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .letra-leave-active {
+    transition-duration: 0.01ms;
+  }
 }
 </style>

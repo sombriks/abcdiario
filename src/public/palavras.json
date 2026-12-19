@@ -43,5 +43,14 @@
     "silabas": ["mi", "la", "grei", "ro"],
     "descricao": "aquele cujo trabalho é fazer milagres",
     "exemplo": "O milagreiro esculpe santos para evitar que o rancor suas ervas espalhe"
+  },
+  {
+    "id": 6,
+    "verbete": "Álbum",
+    "formasAlternativas": ["Álbuns"],
+    "categoria": "substantivo",
+    "silabas": ["Ál", "bum"],
+    "descricao": "Coleção de fotos ou figuras",
+    "exemplo": "Só sobrou o álbum de casamento"
   }
 ]
