@@ -57,23 +57,30 @@ function reconciliarPalavras(locais, recebidas) {
   return reconciliadas
 }
 
-watch(resultado, () => {
-  if (!Array.isArray(resultado.value)) return
-  palavras.value = reconciliarPalavras(palavras.value, resultado.value)
-  localStorage.setItem(chave, JSON.stringify(palavras.value))
-})
+function buscaPalavra(palavra) {
+  return palavras.value.find(
+    (item) =>
+      item.verbete.toLowerCase() === palavra?.toLowerCase() ||
+      item.formasAlternativas?.some(
+        (forma) => forma.toLowerCase() === palavra?.toLowerCase(),
+      ),
+  )
+}
 
 /**
  * @param {string} palavra
  * @returns {boolean}
  */
 function palavraValida(palavra) {
-  return palavras.value.some(
-    (item) =>
-      item.verbete === palavra || item.formasAlternativas?.includes(palavra),
-  )
+  return buscaPalavra(palavra) != null
 }
 
+watch(resultado, () => {
+  if (!Array.isArray(resultado.value)) return
+  palavras.value = reconciliarPalavras(palavras.value, resultado.value)
+  localStorage.setItem(chave, JSON.stringify(palavras.value))
+})
+
 export function useDicionario() {
-  return { palavras, palavraValida }
+  return { palavras, palavraValida, buscaPalavra }
 }

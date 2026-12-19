@@ -136,6 +136,10 @@ function fimFase(t) {
   flex-direction: column;
 }
 
+.tempo-palavra {
+  gap: 1rem;
+}
+
 .letra-leave-active {
   pointer-events: none;
   transition:
