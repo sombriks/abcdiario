@@ -30,10 +30,6 @@ const fasesSalvas = JSON.parse(localStorage.getItem(chave) ?? '[]') ?? []
 /** @type {import('vue').Ref<Fase[]|null|undefined>} */
 const fases = ref(fasesSalvas)
 
-const [ano, mes, dia] = new Date().toJSON().split('T')[0].split('-')
-const url = ref(`${import.meta.env.BASE_URL}fases/${ano}/${mes}/${dia}.json`)
-const { resultado } = useFetch(url)
-
 function reconciliarMissoes(locais, recebidas) {
   const reconciliadas = Array.isArray(locais) ? [...locais] : []
   const indices = new Map()
@@ -100,7 +96,16 @@ function reconciliarFases(locais, recebida) {
   return reconciliadas
 }
 
-watch(resultado, () => {
+function carregaDia(ano, mes, dia) {
+  const url = ref(`${import.meta.env.BASE_URL}fases/${ano}/${mes}/${dia}.json`)
+  return useFetch(url)
+}
+
+const [ano, mes, dia] = new Date().toJSON().split('T')[0].split('-')
+
+const hoje = carregaDia(ano, mes, dia)
+
+watch(hoje.resultado, () => {
   const recebida = resultado.value
   if (
     !recebida ||
@@ -112,6 +117,8 @@ watch(resultado, () => {
   }
 
   fases.value = reconciliarFases(fases.value, recebida)
+  // a primeira fase é de graça
+  if (fases.value.length === 1) fases.value[0].liberada = true
   localStorage.setItem(chave, JSON.stringify(fases.value))
 })
 
