@@ -3,7 +3,7 @@ import { computed, reactive, ref } from 'vue'
 import DivElastica from '../elements/DivElastica.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
-import Letra from '../controls/Letra.vue'
+import Letra from '../elements/Letra.vue'
 import DicionarioVerbete from './DicionarioVerbete.vue'
 import { usePontuacao } from '../composables/usePontuacao.js'
 import { useDicionario } from '../composables/useDicionario.js'
@@ -72,6 +72,7 @@ function selecionarLetra(valor) {
             v-for="(valor, categoria) in placar"
             :key="categoria"
             :categoria="categoria"
+            :selecionada="filtro.categoria === categoria"
             @click="
               selecionarCategoria(categoria === 'palavra' ? null : categoria)
             "

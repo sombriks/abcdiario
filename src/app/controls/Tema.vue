@@ -2,7 +2,7 @@
 import { computed, defineProps } from 'vue'
 import Card from '../elements/Card.vue'
 import { useTema } from '../composables/useTema.js'
-import Letra from './Letra.vue'
+import Letra from '../elements/Letra.vue'
 import Pilula from '../elements/Pilula.vue'
 import Icone from '../elements/Icone.vue'
 

@@ -27,6 +27,8 @@ const cor = computed(() => {
 <style scoped>
 button {
   padding: 1.2rem;
+  font-size: 1.25rem;
+  font-weight: 700;
   box-shadow: var(--shadow-card);
   background-color: var(--bg-card);
   border: 2px solid var(--fg);
@@ -37,7 +39,8 @@ button {
     background-color 0.4s ease,
     color 0.4s ease,
     border-color 0.4s ease,
-    box-shadow 0.4s ease;
+    box-shadow 0.4s ease,
+    transform 0.2s ease;
 }
 
 button:disabled {
@@ -48,7 +51,10 @@ button:disabled {
 
 button[aria-pressed='true'] {
   filter: brightness(1.15);
+  transform: scale(1.04);
   box-shadow:
+    0 0 0 2px var(--bg-card),
+    0 0 0 4px var(--fg),
     0 0 0.8rem color-mix(in srgb, var(--fg) 60%, white),
     var(--shadow-card);
 }

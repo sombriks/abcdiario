@@ -18,6 +18,10 @@ elementos para sua apresentação. Essa hierarquia é conceitual: um componente
 também pode usar elementos diretamente, e componentes podem ser compostos por
 outros componentes.
 
+Como critério prático, controles interpretam o comportamento ou os dados segundo
+a semântica da aplicação; elementos apresentam conteúdo e estados recebidos sem
+decidir essa semântica.
+
 ## Composables
 
 Composables são funções JavaScript reutilizáveis que usam a Composition API do
@@ -59,7 +63,6 @@ Arquivos em `src/app/controls/`:
 | [BotaoSom](../src/app/controls/BotaoSom.vue) | Aciona e apresenta o estado do som. |
 | [BotaoVoltar](../src/app/controls/BotaoVoltar.vue) | Retorna à composição anterior ou à navegação definida pela aplicação. |
 | [Fase](../src/app/controls/Fase.vue) | Apresenta um card de fase e comunica quando ele é selecionado. |
-| [Letra](../src/app/controls/Letra.vue) | Apresenta uma letra como opção interativa, com propriedades para seu estado. |
 | [Palavra](../src/app/controls/Palavra.vue) | Apresenta a palavra em formação no jogo. |
 | [Tema](../src/app/controls/Tema.vue) | Apresenta uma prévia de tema e ativa o tema selecionado. |
 | [Tempo](../src/app/controls/Tempo.vue) | Apresenta o controle visual de tempo usado na fase e na formação da palavra. |
@@ -75,6 +78,7 @@ Arquivos em `src/app/elements/`:
 | [DivElastica](../src/app/elements/DivElastica.vue) | Contêiner com transição visual elástica para seu conteúdo. |
 | [FundoDialogo](../src/app/elements/FundoDialogo.vue) | Apresenta o fundo sobreposto de diálogo conforme a propriedade de visibilidade. |
 | [Icone](../src/app/elements/Icone.vue) | Mapeia uma categoria para o glifo correspondente. |
+| [Letra](../src/app/elements/Letra.vue) | Apresenta uma letra e o estado visual recebido para sua seleção. |
 | [Pilula](../src/app/elements/Pilula.vue) | Apresenta um rótulo compacto, opcionalmente acompanhado de ícone e detalhe. |
 
 

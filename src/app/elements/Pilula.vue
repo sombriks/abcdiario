@@ -5,12 +5,18 @@ import { useCategoria } from '../composables/useCategoria.js'
 
 const props = defineProps({
   categoria: String,
+  selecionada: { type: Boolean, default: undefined },
 })
 
 const { cor } = useCategoria(toRef(props, 'categoria'))
 </script>
 <template>
-  <button :style="`background-color:var(${cor})`" class="pilula" type="button">
+  <button
+    :aria-pressed="props.selecionada"
+    :style="`background-color:var(${cor})`"
+    class="pilula"
+    type="button"
+  >
     <div v-if="!!props.categoria">
       <Icone :categoria="props.categoria" />
     </div>
@@ -39,12 +45,23 @@ const { cor } = useCategoria(toRef(props, 'categoria'))
     background-color 0.4s ease,
     color 0.4s ease,
     border-color 0.4s ease,
-    box-shadow 0.4s ease;
+    box-shadow 0.4s ease,
+    transform 0.2s ease;
 }
 
 .pilula > div {
   display: flex;
   justify-content: center;
+}
+
+.pilula[aria-pressed='true'] {
+  filter: brightness(1.15);
+  transform: scale(1.04);
+  box-shadow:
+    0 0 0 2px var(--bg-card),
+    0 0 0 4px var(--fg),
+    0 0 0.8rem color-mix(in srgb, var(--fg) 60%, white),
+    var(--shadow-card);
 }
 
 @media (prefers-reduced-motion: reduce) {
