@@ -24,7 +24,7 @@
     "silabas": ["di", "zer"],
     "descricao": "falar, afirmar, comunicar algo",
     "exemplo": "Como vovó já dizia",
-    "formasAlternativas": ["diga"]
+    "formasAlternativas": ["diga", "digo", "disse", "diz", "dizendo"]
   },
   {
     "id": 4,
@@ -68,7 +68,8 @@
     "categoria": "substantivo",
     "silabas": ["vi", "dro"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["vidros"]
   },
   {
     "id": 9,
@@ -89,7 +90,15 @@
   {
     "id": 11,
     "verbete": "ter",
-    "formasAlternativas": ["tem", "tinha", "tenha", "tenho"],
+    "formasAlternativas": [
+      "tem",
+      "temos",
+      "tenha",
+      "tenho",
+      "tinha",
+      "tiver",
+      "tivesse"
+    ],
     "categoria": "verbo",
     "silabas": ["ter"],
     "descricao": "",
@@ -132,7 +141,7 @@
   {
     "id": 16,
     "verbete": "andar",
-    "formasAlternativas": ["andei"],
+    "formasAlternativas": ["andei", "andou"],
     "categoria": "verbo",
     "silabas": ["an", "dar"],
     "descricao": "",
@@ -149,7 +158,7 @@
   {
     "id": 18,
     "verbete": "tanto",
-    "formasAlternativas": ["tantas"],
+    "formasAlternativas": ["tanta", "tantas", "tantos"],
     "categoria": "pronome",
     "silabas": ["tan", "to"],
     "descricao": "",
@@ -176,7 +185,7 @@
   {
     "id": 21,
     "verbete": "passar",
-    "formasAlternativas": ["passei"],
+    "formasAlternativas": ["passa", "passam", "passei", "passou"],
     "categoria": "verbo",
     "silabas": ["pas", "sar"],
     "descricao": "",
@@ -210,7 +219,7 @@
   {
     "id": 25,
     "verbete": "mudar",
-    "formasAlternativas": ["mudei"],
+    "formasAlternativas": ["mudaram", "mudei", "mudou"],
     "categoria": "verbo",
     "silabas": ["mu", "dar"],
     "descricao": "",
@@ -227,7 +236,7 @@
   {
     "id": 27,
     "verbete": "girar",
-    "formasAlternativas": ["gira"],
+    "formasAlternativas": ["gira", "girando"],
     "categoria": "verbo",
     "silabas": ["gi", "rar"],
     "descricao": "",
@@ -247,12 +256,13 @@
     "categoria": "substantivo",
     "silabas": ["se", "gun", "do"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["segunda"]
   },
   {
     "id": 30,
     "verbete": "buscar",
-    "formasAlternativas": ["busquei"],
+    "formasAlternativas": ["busca", "busquei"],
     "categoria": "verbo",
     "silabas": ["bus", "car"],
     "descricao": "",
@@ -304,7 +314,15 @@
   {
     "id": 36,
     "verbete": "querer",
-    "formasAlternativas": ["querendo", "quero", "quer"],
+    "formasAlternativas": [
+      "queira",
+      "quer",
+      "querendo",
+      "queria",
+      "quero",
+      "quis",
+      "quiser"
+    ],
     "categoria": "verbo",
     "silabas": ["que", "rer"],
     "descricao": "",
@@ -316,7 +334,8 @@
     "categoria": "verbo",
     "silabas": ["sen", "tir"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["sente", "sinto"]
   },
   {
     "id": 38,
@@ -349,7 +368,8 @@
     "categoria": "adjetivo",
     "silabas": ["bom"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["melhor"]
   },
   {
     "id": 42,
@@ -379,7 +399,7 @@
   {
     "id": 45,
     "verbete": "ouvir",
-    "formasAlternativas": ["ouvi", "ouça", "ouve"],
+    "formasAlternativas": ["ouve", "ouvi", "ouvidos", "ouça", "ouço"],
     "categoria": "verbo",
     "silabas": ["ou", "vir"],
     "descricao": "",
@@ -415,7 +435,7 @@
   {
     "id": 49,
     "verbete": "ver",
-    "formasAlternativas": ["vendo", "vejo", "viu"],
+    "formasAlternativas": ["veem", "veja", "vejo", "vendo", "visto", "viu"],
     "categoria": "verbo",
     "silabas": ["ver"],
     "descricao": "",
@@ -482,7 +502,7 @@
   {
     "id": 57,
     "verbete": "arriscar",
-    "formasAlternativas": ["arrisca"],
+    "formasAlternativas": ["arrisca", "arrisque"],
     "categoria": "verbo",
     "silabas": ["ar", "ris", "car"],
     "descricao": "",
@@ -491,7 +511,7 @@
   {
     "id": 58,
     "verbete": "pelo",
-    "formasAlternativas": ["pela"],
+    "formasAlternativas": ["pela", "pelos"],
     "categoria": "preposicao",
     "silabas": ["pe", "lo"],
     "descricao": "",
@@ -519,12 +539,23 @@
     "categoria": "adjetivo",
     "silabas": ["di", "fe", "ren", "te"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["diferentes"]
   },
   {
     "id": 62,
     "verbete": "ir",
-    "formasAlternativas": ["fui", "vai", "vou", "indo", "vão", "foi", "for"],
+    "formasAlternativas": [
+      "foi",
+      "for",
+      "fui",
+      "indo",
+      "vai",
+      "vamo",
+      "vamos",
+      "vou",
+      "vão"
+    ],
     "categoria": "verbo",
     "silabas": ["ir"],
     "descricao": "",
@@ -536,12 +567,13 @@
     "categoria": "substantivo",
     "silabas": ["di", "a"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["dias"]
   },
   {
     "id": 64,
     "verbete": "ficar",
-    "formasAlternativas": ["ficou", "ficaria"],
+    "formasAlternativas": ["fica", "ficaria", "fico", "ficou", "fiquei"],
     "categoria": "verbo",
     "silabas": ["fi", "car"],
     "descricao": "",
@@ -550,7 +582,7 @@
   {
     "id": 65,
     "verbete": "saber",
-    "formasAlternativas": ["sei", "souber", "sabia"],
+    "formasAlternativas": ["sabe", "sabia", "sei", "souber"],
     "categoria": "verbo",
     "silabas": ["sa", "ber"],
     "descricao": "",
@@ -576,7 +608,7 @@
   {
     "id": 68,
     "verbete": "falar",
-    "formasAlternativas": ["falei", "fale"],
+    "formasAlternativas": ["fale", "falei", "falou"],
     "categoria": "verbo",
     "silabas": ["fa", "lar"],
     "descricao": "",
@@ -585,7 +617,7 @@
   {
     "id": 69,
     "verbete": "deixar",
-    "formasAlternativas": ["deixei"],
+    "formasAlternativas": ["deixa", "deixe", "deixei", "deixo"],
     "categoria": "verbo",
     "silabas": ["dei", "xar"],
     "descricao": "",
@@ -611,7 +643,7 @@
   {
     "id": 72,
     "verbete": "importar",
-    "formasAlternativas": ["importei", "importa"],
+    "formasAlternativas": ["importa", "importei", "importo"],
     "categoria": "verbo",
     "silabas": ["im", "por", "tar"],
     "descricao": "",
@@ -636,7 +668,15 @@
   {
     "id": 75,
     "verbete": "estar",
-    "formasAlternativas": ["tava", "está", "estava", "estarei", "estão"],
+    "formasAlternativas": [
+      "estamos",
+      "estarei",
+      "estava",
+      "estou",
+      "está",
+      "estão",
+      "tava"
+    ],
     "categoria": "verbo",
     "silabas": ["es", "tar"],
     "descricao": "",
@@ -648,7 +688,8 @@
     "categoria": "adverbio",
     "silabas": ["mes", "mo"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["mesmas", "mesmos"]
   },
   {
     "id": 77,
@@ -670,7 +711,7 @@
   {
     "id": 79,
     "verbete": "seu",
-    "formasAlternativas": ["sua", "seus"],
+    "formasAlternativas": ["seus", "sua", "suas"],
     "categoria": "pronome",
     "silabas": ["seu"],
     "descricao": "",
@@ -714,7 +755,8 @@
     "categoria": "substantivo",
     "silabas": ["vi", "da"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["vidas"]
   },
   {
     "id": 85,
@@ -789,7 +831,7 @@
   {
     "id": 93,
     "verbete": "caber",
-    "formasAlternativas": ["cabe"],
+    "formasAlternativas": ["cabe", "caibo"],
     "categoria": "verbo",
     "silabas": ["ca", "ber"],
     "descricao": "",
@@ -809,7 +851,8 @@
     "categoria": "substantivo",
     "silabas": ["mão"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["mãos"]
   },
   {
     "id": 96,
@@ -822,7 +865,7 @@
   {
     "id": 97,
     "verbete": "um",
-    "formasAlternativas": ["uma"],
+    "formasAlternativas": ["uma", "umas", "uns"],
     "categoria": "pronome",
     "silabas": ["um"],
     "descricao": "",
@@ -858,7 +901,8 @@
     "categoria": "preposicao",
     "silabas": ["pra"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["para", "pro"]
   },
   {
     "id": 102,
@@ -874,7 +918,8 @@
     "categoria": "adverbio",
     "silabas": ["mui", "to"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["muita", "muitas"]
   },
   {
     "id": 104,
@@ -895,7 +940,7 @@
   {
     "id": 106,
     "verbete": "preferir",
-    "formasAlternativas": ["prefere"],
+    "formasAlternativas": ["prefere", "preferiu"],
     "categoria": "verbo",
     "silabas": ["pre", "fe", "rir"],
     "descricao": "",
@@ -1002,7 +1047,18 @@
   {
     "id": 119,
     "verbete": "ser",
-    "formasAlternativas": ["sido", "era", "sou", "seja", "será", "são"],
+    "formasAlternativas": [
+      "era",
+      "eram",
+      "fora",
+      "fosse",
+      "seja",
+      "será",
+      "sido",
+      "somos",
+      "sou",
+      "são"
+    ],
     "categoria": "verbo",
     "silabas": ["ser"],
     "descricao": "",
@@ -1043,7 +1099,7 @@
   {
     "id": 124,
     "verbete": "fazer",
-    "formasAlternativas": ["fez", "faz"],
+    "formasAlternativas": ["faz", "fazem", "faça", "faço", "fez", "fiz"],
     "categoria": "verbo",
     "silabas": ["fa", "zer"],
     "descricao": "",
@@ -1055,7 +1111,8 @@
     "categoria": "verbo",
     "silabas": ["a", "cre", "di", "tar"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["acreditou"]
   },
   {
     "id": 126,
@@ -1086,7 +1143,7 @@
   {
     "id": 129,
     "verbete": "confiar",
-    "formasAlternativas": ["confiei"],
+    "formasAlternativas": ["confiei", "confiou"],
     "categoria": "verbo",
     "silabas": ["con", "fi", "ar"],
     "descricao": "",
@@ -1111,7 +1168,7 @@
   {
     "id": 132,
     "verbete": "precisar",
-    "formasAlternativas": ["precisa"],
+    "formasAlternativas": ["precisa", "precisei"],
     "categoria": "verbo",
     "silabas": ["pre", "ci", "sar"],
     "descricao": "",
@@ -1120,7 +1177,7 @@
   {
     "id": 133,
     "verbete": "tomar",
-    "formasAlternativas": ["tomei"],
+    "formasAlternativas": ["tomei", "tomou"],
     "categoria": "verbo",
     "silabas": ["to", "mar"],
     "descricao": "",
@@ -1177,7 +1234,7 @@
   {
     "id": 140,
     "verbete": "resolver",
-    "formasAlternativas": ["resolve"],
+    "formasAlternativas": ["resolve", "resolvendo"],
     "categoria": "verbo",
     "silabas": ["re", "sol", "ver"],
     "descricao": "",
@@ -1194,7 +1251,7 @@
   {
     "id": 142,
     "verbete": "escolher",
-    "formasAlternativas": ["escolhemos"],
+    "formasAlternativas": ["escolhemos", "escolheu"],
     "categoria": "verbo",
     "silabas": ["es", "co", "lher"],
     "descricao": "",
@@ -1244,7 +1301,7 @@
   {
     "id": 148,
     "verbete": "todo",
-    "formasAlternativas": ["toda"],
+    "formasAlternativas": ["toda", "todas", "todos"],
     "categoria": "pronome",
     "silabas": ["to", "do"],
     "descricao": "",
@@ -1385,7 +1442,7 @@
   {
     "id": 165,
     "verbete": "outro",
-    "formasAlternativas": ["outra", "outros"],
+    "formasAlternativas": ["outra", "outras", "outros"],
     "categoria": "pronome",
     "silabas": ["ou", "tro"],
     "descricao": "",
@@ -1414,7 +1471,8 @@
     "categoria": "substantivo",
     "silabas": ["me", "do"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["medos"]
   },
   {
     "id": 169,
@@ -1436,7 +1494,7 @@
   {
     "id": 171,
     "verbete": "sair",
-    "formasAlternativas": ["saindo"],
+    "formasAlternativas": ["sai", "saindo"],
     "categoria": "verbo",
     "silabas": ["sa", "ir"],
     "descricao": "",
@@ -1445,7 +1503,7 @@
   {
     "id": 172,
     "verbete": "parecer",
-    "formasAlternativas": ["parece"],
+    "formasAlternativas": ["parece", "parecia"],
     "categoria": "verbo",
     "silabas": ["pa", "re", "cer"],
     "descricao": "",
@@ -1465,7 +1523,8 @@
     "categoria": "verbo",
     "silabas": ["vol", "tar"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["voltei"]
   },
   {
     "id": 175,
@@ -1495,7 +1554,14 @@
   {
     "id": 178,
     "verbete": "achar",
-    "formasAlternativas": ["acha", "achei", "achava", "achando"],
+    "formasAlternativas": [
+      "acha",
+      "achando",
+      "achava",
+      "achei",
+      "acho",
+      "achou"
+    ],
     "categoria": "verbo",
     "silabas": ["a", "char"],
     "descricao": "",
@@ -1546,7 +1612,7 @@
   {
     "id": 184,
     "verbete": "virar",
-    "formasAlternativas": ["vire"],
+    "formasAlternativas": ["vira", "vire"],
     "categoria": "verbo",
     "silabas": ["vi", "rar"],
     "descricao": "",
@@ -1622,7 +1688,17 @@
   {
     "id": 193,
     "verbete": "vir",
-    "formasAlternativas": ["vindo", "vêm", "vier", "vens"],
+    "formasAlternativas": [
+      "veio",
+      "vem",
+      "venho",
+      "vens",
+      "vier",
+      "vim",
+      "vindo",
+      "vindos",
+      "vêm"
+    ],
     "categoria": "verbo",
     "silabas": ["vir"],
     "descricao": "",
@@ -1643,7 +1719,8 @@
     "categoria": "substantivo",
     "silabas": ["vez"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["vezes"]
   },
   {
     "id": 196,
@@ -1735,7 +1812,8 @@
     "categoria": "verbo",
     "silabas": ["cho", "rar"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["chorando"]
   },
   {
     "id": 207,
@@ -1778,7 +1856,8 @@
     "categoria": "substantivo",
     "silabas": ["ho", "ra"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["horas"]
   },
   {
     "id": 212,
@@ -1802,7 +1881,8 @@
     "categoria": "adjetivo",
     "silabas": ["no", "vo"],
     "descricao": "",
-    "exemplo": ""
+    "exemplo": "",
+    "formasAlternativas": ["novos"]
   },
   {
     "id": 215,
@@ -1856,7 +1936,7 @@
   {
     "id": 221,
     "verbete": "perceber",
-    "formasAlternativas": ["percebido", "perceba"],
+    "formasAlternativas": ["perceba", "percebeu", "percebido"],
     "categoria": "verbo",
     "silabas": ["per", "ce", "ber"],
     "descricao": "",
@@ -1923,7 +2003,7 @@
   {
     "id": 229,
     "verbete": "libertar",
-    "formasAlternativas": ["libertado"],
+    "formasAlternativas": ["liberta", "libertado"],
     "categoria": "verbo",
     "silabas": ["li", "ber", "tar"],
     "descricao": "",
@@ -1957,7 +2037,7 @@
   {
     "id": 233,
     "verbete": "pensar",
-    "formasAlternativas": ["pense"],
+    "formasAlternativas": ["pensa", "pense", "penso"],
     "categoria": "verbo",
     "silabas": ["pen", "sar"],
     "descricao": "",
@@ -2002,7 +2082,7 @@
   {
     "id": 238,
     "verbete": "esquecer",
-    "formasAlternativas": ["esqueça"],
+    "formasAlternativas": ["esquece", "esqueci", "esqueça"],
     "categoria": "verbo",
     "silabas": ["es", "que", "cer"],
     "descricao": "",
@@ -2038,7 +2118,7 @@
   {
     "id": 242,
     "verbete": "viver",
-    "formasAlternativas": ["viva", "vivi"],
+    "formasAlternativas": ["viva", "vive", "vivendo", "viveu", "vivi"],
     "categoria": "verbo",
     "silabas": ["vi", "ver"],
     "descricao": "",
@@ -2063,7 +2143,7 @@
   {
     "id": 245,
     "verbete": "adorar",
-    "formasAlternativas": ["adora"],
+    "formasAlternativas": ["adora", "adoro"],
     "categoria": "verbo",
     "silabas": ["a", "do", "rar"],
     "descricao": "",
@@ -2081,7 +2161,7 @@
   {
     "id": 247,
     "verbete": "aquele",
-    "formasAlternativas": ["aquela"],
+    "formasAlternativas": ["aquela", "aquelas"],
     "categoria": "pronome",
     "silabas": ["a", "que", "le"],
     "descricao": "",
@@ -2181,7 +2261,14 @@
   {
     "id": 259,
     "verbete": "poder",
-    "formasAlternativas": ["posso", "pode"],
+    "formasAlternativas": [
+      "pode",
+      "poderem",
+      "poderia",
+      "possa",
+      "posso",
+      "puder"
+    ],
     "categoria": "verbo",
     "silabas": ["po", "der"],
     "descricao": "",
@@ -2230,7 +2317,7 @@
   {
     "id": 265,
     "verbete": "esperar",
-    "formasAlternativas": ["espere"],
+    "formasAlternativas": ["esperando", "espere"],
     "categoria": "verbo",
     "silabas": ["es", "pe", "rar"],
     "descricao": "",
@@ -2291,6 +2378,4374 @@
     "verbete": "apatia",
     "categoria": "substantivo",
     "silabas": ["a", "pa", "ti", "a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 273,
+    "verbete": "a",
+    "formasAlternativas": ["aos"],
+    "categoria": "preposicao",
+    "silabas": ["a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 274,
+    "verbete": "abater",
+    "formasAlternativas": ["abate"],
+    "categoria": "verbo",
+    "silabas": ["a", "ba", "ter"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 275,
+    "verbete": "abominação",
+    "categoria": "substantivo",
+    "silabas": ["a", "bo", "mi", "na", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 276,
+    "verbete": "abraçar",
+    "formasAlternativas": ["abraça"],
+    "categoria": "verbo",
+    "silabas": ["a", "bra", "çar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 277,
+    "verbete": "abrir",
+    "formasAlternativas": ["abriu", "abro"],
+    "categoria": "verbo",
+    "silabas": ["a", "brir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 278,
+    "verbete": "acabar",
+    "formasAlternativas": ["acaba"],
+    "categoria": "verbo",
+    "silabas": ["a", "ca", "bar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 279,
+    "verbete": "acalmar",
+    "categoria": "verbo",
+    "silabas": ["a", "cal", "mar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 280,
+    "verbete": "acima",
+    "categoria": "adverbio",
+    "silabas": ["a", "ci", "ma"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 281,
+    "verbete": "adorável",
+    "categoria": "adjetivo",
+    "silabas": ["a", "do", "rá", "vel"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 282,
+    "verbete": "adulto",
+    "categoria": "adjetivo",
+    "silabas": ["a", "dul", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 283,
+    "verbete": "aflorar",
+    "categoria": "verbo",
+    "silabas": ["a", "flo", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 284,
+    "verbete": "agir",
+    "categoria": "verbo",
+    "silabas": ["a", "gir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 285,
+    "verbete": "agitar",
+    "categoria": "verbo",
+    "silabas": ["a", "gi", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 286,
+    "verbete": "agora",
+    "categoria": "adverbio",
+    "silabas": ["a", "go", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 287,
+    "verbete": "agradecer",
+    "formasAlternativas": ["agradeço"],
+    "categoria": "verbo",
+    "silabas": ["a", "gra", "de", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 288,
+    "verbete": "agressão",
+    "categoria": "substantivo",
+    "silabas": ["a", "gres", "são"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 289,
+    "verbete": "aguentar",
+    "categoria": "verbo",
+    "silabas": ["a", "guen", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 290,
+    "verbete": "ainda",
+    "categoria": "adverbio",
+    "silabas": ["ain", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 291,
+    "verbete": "algum",
+    "formasAlternativas": ["alguma", "alguns"],
+    "categoria": "pronome",
+    "silabas": ["al", "gum"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 292,
+    "verbete": "ali",
+    "categoria": "adverbio",
+    "silabas": ["a", "li"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 293,
+    "verbete": "amanhã",
+    "categoria": "adverbio",
+    "silabas": ["a", "ma", "nhã"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 294,
+    "verbete": "amar",
+    "categoria": "verbo",
+    "silabas": ["a", "mar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 295,
+    "verbete": "amassado",
+    "formasAlternativas": ["amassada"],
+    "categoria": "adjetivo",
+    "silabas": ["a", "mas", "sa", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 296,
+    "verbete": "ambição",
+    "formasAlternativas": ["ambições"],
+    "categoria": "substantivo",
+    "silabas": ["am", "bi", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 297,
+    "verbete": "amor",
+    "categoria": "substantivo",
+    "silabas": ["a", "mor"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 298,
+    "verbete": "anacrônico",
+    "categoria": "adjetivo",
+    "silabas": ["a", "na", "crô", "ni", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 299,
+    "verbete": "ancestral",
+    "formasAlternativas": ["ancestrais"],
+    "categoria": "substantivo",
+    "silabas": ["an", "ces", "tral"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 300,
+    "verbete": "animal",
+    "formasAlternativas": ["animais"],
+    "categoria": "substantivo",
+    "silabas": ["a", "ni", "mal"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 301,
+    "verbete": "ano",
+    "formasAlternativas": ["anos"],
+    "categoria": "substantivo",
+    "silabas": ["a", "no"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 302,
+    "verbete": "ansiedade",
+    "categoria": "substantivo",
+    "silabas": ["an", "si", "e", "da", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 303,
+    "verbete": "anterior",
+    "formasAlternativas": ["anteriores"],
+    "categoria": "adjetivo",
+    "silabas": ["an", "te", "ri", "or"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 304,
+    "verbete": "apagar",
+    "formasAlternativas": ["apaga"],
+    "categoria": "verbo",
+    "silabas": ["a", "pa", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 305,
+    "verbete": "aparecer",
+    "categoria": "verbo",
+    "silabas": ["a", "pa", "re", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 306,
+    "verbete": "aprender",
+    "formasAlternativas": ["aprendeu"],
+    "categoria": "verbo",
+    "silabas": ["a", "pren", "der"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 307,
+    "verbete": "aprisionar",
+    "formasAlternativas": ["aprisiona"],
+    "categoria": "verbo",
+    "silabas": ["a", "pri", "si", "o", "nar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 308,
+    "verbete": "areia",
+    "categoria": "substantivo",
+    "silabas": ["a", "rei", "a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 309,
+    "verbete": "arma",
+    "formasAlternativas": ["armas"],
+    "categoria": "substantivo",
+    "silabas": ["ar", "ma"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 310,
+    "verbete": "armadilha",
+    "categoria": "substantivo",
+    "silabas": ["ar", "ma", "di", "lha"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 311,
+    "verbete": "arrastar",
+    "formasAlternativas": ["arrastando"],
+    "categoria": "verbo",
+    "silabas": ["ar", "ras", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 312,
+    "verbete": "arrebatamento",
+    "categoria": "substantivo",
+    "silabas": ["ar", "re", "ba", "ta", "men", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 313,
+    "verbete": "arrepender",
+    "categoria": "verbo",
+    "silabas": ["ar", "re", "pen", "der"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 314,
+    "verbete": "arrumar",
+    "formasAlternativas": ["arruma"],
+    "categoria": "verbo",
+    "silabas": ["ar", "ru", "mar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 315,
+    "verbete": "asa",
+    "formasAlternativas": ["asas"],
+    "categoria": "substantivo",
+    "silabas": ["a", "sa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 316,
+    "verbete": "assumir",
+    "formasAlternativas": ["assume"],
+    "categoria": "verbo",
+    "silabas": ["as", "su", "mir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 317,
+    "verbete": "assustar",
+    "formasAlternativas": ["assusta"],
+    "categoria": "verbo",
+    "silabas": ["as", "sus", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 318,
+    "verbete": "atento",
+    "formasAlternativas": ["atenta"],
+    "categoria": "adjetivo",
+    "silabas": ["a", "ten", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 319,
+    "verbete": "atrás",
+    "categoria": "adverbio",
+    "silabas": ["a", "trás"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 320,
+    "verbete": "ação",
+    "categoria": "substantivo",
+    "silabas": ["a", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 321,
+    "verbete": "balanço",
+    "categoria": "substantivo",
+    "silabas": ["ba", "lan", "ço"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 322,
+    "verbete": "banda",
+    "categoria": "substantivo",
+    "silabas": ["ban", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 323,
+    "verbete": "banheiro",
+    "categoria": "substantivo",
+    "silabas": ["ba", "nhei", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 324,
+    "verbete": "barco",
+    "categoria": "substantivo",
+    "silabas": ["bar", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 325,
+    "verbete": "beijar",
+    "formasAlternativas": ["beija"],
+    "categoria": "verbo",
+    "silabas": ["bei", "jar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 326,
+    "verbete": "beleza",
+    "categoria": "substantivo",
+    "silabas": ["be", "le", "za"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 327,
+    "verbete": "besta",
+    "categoria": "adjetivo",
+    "silabas": ["bes", "ta"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 328,
+    "verbete": "bicho",
+    "categoria": "substantivo",
+    "silabas": ["bi", "cho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 329,
+    "verbete": "bizarro",
+    "categoria": "adjetivo",
+    "silabas": ["bi", "zar", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 330,
+    "verbete": "boca",
+    "categoria": "substantivo",
+    "silabas": ["bo", "ca"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 331,
+    "verbete": "bola",
+    "categoria": "substantivo",
+    "silabas": ["bo", "la"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 332,
+    "verbete": "bonitinho",
+    "categoria": "adjetivo",
+    "silabas": ["bo", "ni", "ti", "nho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 333,
+    "verbete": "borracha",
+    "categoria": "substantivo",
+    "silabas": ["bor", "ra", "cha"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 334,
+    "verbete": "boto",
+    "categoria": "substantivo",
+    "silabas": ["bo", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 335,
+    "verbete": "bradar",
+    "categoria": "verbo",
+    "silabas": ["bra", "dar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 336,
+    "verbete": "brilhar",
+    "categoria": "verbo",
+    "silabas": ["bri", "lhar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 337,
+    "verbete": "brinco",
+    "categoria": "substantivo",
+    "silabas": ["brin", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 338,
+    "verbete": "brinquedo",
+    "categoria": "substantivo",
+    "silabas": ["brin", "que", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 339,
+    "verbete": "cabelo",
+    "categoria": "substantivo",
+    "silabas": ["ca", "be", "lo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 340,
+    "verbete": "cabeça",
+    "categoria": "substantivo",
+    "silabas": ["ca", "be", "ça"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 341,
+    "verbete": "cair",
+    "formasAlternativas": ["caem", "caindo"],
+    "categoria": "verbo",
+    "silabas": ["ca", "ir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 342,
+    "verbete": "caixa",
+    "categoria": "substantivo",
+    "silabas": ["cai", "xa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 343,
+    "verbete": "cama",
+    "categoria": "substantivo",
+    "silabas": ["ca", "ma"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 344,
+    "verbete": "caminhar",
+    "categoria": "verbo",
+    "silabas": ["ca", "mi", "nhar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 345,
+    "verbete": "cantinho",
+    "categoria": "adjetivo",
+    "silabas": ["can", "ti", "nho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 346,
+    "verbete": "canto",
+    "formasAlternativas": ["cantos"],
+    "categoria": "substantivo",
+    "silabas": ["can", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 347,
+    "verbete": "canção",
+    "categoria": "substantivo",
+    "silabas": ["can", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 348,
+    "verbete": "cara",
+    "categoria": "substantivo",
+    "silabas": ["ca", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 349,
+    "verbete": "carne",
+    "categoria": "substantivo",
+    "silabas": ["car", "ne"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 350,
+    "verbete": "carro",
+    "categoria": "substantivo",
+    "silabas": ["car", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 351,
+    "verbete": "caráter",
+    "categoria": "substantivo",
+    "silabas": ["ca", "rá", "ter"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 352,
+    "verbete": "caçar",
+    "categoria": "verbo",
+    "silabas": ["ca", "çar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 353,
+    "verbete": "ceder",
+    "formasAlternativas": ["cede"],
+    "categoria": "verbo",
+    "silabas": ["ce", "der"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 354,
+    "verbete": "cedo",
+    "categoria": "adverbio",
+    "silabas": ["ce", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 355,
+    "verbete": "cena",
+    "categoria": "substantivo",
+    "silabas": ["ce", "na"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 356,
+    "verbete": "chance",
+    "categoria": "substantivo",
+    "silabas": ["chan", "ce"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 357,
+    "verbete": "chegar",
+    "formasAlternativas": ["chega", "chegou"],
+    "categoria": "verbo",
+    "silabas": ["che", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 358,
+    "verbete": "cheiro",
+    "categoria": "substantivo",
+    "silabas": ["chei", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 359,
+    "verbete": "choque",
+    "categoria": "substantivo",
+    "silabas": ["cho", "que"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 360,
+    "verbete": "chão",
+    "categoria": "substantivo",
+    "silabas": ["chão"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 361,
+    "verbete": "ciclo",
+    "categoria": "substantivo",
+    "silabas": ["ci", "clo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 362,
+    "verbete": "cinco",
+    "categoria": "pronome",
+    "silabas": ["cin", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 363,
+    "verbete": "cintura",
+    "categoria": "substantivo",
+    "silabas": ["cin", "tu", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 364,
+    "verbete": "circunstância",
+    "formasAlternativas": ["circunstâncias"],
+    "categoria": "substantivo",
+    "silabas": ["cir", "cuns", "tân", "cia"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 365,
+    "verbete": "clamor",
+    "formasAlternativas": ["clamores"],
+    "categoria": "substantivo",
+    "silabas": ["cla", "mor"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 366,
+    "verbete": "claridade",
+    "categoria": "substantivo",
+    "silabas": ["cla", "ri", "da", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 367,
+    "verbete": "claro",
+    "formasAlternativas": ["clara"],
+    "categoria": "adjetivo",
+    "silabas": ["cla", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 368,
+    "verbete": "clichê",
+    "categoria": "substantivo",
+    "silabas": ["cli", "chê"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 369,
+    "verbete": "cobrir",
+    "formasAlternativas": ["cobre"],
+    "categoria": "verbo",
+    "silabas": ["co", "brir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 370,
+    "verbete": "coelho",
+    "categoria": "substantivo",
+    "silabas": ["co", "e", "lho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 371,
+    "verbete": "coisa",
+    "formasAlternativas": ["coisas"],
+    "categoria": "substantivo",
+    "silabas": ["coi", "sa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 372,
+    "verbete": "colar",
+    "categoria": "verbo",
+    "silabas": ["co", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 373,
+    "verbete": "colocar",
+    "formasAlternativas": ["coloco"],
+    "categoria": "verbo",
+    "silabas": ["co", "lo", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 374,
+    "verbete": "colérico",
+    "formasAlternativas": ["colérica"],
+    "categoria": "adjetivo",
+    "silabas": ["co", "lé", "ri", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 375,
+    "verbete": "combate",
+    "categoria": "substantivo",
+    "silabas": ["com", "ba", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 376,
+    "verbete": "combativo",
+    "formasAlternativas": ["combativa"],
+    "categoria": "adjetivo",
+    "silabas": ["com", "ba", "ti", "vo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 377,
+    "verbete": "começar",
+    "formasAlternativas": ["começa", "começou"],
+    "categoria": "verbo",
+    "silabas": ["co", "me", "çar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 378,
+    "verbete": "começo",
+    "categoria": "substantivo",
+    "silabas": ["co", "me", "ço"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 379,
+    "verbete": "comida",
+    "categoria": "substantivo",
+    "silabas": ["co", "mi", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 380,
+    "verbete": "compulsão",
+    "categoria": "substantivo",
+    "silabas": ["com", "pul", "são"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 381,
+    "verbete": "congelado",
+    "formasAlternativas": ["congelada"],
+    "categoria": "adjetivo",
+    "silabas": ["con", "ge", "la", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 382,
+    "verbete": "conquistar",
+    "categoria": "verbo",
+    "silabas": ["con", "quis", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 383,
+    "verbete": "consciente",
+    "categoria": "adjetivo",
+    "silabas": ["cons", "ci", "en", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 384,
+    "verbete": "consolar",
+    "categoria": "verbo",
+    "silabas": ["con", "so", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 385,
+    "verbete": "contar",
+    "formasAlternativas": ["conta", "conte"],
+    "categoria": "verbo",
+    "silabas": ["con", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 386,
+    "verbete": "conter",
+    "formasAlternativas": ["contida"],
+    "categoria": "verbo",
+    "silabas": ["con", "ter"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 387,
+    "verbete": "contigo",
+    "categoria": "pronome",
+    "silabas": ["con", "ti", "go"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 388,
+    "verbete": "continuar",
+    "formasAlternativas": ["continuo"],
+    "categoria": "verbo",
+    "silabas": ["con", "ti", "nu", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 389,
+    "verbete": "contradição",
+    "categoria": "substantivo",
+    "silabas": ["con", "tra", "di", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 390,
+    "verbete": "convencer",
+    "categoria": "verbo",
+    "silabas": ["con", "ven", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 391,
+    "verbete": "conversa",
+    "categoria": "substantivo",
+    "silabas": ["con", "ver", "sa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 392,
+    "verbete": "copo",
+    "categoria": "substantivo",
+    "silabas": ["co", "po"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 393,
+    "verbete": "cor",
+    "formasAlternativas": ["cores"],
+    "categoria": "substantivo",
+    "silabas": ["cor"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 394,
+    "verbete": "coragem",
+    "categoria": "substantivo",
+    "silabas": ["co", "ra", "gem"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 395,
+    "verbete": "cordão",
+    "formasAlternativas": ["cordões"],
+    "categoria": "substantivo",
+    "silabas": ["cor", "dão"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 396,
+    "verbete": "corvo",
+    "categoria": "substantivo",
+    "silabas": ["cor", "vo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 397,
+    "verbete": "costume",
+    "formasAlternativas": ["costumes"],
+    "categoria": "substantivo",
+    "silabas": ["cos", "tu", "me"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 398,
+    "verbete": "crescer",
+    "categoria": "verbo",
+    "silabas": ["cres", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 399,
+    "verbete": "criança",
+    "categoria": "substantivo",
+    "silabas": ["cri", "an", "ça"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 400,
+    "verbete": "cuidar",
+    "formasAlternativas": ["cuida", "cuido"],
+    "categoria": "verbo",
+    "silabas": ["cui", "dar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 401,
+    "verbete": "câmera",
+    "categoria": "substantivo",
+    "silabas": ["câ", "me", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 402,
+    "verbete": "dama",
+    "categoria": "substantivo",
+    "silabas": ["da", "ma"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 403,
+    "verbete": "dança",
+    "categoria": "substantivo",
+    "silabas": ["dan", "ça"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 404,
+    "verbete": "daqui",
+    "categoria": "adverbio",
+    "silabas": ["da", "qui"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 405,
+    "verbete": "dar",
+    "formasAlternativas": ["dou"],
+    "categoria": "verbo",
+    "silabas": ["dar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 406,
+    "verbete": "de",
+    "formasAlternativas": ["daquela", "das", "dela", "disso", "dos"],
+    "categoria": "preposicao",
+    "silabas": ["de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 407,
+    "verbete": "decadente",
+    "categoria": "adjetivo",
+    "silabas": ["de", "ca", "den", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 408,
+    "verbete": "decidir",
+    "formasAlternativas": ["decidiu"],
+    "categoria": "verbo",
+    "silabas": ["de", "ci", "dir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 409,
+    "verbete": "decifrar",
+    "formasAlternativas": ["decifra"],
+    "categoria": "verbo",
+    "silabas": ["de", "ci", "frar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 410,
+    "verbete": "defeito",
+    "formasAlternativas": ["defeitos"],
+    "categoria": "substantivo",
+    "silabas": ["de", "fei", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 411,
+    "verbete": "deitar",
+    "categoria": "verbo",
+    "silabas": ["dei", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 412,
+    "verbete": "demais",
+    "categoria": "adverbio",
+    "silabas": ["de", "mais"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 413,
+    "verbete": "demarcar",
+    "formasAlternativas": ["demarcando"],
+    "categoria": "verbo",
+    "silabas": ["de", "mar", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 414,
+    "verbete": "demora",
+    "categoria": "substantivo",
+    "silabas": ["de", "mo", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 415,
+    "verbete": "depressa",
+    "categoria": "adverbio",
+    "silabas": ["de", "pres", "sa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 416,
+    "verbete": "derrotar",
+    "formasAlternativas": ["derrotado"],
+    "categoria": "verbo",
+    "silabas": ["der", "ro", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 417,
+    "verbete": "desafio",
+    "categoria": "substantivo",
+    "silabas": ["de", "sa", "fi", "o"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 418,
+    "verbete": "desagradável",
+    "categoria": "adjetivo",
+    "silabas": ["de", "sa", "gra", "dá", "vel"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 419,
+    "verbete": "descobrir",
+    "formasAlternativas": ["descubro"],
+    "categoria": "verbo",
+    "silabas": ["des", "co", "brir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 420,
+    "verbete": "desconcertante",
+    "categoria": "adjetivo",
+    "silabas": ["des", "con", "cer", "tan", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 421,
+    "verbete": "desconfortável",
+    "categoria": "adjetivo",
+    "silabas": ["des", "con", "for", "tá", "vel"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 422,
+    "verbete": "desconstruir",
+    "formasAlternativas": ["desconstruindo"],
+    "categoria": "verbo",
+    "silabas": ["des", "cons", "truir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 423,
+    "verbete": "desde",
+    "categoria": "preposicao",
+    "silabas": ["des", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 424,
+    "verbete": "desejo",
+    "categoria": "substantivo",
+    "silabas": ["de", "se", "jo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 425,
+    "verbete": "desenho",
+    "categoria": "substantivo",
+    "silabas": ["de", "se", "nho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 426,
+    "verbete": "deserto",
+    "categoria": "adjetivo",
+    "silabas": ["de", "ser", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 427,
+    "verbete": "desfazer",
+    "formasAlternativas": ["desfaz"],
+    "categoria": "verbo",
+    "silabas": ["des", "fa", "zer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 428,
+    "verbete": "desistir",
+    "categoria": "verbo",
+    "silabas": ["de", "sis", "tir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 429,
+    "verbete": "despedaçar",
+    "categoria": "verbo",
+    "silabas": ["des", "pe", "da", "çar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 430,
+    "verbete": "despeito",
+    "categoria": "substantivo",
+    "silabas": ["des", "pei", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 431,
+    "verbete": "despertar",
+    "categoria": "verbo",
+    "silabas": ["des", "per", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 432,
+    "verbete": "despir",
+    "formasAlternativas": ["despe"],
+    "categoria": "verbo",
+    "silabas": ["des", "pir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 433,
+    "verbete": "devagar",
+    "categoria": "adverbio",
+    "silabas": ["de", "va", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 434,
+    "verbete": "direto",
+    "formasAlternativas": ["direta"],
+    "categoria": "adjetivo",
+    "silabas": ["di", "re", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 435,
+    "verbete": "disfarçar",
+    "formasAlternativas": ["disfarça"],
+    "categoria": "verbo",
+    "silabas": ["dis", "far", "çar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 436,
+    "verbete": "dissecar",
+    "formasAlternativas": ["dissequei"],
+    "categoria": "verbo",
+    "silabas": ["dis", "se", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 437,
+    "verbete": "dissimular",
+    "categoria": "verbo",
+    "silabas": ["dis", "si", "mu", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 438,
+    "verbete": "distrair",
+    "formasAlternativas": ["distraio"],
+    "categoria": "verbo",
+    "silabas": ["dis", "tra", "ir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 439,
+    "verbete": "divertir",
+    "categoria": "verbo",
+    "silabas": ["di", "ver", "tir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 440,
+    "verbete": "dividir",
+    "formasAlternativas": ["dividiu"],
+    "categoria": "verbo",
+    "silabas": ["di", "vi", "dir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 441,
+    "verbete": "doente",
+    "categoria": "adjetivo",
+    "silabas": ["do", "en", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 442,
+    "verbete": "doido",
+    "formasAlternativas": ["doida"],
+    "categoria": "adjetivo",
+    "silabas": ["doi", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 443,
+    "verbete": "dois",
+    "formasAlternativas": ["duas"],
+    "categoria": "pronome",
+    "silabas": ["dois"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 444,
+    "verbete": "domesticar",
+    "formasAlternativas": ["domestiquei"],
+    "categoria": "verbo",
+    "silabas": ["do", "mes", "ti", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 445,
+    "verbete": "dono",
+    "categoria": "substantivo",
+    "silabas": ["do", "no"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 446,
+    "verbete": "dormir",
+    "formasAlternativas": ["dorme"],
+    "categoria": "verbo",
+    "silabas": ["dor", "mir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 447,
+    "verbete": "dourado",
+    "formasAlternativas": ["dourada"],
+    "categoria": "adjetivo",
+    "silabas": ["dou", "ra", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 448,
+    "verbete": "durar",
+    "categoria": "verbo",
+    "silabas": ["du", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 449,
+    "verbete": "educado",
+    "formasAlternativas": ["educada"],
+    "categoria": "adjetivo",
+    "silabas": ["e", "du", "ca", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 450,
+    "verbete": "eis",
+    "categoria": "adverbio",
+    "silabas": ["eis"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 451,
+    "verbete": "ela",
+    "categoria": "pronome",
+    "silabas": ["e", "la"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 452,
+    "verbete": "em",
+    "formasAlternativas": ["nessa", "nos", "numa"],
+    "categoria": "preposicao",
+    "silabas": ["em"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 453,
+    "verbete": "embalagem",
+    "categoria": "substantivo",
+    "silabas": ["em", "ba", "la", "gem"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 454,
+    "verbete": "embalar",
+    "formasAlternativas": ["embala"],
+    "categoria": "verbo",
+    "silabas": ["em", "ba", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 455,
+    "verbete": "emboscada",
+    "categoria": "substantivo",
+    "silabas": ["em", "bos", "ca", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 456,
+    "verbete": "encarar",
+    "categoria": "verbo",
+    "silabas": ["en", "ca", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 457,
+    "verbete": "encontrar",
+    "categoria": "verbo",
+    "silabas": ["en", "con", "trar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 458,
+    "verbete": "enganar",
+    "formasAlternativas": ["engane"],
+    "categoria": "verbo",
+    "silabas": ["en", "ga", "nar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 459,
+    "verbete": "enquanto",
+    "categoria": "conjuncao",
+    "silabas": ["en", "quan", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 460,
+    "verbete": "ensaiar",
+    "formasAlternativas": ["ensaiado"],
+    "categoria": "verbo",
+    "silabas": ["en", "sai", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 461,
+    "verbete": "ensejo",
+    "categoria": "substantivo",
+    "silabas": ["en", "se", "jo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 462,
+    "verbete": "ensinar",
+    "formasAlternativas": ["ensinaram"],
+    "categoria": "verbo",
+    "silabas": ["en", "si", "nar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 463,
+    "verbete": "entender",
+    "formasAlternativas": ["entende"],
+    "categoria": "verbo",
+    "silabas": ["en", "ten", "der"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 464,
+    "verbete": "entendo",
+    "formasAlternativas": ["entenda"],
+    "categoria": "adjetivo",
+    "silabas": ["en", "ten", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 465,
+    "verbete": "entre",
+    "categoria": "preposicao",
+    "silabas": ["en", "tre"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 466,
+    "verbete": "entrelaçar",
+    "categoria": "verbo",
+    "silabas": ["en", "tre", "la", "çar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 467,
+    "verbete": "enxergar",
+    "formasAlternativas": ["enxerga", "enxergo"],
+    "categoria": "verbo",
+    "silabas": ["en", "xer", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 468,
+    "verbete": "equalizar",
+    "categoria": "verbo",
+    "silabas": ["equa", "li", "zar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 469,
+    "verbete": "equilibrista",
+    "categoria": "substantivo",
+    "silabas": ["e", "qui", "li", "bris", "ta"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 470,
+    "verbete": "erguer",
+    "categoria": "verbo",
+    "silabas": ["er", "guer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 471,
+    "verbete": "esconder",
+    "formasAlternativas": ["escondeu"],
+    "categoria": "verbo",
+    "silabas": ["es", "con", "der"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 472,
+    "verbete": "escorrer",
+    "categoria": "verbo",
+    "silabas": ["es", "cor", "rer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 473,
+    "verbete": "escravo",
+    "formasAlternativas": ["escravos"],
+    "categoria": "substantivo",
+    "silabas": ["es", "cra", "vo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 474,
+    "verbete": "escrever",
+    "formasAlternativas": ["escrito"],
+    "categoria": "verbo",
+    "silabas": ["es", "cre", "ver"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 475,
+    "verbete": "escuro",
+    "categoria": "adjetivo",
+    "silabas": ["es", "cu", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 476,
+    "verbete": "esmagar",
+    "formasAlternativas": ["esmaga"],
+    "categoria": "verbo",
+    "silabas": ["es", "ma", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 477,
+    "verbete": "espelho",
+    "categoria": "substantivo",
+    "silabas": ["es", "pe", "lho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 478,
+    "verbete": "espírito",
+    "formasAlternativas": ["espíritos"],
+    "categoria": "substantivo",
+    "silabas": ["es", "pí", "ri", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 479,
+    "verbete": "esquina",
+    "categoria": "substantivo",
+    "silabas": ["es", "qui", "na"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 480,
+    "verbete": "estrada",
+    "categoria": "substantivo",
+    "silabas": ["es", "tra", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 481,
+    "verbete": "estranho",
+    "categoria": "adjetivo",
+    "silabas": ["es", "tra", "nho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 482,
+    "verbete": "estátua",
+    "categoria": "substantivo",
+    "silabas": ["es", "tá", "tu", "a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 483,
+    "verbete": "existir",
+    "formasAlternativas": ["existe"],
+    "categoria": "verbo",
+    "silabas": ["exis", "tir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 484,
+    "verbete": "explicação",
+    "categoria": "substantivo",
+    "silabas": ["ex", "pli", "ca", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 485,
+    "verbete": "explodir",
+    "formasAlternativas": ["explodo"],
+    "categoria": "verbo",
+    "silabas": ["ex", "plo", "dir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 486,
+    "verbete": "explorar",
+    "formasAlternativas": ["explorando"],
+    "categoria": "verbo",
+    "silabas": ["ex", "plo", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 487,
+    "verbete": "falta",
+    "categoria": "substantivo",
+    "silabas": ["fal", "ta"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 488,
+    "verbete": "fantasma",
+    "formasAlternativas": ["fantasmas"],
+    "categoria": "substantivo",
+    "silabas": ["fan", "tas", "ma"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 489,
+    "verbete": "fase",
+    "formasAlternativas": ["fases"],
+    "categoria": "substantivo",
+    "silabas": ["fa", "se"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 490,
+    "verbete": "feio",
+    "categoria": "adjetivo",
+    "silabas": ["fei", "o"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 491,
+    "verbete": "fermata",
+    "categoria": "substantivo",
+    "silabas": ["fer", "ma", "ta"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 492,
+    "verbete": "ferro",
+    "categoria": "substantivo",
+    "silabas": ["fer", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 493,
+    "verbete": "ferver",
+    "categoria": "verbo",
+    "silabas": ["fer", "ver"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 494,
+    "verbete": "festa",
+    "categoria": "substantivo",
+    "silabas": ["fes", "ta"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 495,
+    "verbete": "filho",
+    "formasAlternativas": ["filhos"],
+    "categoria": "substantivo",
+    "silabas": ["fi", "lho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 496,
+    "verbete": "filme",
+    "categoria": "substantivo",
+    "silabas": ["fil", "me"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 497,
+    "verbete": "final",
+    "categoria": "substantivo",
+    "silabas": ["fi", "nal"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 498,
+    "verbete": "fingir",
+    "formasAlternativas": ["fingindo"],
+    "categoria": "verbo",
+    "silabas": ["fin", "gir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 499,
+    "verbete": "flor",
+    "categoria": "substantivo",
+    "silabas": ["flor"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 500,
+    "verbete": "florescer",
+    "formasAlternativas": ["floresce"],
+    "categoria": "verbo",
+    "silabas": ["flo", "res", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 501,
+    "verbete": "fluxo",
+    "categoria": "substantivo",
+    "silabas": ["flu", "xo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 502,
+    "verbete": "fome",
+    "categoria": "substantivo",
+    "silabas": ["fo", "me"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 503,
+    "verbete": "forma",
+    "categoria": "substantivo",
+    "silabas": ["for", "ma"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 504,
+    "verbete": "forte",
+    "formasAlternativas": ["fortes"],
+    "categoria": "adjetivo",
+    "silabas": ["for", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 505,
+    "verbete": "frase",
+    "formasAlternativas": ["frases"],
+    "categoria": "substantivo",
+    "silabas": ["fra", "se"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 506,
+    "verbete": "frequência",
+    "categoria": "substantivo",
+    "silabas": ["fre", "quên", "cia"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 507,
+    "verbete": "fresta",
+    "categoria": "substantivo",
+    "silabas": ["fres", "ta"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 508,
+    "verbete": "frio",
+    "formasAlternativas": ["frias"],
+    "categoria": "adjetivo",
+    "silabas": ["fri", "o"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 509,
+    "verbete": "fugir",
+    "formasAlternativas": ["foge"],
+    "categoria": "verbo",
+    "silabas": ["fu", "gir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 510,
+    "verbete": "fundo",
+    "categoria": "substantivo",
+    "silabas": ["fun", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 511,
+    "verbete": "futuro",
+    "categoria": "adjetivo",
+    "silabas": ["fu", "tu", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 512,
+    "verbete": "fácil",
+    "categoria": "adjetivo",
+    "silabas": ["fá", "cil"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 513,
+    "verbete": "gaiola",
+    "categoria": "substantivo",
+    "silabas": ["gai", "o", "la"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 514,
+    "verbete": "ganhar",
+    "formasAlternativas": ["ganha"],
+    "categoria": "verbo",
+    "silabas": ["ga", "nhar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 515,
+    "verbete": "gente",
+    "categoria": "substantivo",
+    "silabas": ["gen", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 516,
+    "verbete": "gostar",
+    "formasAlternativas": ["gostou"],
+    "categoria": "verbo",
+    "silabas": ["gos", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 517,
+    "verbete": "gosto",
+    "categoria": "substantivo",
+    "silabas": ["gos", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 518,
+    "verbete": "gozo",
+    "categoria": "substantivo",
+    "silabas": ["go", "zo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 519,
+    "verbete": "grande",
+    "categoria": "adjetivo",
+    "silabas": ["gran", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 520,
+    "verbete": "gravar",
+    "categoria": "verbo",
+    "silabas": ["gra", "var"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 521,
+    "verbete": "grito",
+    "formasAlternativas": ["gritos"],
+    "categoria": "substantivo",
+    "silabas": ["gri", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 522,
+    "verbete": "guardar",
+    "formasAlternativas": ["guardo"],
+    "categoria": "verbo",
+    "silabas": ["guar", "dar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 523,
+    "verbete": "guerra",
+    "categoria": "substantivo",
+    "silabas": ["guer", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 524,
+    "verbete": "guerreiro",
+    "formasAlternativas": ["guerreiros"],
+    "categoria": "substantivo",
+    "silabas": ["guer", "rei", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 525,
+    "verbete": "haver",
+    "formasAlternativas": ["houve", "houvesse"],
+    "categoria": "verbo",
+    "silabas": ["ha", "ver"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 526,
+    "verbete": "herói",
+    "formasAlternativas": ["heróis"],
+    "categoria": "substantivo",
+    "silabas": ["he", "rói"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 527,
+    "verbete": "homem",
+    "formasAlternativas": ["homens"],
+    "categoria": "substantivo",
+    "silabas": ["ho", "mem"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 528,
+    "verbete": "horário",
+    "formasAlternativas": ["horários"],
+    "categoria": "substantivo",
+    "silabas": ["ho", "rá", "rio"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 529,
+    "verbete": "hábito",
+    "formasAlternativas": ["hábitos"],
+    "categoria": "substantivo",
+    "silabas": ["há", "bi", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 530,
+    "verbete": "igual",
+    "formasAlternativas": ["iguais"],
+    "categoria": "adjetivo",
+    "silabas": ["i", "gual"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 531,
+    "verbete": "imenso",
+    "categoria": "adjetivo",
+    "silabas": ["i", "men", "so"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 532,
+    "verbete": "impessoal",
+    "formasAlternativas": ["impessoais"],
+    "categoria": "adjetivo",
+    "silabas": ["im", "pes", "so", "al"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 533,
+    "verbete": "importante",
+    "categoria": "adjetivo",
+    "silabas": ["im", "por", "tan", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 534,
+    "verbete": "inclusive",
+    "categoria": "adverbio",
+    "silabas": ["in", "clu", "si", "ve"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 535,
+    "verbete": "inconsequente",
+    "categoria": "adverbio",
+    "silabas": ["in", "con", "se", "quen", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 536,
+    "verbete": "insano",
+    "formasAlternativas": ["insana"],
+    "categoria": "adjetivo",
+    "silabas": ["in", "sa", "no"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 537,
+    "verbete": "insistente",
+    "categoria": "adjetivo",
+    "silabas": ["in", "sis", "ten", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 538,
+    "verbete": "insistir",
+    "formasAlternativas": ["insisto"],
+    "categoria": "verbo",
+    "silabas": ["in", "sis", "tir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 539,
+    "verbete": "instante",
+    "categoria": "substantivo",
+    "silabas": ["ins", "tan", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 540,
+    "verbete": "instrução",
+    "formasAlternativas": ["instruções"],
+    "categoria": "substantivo",
+    "silabas": ["ins", "tru", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 541,
+    "verbete": "insuportável",
+    "categoria": "adjetivo",
+    "silabas": ["in", "su", "por", "tá", "vel"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 542,
+    "verbete": "inteiro",
+    "categoria": "adjetivo",
+    "silabas": ["in", "tei", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 543,
+    "verbete": "intensificar",
+    "formasAlternativas": ["intensifica"],
+    "categoria": "verbo",
+    "silabas": ["in", "ten", "si", "fi", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 544,
+    "verbete": "interagir",
+    "formasAlternativas": ["interagindo"],
+    "categoria": "verbo",
+    "silabas": ["in", "te", "ra", "gir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 545,
+    "verbete": "interessar",
+    "formasAlternativas": ["interessa"],
+    "categoria": "verbo",
+    "silabas": ["in", "te", "res", "sar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 546,
+    "verbete": "interesse",
+    "formasAlternativas": ["interesses"],
+    "categoria": "substantivo",
+    "silabas": ["in", "te", "res", "se"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 547,
+    "verbete": "isolamento",
+    "categoria": "substantivo",
+    "silabas": ["i", "so", "la", "men", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 548,
+    "verbete": "jeito",
+    "categoria": "substantivo",
+    "silabas": ["jei", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 549,
+    "verbete": "jogar",
+    "categoria": "verbo",
+    "silabas": ["jo", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 550,
+    "verbete": "jogo",
+    "categoria": "substantivo",
+    "silabas": ["jo", "go"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 551,
+    "verbete": "jorrar",
+    "categoria": "verbo",
+    "silabas": ["jor", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 552,
+    "verbete": "jugular",
+    "categoria": "substantivo",
+    "silabas": ["ju", "gu", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 553,
+    "verbete": "junto",
+    "categoria": "adverbio",
+    "silabas": ["jun", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 554,
+    "verbete": "jurar",
+    "formasAlternativas": ["jura"],
+    "categoria": "verbo",
+    "silabas": ["ju", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 555,
+    "verbete": "lado",
+    "categoria": "substantivo",
+    "silabas": ["la", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 556,
+    "verbete": "lento",
+    "formasAlternativas": ["lenta"],
+    "categoria": "adjetivo",
+    "silabas": ["len", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 557,
+    "verbete": "levante",
+    "categoria": "substantivo",
+    "silabas": ["le", "van", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 558,
+    "verbete": "leve",
+    "categoria": "adjetivo",
+    "silabas": ["le", "ve"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 559,
+    "verbete": "ligar",
+    "formasAlternativas": ["ligou"],
+    "categoria": "verbo",
+    "silabas": ["li", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 560,
+    "verbete": "lindo",
+    "categoria": "adjetivo",
+    "silabas": ["lin", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 561,
+    "verbete": "livre",
+    "formasAlternativas": ["livres"],
+    "categoria": "adjetivo",
+    "silabas": ["li", "vre"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 562,
+    "verbete": "lição",
+    "categoria": "substantivo",
+    "silabas": ["li", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 563,
+    "verbete": "lobo",
+    "formasAlternativas": ["loba"],
+    "categoria": "substantivo",
+    "silabas": ["lo", "bo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 564,
+    "verbete": "logo",
+    "categoria": "adverbio",
+    "silabas": ["lo", "go"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 565,
+    "verbete": "lucrar",
+    "categoria": "verbo",
+    "silabas": ["lu", "crar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 566,
+    "verbete": "madrugada",
+    "categoria": "substantivo",
+    "silabas": ["ma", "dru", "ga", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 567,
+    "verbete": "mal",
+    "categoria": "adverbio",
+    "silabas": ["mal"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 568,
+    "verbete": "maluco",
+    "formasAlternativas": ["malucas"],
+    "categoria": "adjetivo",
+    "silabas": ["ma", "lu", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 569,
+    "verbete": "maneira",
+    "categoria": "substantivo",
+    "silabas": ["ma", "nei", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 570,
+    "verbete": "manter",
+    "categoria": "verbo",
+    "silabas": ["man", "ter"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 571,
+    "verbete": "manual",
+    "categoria": "adjetivo",
+    "silabas": ["ma", "nu", "al"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 572,
+    "verbete": "mar",
+    "categoria": "substantivo",
+    "silabas": ["mar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 573,
+    "verbete": "marca",
+    "formasAlternativas": ["marcas"],
+    "categoria": "substantivo",
+    "silabas": ["mar", "ca"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 574,
+    "verbete": "maremoto",
+    "categoria": "substantivo",
+    "silabas": ["ma", "re", "mo", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 575,
+    "verbete": "matar",
+    "formasAlternativas": ["mata", "matando"],
+    "categoria": "verbo",
+    "silabas": ["ma", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 576,
+    "verbete": "meia",
+    "formasAlternativas": ["meias"],
+    "categoria": "substantivo",
+    "silabas": ["mei", "a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 577,
+    "verbete": "meio",
+    "categoria": "adverbio",
+    "silabas": ["mei", "o"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 578,
+    "verbete": "melhorar",
+    "categoria": "verbo",
+    "silabas": ["me", "lho", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 579,
+    "verbete": "memória",
+    "formasAlternativas": ["memórias"],
+    "categoria": "substantivo",
+    "silabas": ["me", "mó", "ria"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 580,
+    "verbete": "mente",
+    "categoria": "substantivo",
+    "silabas": ["men", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 581,
+    "verbete": "mercê",
+    "categoria": "substantivo",
+    "silabas": ["mer", "cê"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 582,
+    "verbete": "merecer",
+    "formasAlternativas": ["merece"],
+    "categoria": "verbo",
+    "silabas": ["me", "re", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 583,
+    "verbete": "mergulhar",
+    "formasAlternativas": ["mergulhada"],
+    "categoria": "verbo",
+    "silabas": ["mer", "gu", "lhar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 584,
+    "verbete": "mesa",
+    "categoria": "substantivo",
+    "silabas": ["me", "sa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 585,
+    "verbete": "mestrado",
+    "categoria": "substantivo",
+    "silabas": ["mes", "tra", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 586,
+    "verbete": "metade",
+    "categoria": "substantivo",
+    "silabas": ["me", "ta", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 587,
+    "verbete": "metal",
+    "categoria": "substantivo",
+    "silabas": ["me", "tal"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 588,
+    "verbete": "mexer",
+    "formasAlternativas": ["mexe"],
+    "categoria": "verbo",
+    "silabas": ["me", "xer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 589,
+    "verbete": "minuto",
+    "categoria": "substantivo",
+    "silabas": ["mi", "nu", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 590,
+    "verbete": "modificar",
+    "formasAlternativas": ["modificando"],
+    "categoria": "verbo",
+    "silabas": ["mo", "di", "fi", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 591,
+    "verbete": "momento",
+    "categoria": "substantivo",
+    "silabas": ["mo", "men", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 592,
+    "verbete": "morrer",
+    "formasAlternativas": ["morri"],
+    "categoria": "verbo",
+    "silabas": ["mor", "rer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 593,
+    "verbete": "morte",
+    "categoria": "substantivo",
+    "silabas": ["mor", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 594,
+    "verbete": "mostrar",
+    "formasAlternativas": ["mostre"],
+    "categoria": "verbo",
+    "silabas": ["mos", "trar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 595,
+    "verbete": "motivo",
+    "formasAlternativas": ["motivos"],
+    "categoria": "substantivo",
+    "silabas": ["mo", "ti", "vo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 596,
+    "verbete": "mover",
+    "formasAlternativas": ["mova"],
+    "categoria": "verbo",
+    "silabas": ["mo", "ver"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 597,
+    "verbete": "mudança",
+    "categoria": "substantivo",
+    "silabas": ["mu", "dan", "ça"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 598,
+    "verbete": "mudo",
+    "formasAlternativas": ["mudos"],
+    "categoria": "adjetivo",
+    "silabas": ["mu", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 599,
+    "verbete": "murchar",
+    "categoria": "verbo",
+    "silabas": ["mur", "char"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 600,
+    "verbete": "mágoa",
+    "categoria": "substantivo",
+    "silabas": ["má", "go", "a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 601,
+    "verbete": "máscara",
+    "categoria": "substantivo",
+    "silabas": ["más", "ca", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 602,
+    "verbete": "mês",
+    "formasAlternativas": ["meses"],
+    "categoria": "substantivo",
+    "silabas": ["mês"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 603,
+    "verbete": "música",
+    "categoria": "substantivo",
+    "silabas": ["mú", "si", "ca"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 604,
+    "verbete": "namorado",
+    "categoria": "substantivo",
+    "silabas": ["na", "mo", "ra", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 605,
+    "verbete": "nariz",
+    "categoria": "substantivo",
+    "silabas": ["na", "riz"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 606,
+    "verbete": "nascer",
+    "formasAlternativas": ["nasce"],
+    "categoria": "verbo",
+    "silabas": ["nas", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 607,
+    "verbete": "necessário",
+    "categoria": "adjetivo",
+    "silabas": ["ne", "ces", "sá", "rio"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 608,
+    "verbete": "negar",
+    "categoria": "verbo",
+    "silabas": ["ne", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 609,
+    "verbete": "negócio",
+    "categoria": "substantivo",
+    "silabas": ["ne", "gó", "cio"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 610,
+    "verbete": "nenhum",
+    "formasAlternativas": ["nenhuma"],
+    "categoria": "pronome",
+    "silabas": ["ne", "nhum"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 611,
+    "verbete": "ninguém",
+    "categoria": "pronome",
+    "silabas": ["nin", "guém"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 612,
+    "verbete": "noite",
+    "categoria": "substantivo",
+    "silabas": ["noi", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 613,
+    "verbete": "normal",
+    "categoria": "adjetivo",
+    "silabas": ["nor", "mal"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 614,
+    "verbete": "nosso",
+    "formasAlternativas": ["nossas"],
+    "categoria": "pronome",
+    "silabas": ["nos", "so"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 615,
+    "verbete": "noção",
+    "categoria": "substantivo",
+    "silabas": ["no", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 616,
+    "verbete": "nunca",
+    "categoria": "adverbio",
+    "silabas": ["nun", "ca"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 617,
+    "verbete": "nós",
+    "categoria": "pronome",
+    "silabas": ["nós"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 618,
+    "verbete": "obedecer",
+    "categoria": "verbo",
+    "silabas": ["o", "be", "de", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 619,
+    "verbete": "objeto",
+    "categoria": "substantivo",
+    "silabas": ["ob", "je", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 620,
+    "verbete": "ocupar",
+    "formasAlternativas": ["ocupa"],
+    "categoria": "verbo",
+    "silabas": ["o", "cu", "par"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 621,
+    "verbete": "olhar",
+    "formasAlternativas": ["olhando", "olhei"],
+    "categoria": "verbo",
+    "silabas": ["o", "lhar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 622,
+    "verbete": "onde",
+    "categoria": "pronome",
+    "silabas": ["on", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 623,
+    "verbete": "outrora",
+    "categoria": "adverbio",
+    "silabas": ["ou", "tro", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 624,
+    "verbete": "pairar",
+    "formasAlternativas": ["pairando"],
+    "categoria": "verbo",
+    "silabas": ["pai", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 625,
+    "verbete": "palavra",
+    "formasAlternativas": ["palavras"],
+    "categoria": "substantivo",
+    "silabas": ["pa", "la", "vra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 626,
+    "verbete": "parada",
+    "categoria": "substantivo",
+    "silabas": ["pa", "ra", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 627,
+    "verbete": "parar",
+    "formasAlternativas": ["pare"],
+    "categoria": "verbo",
+    "silabas": ["pa", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 628,
+    "verbete": "parte",
+    "categoria": "substantivo",
+    "silabas": ["par", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 629,
+    "verbete": "partir",
+    "formasAlternativas": ["partiu"],
+    "categoria": "verbo",
+    "silabas": ["par", "tir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 630,
+    "verbete": "passagem",
+    "categoria": "substantivo",
+    "silabas": ["pas", "sa", "gem"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 631,
+    "verbete": "passear",
+    "formasAlternativas": ["passeiam"],
+    "categoria": "verbo",
+    "silabas": ["pas", "se", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 632,
+    "verbete": "passo",
+    "categoria": "substantivo",
+    "silabas": ["pas", "so"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 633,
+    "verbete": "patético",
+    "categoria": "adjetivo",
+    "silabas": ["pa", "té", "ti", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 634,
+    "verbete": "pedir",
+    "categoria": "verbo",
+    "silabas": ["pe", "dir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 635,
+    "verbete": "pegar",
+    "formasAlternativas": ["pego"],
+    "categoria": "verbo",
+    "silabas": ["pe", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 636,
+    "verbete": "pele",
+    "categoria": "substantivo",
+    "silabas": ["pe", "le"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 637,
+    "verbete": "pena",
+    "categoria": "substantivo",
+    "silabas": ["pe", "na"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 638,
+    "verbete": "pequeno",
+    "formasAlternativas": ["pequena"],
+    "categoria": "adjetivo",
+    "silabas": ["pe", "que", "no"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 639,
+    "verbete": "perdição",
+    "categoria": "substantivo",
+    "silabas": ["per", "di", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 640,
+    "verbete": "perdoar",
+    "formasAlternativas": ["perdoa"],
+    "categoria": "verbo",
+    "silabas": ["per", "do", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 641,
+    "verbete": "perfeito",
+    "categoria": "adjetivo",
+    "silabas": ["per", "fei", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 642,
+    "verbete": "perguntar",
+    "formasAlternativas": ["pergunta"],
+    "categoria": "verbo",
+    "silabas": ["per", "gun", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 643,
+    "verbete": "pertencer",
+    "formasAlternativas": ["pertenço"],
+    "categoria": "verbo",
+    "silabas": ["per", "ten", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 644,
+    "verbete": "perto",
+    "categoria": "adverbio",
+    "silabas": ["per", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 645,
+    "verbete": "pesar",
+    "formasAlternativas": ["pesado"],
+    "categoria": "verbo",
+    "silabas": ["pe", "sar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 646,
+    "verbete": "placa",
+    "formasAlternativas": ["placas"],
+    "categoria": "substantivo",
+    "silabas": ["pla", "ca"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 647,
+    "verbete": "porque",
+    "categoria": "conjuncao",
+    "silabas": ["por", "que"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 648,
+    "verbete": "porquê",
+    "categoria": "substantivo",
+    "silabas": ["por", "quê"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 649,
+    "verbete": "possuir",
+    "formasAlternativas": ["possui", "possuo"],
+    "categoria": "verbo",
+    "silabas": ["pos", "suir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 650,
+    "verbete": "postura",
+    "categoria": "substantivo",
+    "silabas": ["pos", "tu", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 651,
+    "verbete": "pouco",
+    "formasAlternativas": ["poucos"],
+    "categoria": "adverbio",
+    "silabas": ["pou", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 652,
+    "verbete": "pragmático",
+    "formasAlternativas": ["pragmática"],
+    "categoria": "adjetivo",
+    "silabas": ["prag", "má", "ti", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 653,
+    "verbete": "pranto",
+    "categoria": "substantivo",
+    "silabas": ["pran", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 654,
+    "verbete": "prece",
+    "formasAlternativas": ["preces"],
+    "categoria": "substantivo",
+    "silabas": ["pre", "ce"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 655,
+    "verbete": "preciso",
+    "categoria": "adjetivo",
+    "silabas": ["pre", "ci", "so"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 656,
+    "verbete": "prendado",
+    "formasAlternativas": ["prendada"],
+    "categoria": "adjetivo",
+    "silabas": ["pren", "da", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 657,
+    "verbete": "preocupar",
+    "categoria": "verbo",
+    "silabas": ["pre", "o", "cu", "par"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 658,
+    "verbete": "presente",
+    "categoria": "adjetivo",
+    "silabas": ["pre", "sen", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 659,
+    "verbete": "pressa",
+    "categoria": "substantivo",
+    "silabas": ["pres", "sa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 660,
+    "verbete": "prever",
+    "categoria": "verbo",
+    "silabas": ["pre", "ver"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 661,
+    "verbete": "previsível",
+    "categoria": "adjetivo",
+    "silabas": ["pre", "vi", "sí", "vel"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 662,
+    "verbete": "prioridade",
+    "formasAlternativas": ["prioridades"],
+    "categoria": "adjetivo",
+    "silabas": ["pri", "o", "ri", "da", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 663,
+    "verbete": "promessa",
+    "formasAlternativas": ["promessas"],
+    "categoria": "substantivo",
+    "silabas": ["pro", "mes", "sa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 664,
+    "verbete": "prometer",
+    "formasAlternativas": ["prometido"],
+    "categoria": "verbo",
+    "silabas": ["pro", "me", "ter"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 665,
+    "verbete": "pronto",
+    "categoria": "adjetivo",
+    "silabas": ["pron", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 666,
+    "verbete": "prorrogar",
+    "categoria": "verbo",
+    "silabas": ["pror", "ro", "gar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 667,
+    "verbete": "próprio",
+    "categoria": "adjetivo",
+    "silabas": ["pró", "prio"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 668,
+    "verbete": "próximo",
+    "formasAlternativas": ["próxima"],
+    "categoria": "adjetivo",
+    "silabas": ["pró", "xi", "mo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 669,
+    "verbete": "pular",
+    "categoria": "verbo",
+    "silabas": ["pu", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 670,
+    "verbete": "pulsar",
+    "categoria": "verbo",
+    "silabas": ["pul", "sar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 671,
+    "verbete": "pupila",
+    "categoria": "substantivo",
+    "silabas": ["pu", "pi", "la"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 672,
+    "verbete": "pálido",
+    "categoria": "adjetivo",
+    "silabas": ["pá", "li", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 673,
+    "verbete": "pé",
+    "formasAlternativas": ["pés"],
+    "categoria": "substantivo",
+    "silabas": ["pé"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 674,
+    "verbete": "pôr",
+    "formasAlternativas": ["posta"],
+    "categoria": "verbo",
+    "silabas": ["pôr"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 675,
+    "verbete": "qual",
+    "categoria": "pronome",
+    "silabas": ["qual"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 676,
+    "verbete": "quanto",
+    "categoria": "pronome",
+    "silabas": ["quan", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 677,
+    "verbete": "quarto",
+    "formasAlternativas": ["quartos"],
+    "categoria": "substantivo",
+    "silabas": ["quar", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 678,
+    "verbete": "quatro",
+    "categoria": "pronome",
+    "silabas": ["qua", "tro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 679,
+    "verbete": "queimar",
+    "categoria": "verbo",
+    "silabas": ["quei", "mar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 680,
+    "verbete": "quente",
+    "categoria": "adjetivo",
+    "silabas": ["quen", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 681,
+    "verbete": "quentura",
+    "categoria": "substantivo",
+    "silabas": ["quen", "tu", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 682,
+    "verbete": "questionar",
+    "categoria": "verbo",
+    "silabas": ["ques", "ti", "o", "nar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 683,
+    "verbete": "quieto",
+    "formasAlternativas": ["quieta"],
+    "categoria": "adjetivo",
+    "silabas": ["qui", "e", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 684,
+    "verbete": "quite",
+    "formasAlternativas": ["quites"],
+    "categoria": "adjetivo",
+    "silabas": ["qui", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 685,
+    "verbete": "quê",
+    "categoria": "pronome",
+    "silabas": ["quê"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 686,
+    "verbete": "racionalizar",
+    "categoria": "verbo",
+    "silabas": ["ra", "ci", "o", "na", "li", "zar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 687,
+    "verbete": "rancor",
+    "formasAlternativas": ["rancores"],
+    "categoria": "substantivo",
+    "silabas": ["ran", "cor"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 688,
+    "verbete": "rapaz",
+    "categoria": "substantivo",
+    "silabas": ["ra", "paz"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 689,
+    "verbete": "rato",
+    "categoria": "substantivo",
+    "silabas": ["ra", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 690,
+    "verbete": "ração",
+    "categoria": "substantivo",
+    "silabas": ["ra", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 691,
+    "verbete": "real",
+    "categoria": "adjetivo",
+    "silabas": ["re", "al"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 692,
+    "verbete": "reação",
+    "categoria": "substantivo",
+    "silabas": ["re", "a", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 693,
+    "verbete": "recobrar",
+    "formasAlternativas": ["recobro"],
+    "categoria": "verbo",
+    "silabas": ["re", "co", "brar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 694,
+    "verbete": "recolher",
+    "formasAlternativas": ["recolhida"],
+    "categoria": "verbo",
+    "silabas": ["re", "co", "lher"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 695,
+    "verbete": "reconhecer",
+    "formasAlternativas": ["reconheci"],
+    "categoria": "verbo",
+    "silabas": ["re", "co", "nhe", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 696,
+    "verbete": "redor",
+    "categoria": "substantivo",
+    "silabas": ["re", "dor"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 697,
+    "verbete": "registrar",
+    "formasAlternativas": ["registra"],
+    "categoria": "verbo",
+    "silabas": ["re", "gis", "trar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 698,
+    "verbete": "regra",
+    "formasAlternativas": ["regras"],
+    "categoria": "substantivo",
+    "silabas": ["re", "gra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 699,
+    "verbete": "relevar",
+    "formasAlternativas": ["releva"],
+    "categoria": "verbo",
+    "silabas": ["re", "le", "var"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 700,
+    "verbete": "render",
+    "categoria": "verbo",
+    "silabas": ["ren", "der"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 701,
+    "verbete": "rendido",
+    "categoria": "adjetivo",
+    "silabas": ["ren", "di", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 702,
+    "verbete": "reparar",
+    "formasAlternativas": ["repara"],
+    "categoria": "verbo",
+    "silabas": ["re", "pa", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 703,
+    "verbete": "repente",
+    "categoria": "substantivo",
+    "silabas": ["re", "pen", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 704,
+    "verbete": "resposta",
+    "categoria": "substantivo",
+    "silabas": ["res", "pos", "ta"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 705,
+    "verbete": "restar",
+    "formasAlternativas": ["restam"],
+    "categoria": "verbo",
+    "silabas": ["res", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 706,
+    "verbete": "resto",
+    "categoria": "substantivo",
+    "silabas": ["res", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 707,
+    "verbete": "retalhar",
+    "formasAlternativas": ["retalhada"],
+    "categoria": "verbo",
+    "silabas": ["re", "ta", "lhar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 708,
+    "verbete": "revelar",
+    "categoria": "verbo",
+    "silabas": ["re", "ve", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 709,
+    "verbete": "rezar",
+    "formasAlternativas": ["reze"],
+    "categoria": "verbo",
+    "silabas": ["re", "zar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 710,
+    "verbete": "rir",
+    "categoria": "verbo",
+    "silabas": ["rir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 711,
+    "verbete": "ritmo",
+    "categoria": "substantivo",
+    "silabas": ["rit", "mo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 712,
+    "verbete": "roda",
+    "categoria": "substantivo",
+    "silabas": ["ro", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 713,
+    "verbete": "rolar",
+    "formasAlternativas": ["rola", "rolando"],
+    "categoria": "verbo",
+    "silabas": ["ro", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 714,
+    "verbete": "rosto",
+    "formasAlternativas": ["rostos"],
+    "categoria": "substantivo",
+    "silabas": ["ros", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 715,
+    "verbete": "rouco",
+    "formasAlternativas": ["rouca"],
+    "categoria": "adjetivo",
+    "silabas": ["rou", "co"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 716,
+    "verbete": "roupa",
+    "categoria": "substantivo",
+    "silabas": ["rou", "pa"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 717,
+    "verbete": "ruim",
+    "categoria": "adjetivo",
+    "silabas": ["ruim"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 718,
+    "verbete": "sacar",
+    "formasAlternativas": ["saquei"],
+    "categoria": "verbo",
+    "silabas": ["sa", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 719,
+    "verbete": "saia",
+    "categoria": "substantivo",
+    "silabas": ["sai", "a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 720,
+    "verbete": "saideira",
+    "categoria": "substantivo",
+    "silabas": ["sai", "dei", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 721,
+    "verbete": "salvação",
+    "categoria": "substantivo",
+    "silabas": ["sal", "va", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 722,
+    "verbete": "saída",
+    "categoria": "substantivo",
+    "silabas": ["sa", "í", "da"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 723,
+    "verbete": "seguir",
+    "formasAlternativas": ["segue", "seguindo", "sigo"],
+    "categoria": "verbo",
+    "silabas": ["se", "guir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 724,
+    "verbete": "sem",
+    "categoria": "preposicao",
+    "silabas": ["sem"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 725,
+    "verbete": "semana",
+    "categoria": "substantivo",
+    "silabas": ["se", "ma", "na"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 726,
+    "verbete": "sensação",
+    "categoria": "substantivo",
+    "silabas": ["sen", "sa", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 727,
+    "verbete": "sentido",
+    "categoria": "substantivo",
+    "silabas": ["sen", "ti", "do"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 728,
+    "verbete": "serva",
+    "categoria": "substantivo",
+    "silabas": ["ser", "va"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 729,
+    "verbete": "servir",
+    "formasAlternativas": ["serve"],
+    "categoria": "verbo",
+    "silabas": ["ser", "vir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 730,
+    "verbete": "sete",
+    "categoria": "pronome",
+    "silabas": ["se", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 731,
+    "verbete": "signo",
+    "categoria": "substantivo",
+    "silabas": ["sig", "no"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 732,
+    "verbete": "simples",
+    "categoria": "adjetivo",
+    "silabas": ["sim", "ples"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 733,
+    "verbete": "sinal",
+    "formasAlternativas": ["sinais"],
+    "categoria": "substantivo",
+    "silabas": ["si", "nal"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 734,
+    "verbete": "situação",
+    "formasAlternativas": ["situações"],
+    "categoria": "substantivo",
+    "silabas": ["si", "tu", "a", "ção"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 735,
+    "verbete": "sob",
+    "categoria": "preposicao",
+    "silabas": ["sob"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 736,
+    "verbete": "sobre",
+    "categoria": "preposicao",
+    "silabas": ["so", "bre"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 737,
+    "verbete": "sol",
+    "categoria": "substantivo",
+    "silabas": ["sol"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 738,
+    "verbete": "solto",
+    "formasAlternativas": ["solta"],
+    "categoria": "adjetivo",
+    "silabas": ["sol", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 739,
+    "verbete": "som",
+    "categoria": "substantivo",
+    "silabas": ["som"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 740,
+    "verbete": "somar",
+    "formasAlternativas": ["somadas"],
+    "categoria": "verbo",
+    "silabas": ["so", "mar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 741,
+    "verbete": "sombra",
+    "categoria": "substantivo",
+    "silabas": ["som", "bra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 742,
+    "verbete": "sonho",
+    "formasAlternativas": ["sonhos"],
+    "categoria": "substantivo",
+    "silabas": ["so", "nho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 743,
+    "verbete": "sono",
+    "categoria": "substantivo",
+    "silabas": ["so", "no"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 744,
+    "verbete": "soprar",
+    "formasAlternativas": ["sopram"],
+    "categoria": "verbo",
+    "silabas": ["so", "prar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 745,
+    "verbete": "sorte",
+    "categoria": "substantivo",
+    "silabas": ["sor", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 746,
+    "verbete": "suar",
+    "formasAlternativas": ["suando"],
+    "categoria": "verbo",
+    "silabas": ["su", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 747,
+    "verbete": "subir",
+    "categoria": "verbo",
+    "silabas": ["su", "bir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 748,
+    "verbete": "suprimir",
+    "formasAlternativas": ["suprimidos"],
+    "categoria": "verbo",
+    "silabas": ["su", "pri", "mir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 749,
+    "verbete": "surgir",
+    "formasAlternativas": ["surgem"],
+    "categoria": "verbo",
+    "silabas": ["sur", "gir"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 750,
+    "verbete": "talento",
+    "categoria": "substantivo",
+    "silabas": ["ta", "len", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 751,
+    "verbete": "talvez",
+    "categoria": "adverbio",
+    "silabas": ["tal", "vez"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 752,
+    "verbete": "tamanho",
+    "categoria": "substantivo",
+    "silabas": ["ta", "ma", "nho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 753,
+    "verbete": "também",
+    "categoria": "adverbio",
+    "silabas": ["tam", "bém"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 754,
+    "verbete": "tarde",
+    "categoria": "adverbio",
+    "silabas": ["tar", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 755,
+    "verbete": "tatuar",
+    "formasAlternativas": ["tatuou"],
+    "categoria": "verbo",
+    "silabas": ["ta", "tu", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 756,
+    "verbete": "temporal",
+    "categoria": "substantivo",
+    "silabas": ["tem", "po", "ral"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 757,
+    "verbete": "tentar",
+    "formasAlternativas": ["tenta", "tentei"],
+    "categoria": "verbo",
+    "silabas": ["ten", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 758,
+    "verbete": "terminar",
+    "formasAlternativas": ["termina"],
+    "categoria": "verbo",
+    "silabas": ["ter", "mi", "nar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 759,
+    "verbete": "terra",
+    "categoria": "substantivo",
+    "silabas": ["ter", "ra"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 760,
+    "verbete": "tirar",
+    "formasAlternativas": ["tira", "tirando"],
+    "categoria": "verbo",
+    "silabas": ["ti", "rar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 761,
+    "verbete": "tocar",
+    "formasAlternativas": ["toca"],
+    "categoria": "verbo",
+    "silabas": ["to", "car"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 762,
+    "verbete": "tom",
+    "categoria": "substantivo",
+    "silabas": ["tom"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 763,
+    "verbete": "torto",
+    "formasAlternativas": ["torta"],
+    "categoria": "adjetivo",
+    "silabas": ["tor", "to"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 764,
+    "verbete": "trabalho",
+    "categoria": "substantivo",
+    "silabas": ["tra", "ba", "lho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 765,
+    "verbete": "transbordar",
+    "formasAlternativas": ["transborda"],
+    "categoria": "verbo",
+    "silabas": ["trans", "bor", "dar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 766,
+    "verbete": "transformar",
+    "formasAlternativas": ["transformei"],
+    "categoria": "verbo",
+    "silabas": ["trans", "for", "mar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 767,
+    "verbete": "transparecer",
+    "categoria": "verbo",
+    "silabas": ["trans", "pa", "re", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 768,
+    "verbete": "transportar",
+    "formasAlternativas": ["transporto"],
+    "categoria": "verbo",
+    "silabas": ["trans", "por", "tar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 769,
+    "verbete": "trazer",
+    "formasAlternativas": ["traz"],
+    "categoria": "verbo",
+    "silabas": ["tra", "zer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 770,
+    "verbete": "tribo",
+    "formasAlternativas": ["tribos"],
+    "categoria": "substantivo",
+    "silabas": ["tri", "bo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 771,
+    "verbete": "triste",
+    "categoria": "adjetivo",
+    "silabas": ["tris", "te"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 772,
+    "verbete": "triz",
+    "categoria": "substantivo",
+    "silabas": ["triz"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 773,
+    "verbete": "três",
+    "categoria": "pronome",
+    "silabas": ["três"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 774,
+    "verbete": "tábua",
+    "categoria": "substantivo",
+    "silabas": ["tá", "bu", "a"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 775,
+    "verbete": "tática",
+    "categoria": "substantivo",
+    "silabas": ["tá", "ti", "ca"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 776,
+    "verbete": "uniforme",
+    "categoria": "substantivo",
+    "silabas": ["u", "ni", "for", "me"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 777,
+    "verbete": "vacilar",
+    "categoria": "verbo",
+    "silabas": ["va", "ci", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 778,
+    "verbete": "valer",
+    "formasAlternativas": ["vale", "valem"],
+    "categoria": "verbo",
+    "silabas": ["va", "ler"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 779,
+    "verbete": "validar",
+    "formasAlternativas": ["valido"],
+    "categoria": "verbo",
+    "silabas": ["va", "li", "dar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 780,
+    "verbete": "valor",
+    "formasAlternativas": ["valores"],
+    "categoria": "substantivo",
+    "silabas": ["va", "lor"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 781,
+    "verbete": "velar",
+    "formasAlternativas": ["velada"],
+    "categoria": "verbo",
+    "silabas": ["ve", "lar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 782,
+    "verbete": "velho",
+    "formasAlternativas": ["velha", "velhos"],
+    "categoria": "adjetivo",
+    "silabas": ["ve", "lho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 783,
+    "verbete": "vencer",
+    "formasAlternativas": ["vença"],
+    "categoria": "verbo",
+    "silabas": ["ven", "cer"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 784,
+    "verbete": "verdadeiro",
+    "categoria": "adjetivo",
+    "silabas": ["ver", "da", "dei", "ro"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 785,
+    "verbete": "vigiar",
+    "formasAlternativas": ["vigio"],
+    "categoria": "verbo",
+    "silabas": ["vi", "gi", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 786,
+    "verbete": "vinho",
+    "categoria": "substantivo",
+    "silabas": ["vi", "nho"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 787,
+    "verbete": "violão",
+    "categoria": "substantivo",
+    "silabas": ["vi", "o", "lão"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 788,
+    "verbete": "voar",
+    "categoria": "verbo",
+    "silabas": ["vo", "ar"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 789,
+    "verbete": "vontade",
+    "formasAlternativas": ["vontades"],
+    "categoria": "substantivo",
+    "silabas": ["von", "ta", "de"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 790,
+    "verbete": "zelo",
+    "categoria": "substantivo",
+    "silabas": ["ze", "lo"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 791,
+    "verbete": "água",
+    "categoria": "substantivo",
+    "silabas": ["á", "gua"],
+    "descricao": "",
+    "exemplo": ""
+  },
+  {
+    "id": 792,
+    "verbete": "último",
+    "formasAlternativas": ["última", "últimos"],
+    "categoria": "adjetivo",
+    "silabas": ["úl", "ti", "mo"],
     "descricao": "",
     "exemplo": ""
   }

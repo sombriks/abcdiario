@@ -1,0 +1,16 @@
+{
+  "id": 20270206,
+  "missoes": [
+    {
+      "categoria": "adjetivo",
+      "quantidade": 7
+    }
+  ],
+  "custos": [
+    {
+      "categoria": "verbo",
+      "quantidade": 1
+    }
+  ],
+  "letra": []
+}

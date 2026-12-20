@@ -1,0 +1,28 @@
+{
+  "id": 20270120,
+  "missoes": [
+    {
+      "categoria": "verbo",
+      "quantidade": 5
+    },
+    {
+      "categoria": "adjetivo",
+      "quantidade": 8
+    },
+    {
+      "categoria": "palavra",
+      "quantidade": 8
+    }
+  ],
+  "custos": [
+    {
+      "categoria": "adverbio",
+      "quantidade": 3
+    },
+    {
+      "categoria": "substantivo",
+      "quantidade": 3
+    }
+  ],
+  "letra": []
+}
