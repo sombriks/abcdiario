@@ -1,9 +1,9 @@
 <script setup>
-import { ref } from 'vue'
 import Botao from '../elements/Botao.vue'
 import Icone from '../elements/Icone.vue'
+import { useSom } from '../composables/useSom.js'
 
-const ativo = ref(true)
+const { ativo } = useSom()
 </script>
 <template>
   <Botao

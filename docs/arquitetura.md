@@ -1,5 +1,21 @@
 # Arquitetura da interface
 
+Linhas diretoras de como montar esse jogo
+
+Este documento apresenta os princípios que orientam a organização do código e
+ajuda a decidir onde implementar cada responsabilidade. As definições a seguir
+servem como referência para manter claras as divisões entre interface, lógica
+reativa e comportamento da aplicação.
+
+## Orientação à Reatividade
+
+Tudo aqui é construído seguindo [princípios reativos][reatividade].
+
+[reatividade]: https://sombriks.com.br/blog/0103-ten-reacrtive-design-patterns/
+
+Na prática, tecemos redes de estados primitivos e estados derivados, fazemos 
+ingestão de eventos e observamos os efeitos colaterais das mudanças de estado.
+
 ## Hierarquia
 
 A aplicação é organizada em três níveis:
@@ -30,8 +46,8 @@ e funções para que componentes e controles reutilizem estado e comportamento
 sem duplicar implementação. Apesar do nome, não são componentes visuais: não
 renderizam templates e não ocupam um nível próprio na hierarquia da interface.
 
-Neste projeto, `useActiveStage`, `useDicionario` e `useActiveTheme` são exemplos
-de composables que disponibilizam estado reativo para diferentes partes da
+Neste projeto, `useFase`, `useDicionario`, `useTema` e `useSom` são exemplos de
+composables que disponibilizam estado reativo para diferentes partes da
 aplicação. Consulte o guia oficial do Vue sobre
 [Composables](https://vuejs.org/guide/reusability/composables.html).
 
