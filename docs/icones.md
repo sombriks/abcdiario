@@ -6,6 +6,9 @@
 | flor            | ❀       | Adjetivo                 | `&#x2740;`          | `\u2740`                |
 | bússola         | ✥       | Advérbio                 | `&#x2725;`          | `\u2725`                |
 | diamante        | ◇       | Palavra incomum             | `&#x25C7;`          | `\u25C7`                |
+| elo             | ⋈       | Conjunção                   | `&#x22C8;`          | `\u22C8`                |
+| pessoa          | ♙       | Pronome                     | `&#x2659;`          | `\u2659`                |
+| ponte           | ⌒       | Preposição                  | `&#x2312;`          | `\u2312`                |
 | cadeado         | 🔒︎      | Fase bloqueada           | `&#x1F512;&#xFE0E;` | `\u{1F512}\uFE0E`       |
 | livro           | 📖︎      | Dicionário               | `&#x1F4D6;&#xFE0E;` | `\u{1F4D6}\uFE0E`       |
 | configuração    | ⚙︎       | Configurações            | `&#x2699;&#xFE0E;`  | `\u2699\uFE0E`          |

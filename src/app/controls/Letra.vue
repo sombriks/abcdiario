@@ -18,7 +18,6 @@ const cor = computed(() => {
 <template>
   <button
     :aria-pressed="props.selecionada"
-    :disabled="props.selecionada"
     :style="`background-color:var(${cor})`"
     type="button"
   >
@@ -45,6 +44,13 @@ button:disabled {
   cursor: default;
   filter: grayscale(1);
   opacity: 0.6;
+}
+
+button[aria-pressed='true'] {
+  filter: brightness(1.15);
+  box-shadow:
+    0 0 0.8rem color-mix(in srgb, var(--fg) 60%, white),
+    var(--shadow-card);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -30,6 +30,42 @@ const fasesSalvas = JSON.parse(localStorage.getItem(chave) ?? '[]') ?? []
 /** @type {import('vue').Ref<Fase[]|null|undefined>} */
 const fases = ref(fasesSalvas)
 
+const urlDia = ref(null)
+
+const dia = computed({
+  get() {
+    return urlDia.value
+  },
+  set(value) {
+    if (!value) return
+    const [ano, mes, dia] = value.toJSON().split('T')[0].split('-')
+    urlDia.value = `${import.meta.env.BASE_URL}fases/${ano}/${mes}/${dia}.json`
+  },
+})
+
+const diarioFases = computed(() => {
+  if (!Array.isArray(fases.value)) return []
+
+  const ordenadas = [...fases.value]
+    .filter((fase) => fase?.id != null)
+    .sort((a, b) => b.id - a.id)
+
+  const grupos = new Map()
+  for (const fase of ordenadas) {
+    const idStr = String(fase.id)
+    const grupo = `${idStr.slice(0, 4)}/${idStr.slice(4, 6)}`
+    if (!grupos.has(grupo)) grupos.set(grupo, [])
+    grupos.get(grupo).push(fase)
+  }
+
+  return Array.from(grupos, ([anoMes, fases]) => ({ grupo: anoMes, fases }))
+})
+
+/** @type {import('vue').Ref<Fase|null|undefined>}  */
+const faseAtual = ref(null)
+
+const { resultado } = useFetch(urlDia)
+
 function reconciliarMissoes(locais, recebidas) {
   const reconciliadas = Array.isArray(locais) ? [...locais] : []
   const indices = new Map()
@@ -96,16 +132,7 @@ function reconciliarFases(locais, recebida) {
   return reconciliadas
 }
 
-function carregaDia(ano, mes, dia) {
-  const url = ref(`${import.meta.env.BASE_URL}fases/${ano}/${mes}/${dia}.json`)
-  return useFetch(url)
-}
-
-const [ano, mes, dia] = new Date().toJSON().split('T')[0].split('-')
-
-const hoje = carregaDia(ano, mes, dia)
-
-watch(hoje.resultado, () => {
+watch(resultado, () => {
   const recebida = resultado.value
   if (
     !recebida ||
@@ -122,27 +149,18 @@ watch(hoje.resultado, () => {
   localStorage.setItem(chave, JSON.stringify(fases.value))
 })
 
-const diarioFases = computed(() => {
-  if (!Array.isArray(fases.value)) return []
-
-  const ordenadas = [...fases.value]
-    .filter((fase) => fase?.id != null)
-    .sort((a, b) => b.id - a.id)
-
-  const grupos = new Map()
-  for (const fase of ordenadas) {
-    const idStr = String(fase.id)
-    const grupo = `${idStr.slice(0, 4)}/${idStr.slice(4, 6)}`
-    if (!grupos.has(grupo)) grupos.set(grupo, [])
-    grupos.get(grupo).push(fase)
-  }
-
-  return Array.from(grupos, ([anoMes, fases]) => ({ grupo: anoMes, fases }))
-})
-
-/** @type {import('vue').Ref<Fase|null|undefined>}  */
-const faseAtual = ref(null)
+function liberar() {
+  if (!faseAtual.value?.id) return
+  const idStr = String(faseAtual.value.id)
+  const ano = Number(idStr.slice(0, 4))
+  const mes = Number(idStr.slice(4, 6))
+  const d = Number(idStr.slice(6, 8))
+  dia.value = new Date(Date.UTC(ano, mes - 1, d - 1))
+}
 
 export function useFase() {
-  return { diarioFases, fases, faseAtual }
+  return { diarioFases, fases, faseAtual, liberar }
 }
+
+// e carrega a fase do dia
+dia.value = new Date()

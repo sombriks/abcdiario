@@ -1,7 +1,7 @@
 <script setup>
+import { computed } from 'vue'
 import Pilula from '../elements/Pilula.vue'
 import { useDicionario } from '../composables/useDicionario.js'
-import { computed, toRef } from 'vue'
 
 const props = defineProps({
   palavra: { type: String },

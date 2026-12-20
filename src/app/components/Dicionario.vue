@@ -9,31 +9,7 @@ import { usePontuacao } from '../composables/usePontuacao.js'
 import { useDicionario } from '../composables/useDicionario.js'
 import Icone from '../elements/Icone.vue'
 
-const letras = [
-  'A',
-  'B',
-  'C',
-  'D',
-  'E',
-  'F',
-  'G',
-  'H',
-  'I',
-  'J',
-  'L',
-  'M',
-  'N',
-  'O',
-  'P',
-  'Q',
-  'R',
-  'S',
-  'T',
-  'U',
-  'V',
-  'X',
-  'Z',
-]
+const letras = 'ABCDEFGHIJLMNOPQRSTUVXZ'.split('')
 
 const modo = ref('busca') // categoria, alfabeto
 
@@ -115,6 +91,7 @@ function selecionarLetra(valor) {
             v-for="letra in letras"
             :key="letra"
             :valor="letra"
+            :selecionada="filtro.letra === letra"
             @click="selecionarLetra(letra)"
           />
         </div>

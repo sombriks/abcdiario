@@ -12,6 +12,9 @@
   --adjective: color-mix(in srgb, #d4bcdc 80%, var(--bg) 20%);
   --adverb: color-mix(in srgb, #bcd6a2 80%, var(--bg) 20%);
   --rare: color-mix(in srgb, #addbd5 80%, var(--bg) 20%);
+  --conjunction: color-mix(in srgb, #edc4ce 80%, var(--bg) 20%);
+  --pronoun: color-mix(in srgb, #cfcce8 80%, var(--bg) 20%);
+  --preposition: color-mix(in srgb, #e3cfa3 80%, var(--bg) 20%);
   --game-start: color-mix(in srgb, #74d680 85%, var(--bg) 15%);
   --try-again: color-mix(in srgb, #f2ae66 85%, var(--bg) 15%);
   --next-step: color-mix(in srgb, #78bfe8 85%, var(--bg) 15%);

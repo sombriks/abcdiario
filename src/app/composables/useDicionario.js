@@ -22,7 +22,7 @@ const palavrasSalvas = JSON.parse(localStorage.getItem(chave) ?? '[]') ?? []
 /** @type {import('vue').Ref<Palavra[]>} */
 const palavras = ref(palavrasSalvas)
 
-const url = ref(`${import.meta.env.BASE_URL}palavras.json`)
+const url = ref(`${import.meta.env.BASE_URL}dicionario.json`)
 const { resultado } = useFetch(url)
 
 function reconciliarPalavras(locais, recebidas) {
@@ -57,12 +57,14 @@ function reconciliarPalavras(locais, recebidas) {
   return reconciliadas
 }
 
+/** @param {String} palavra
+ * @return {Palavra} */
 function buscaPalavra(palavra) {
   return palavras.value.find(
     (item) =>
       item.verbete.toLowerCase() === palavra?.toLowerCase() ||
       item.formasAlternativas?.some(
-        (forma) => forma.toLowerCase() === palavra?.toLowerCase(),
+        (forma) => forma?.toLowerCase() === palavra?.toLowerCase(),
       ),
   )
 }
@@ -75,6 +77,19 @@ function palavraValida(palavra) {
   return buscaPalavra(palavra) != null
 }
 
+/** @param {String} palavra */
+function descobertaPalavra(palavra) {
+  const p = buscaPalavra(palavra)
+  if (p) {
+    if (!p.quantasDescobertas) p.quantasDescobertas = 0
+    p.quantasDescobertas++
+    if (!p.primeiraDescoberta)
+      p.primeiraDescoberta = new Date().toJSON().split('T')[0]
+    p.ultimaDescoberta = new Date().toJSON().split('T')[0]
+    localStorage.setItem(chave, JSON.stringify(palavras.value))
+  }
+}
+
 watch(resultado, () => {
   if (!Array.isArray(resultado.value)) return
   palavras.value = reconciliarPalavras(palavras.value, resultado.value)
@@ -82,5 +97,5 @@ watch(resultado, () => {
 })
 
 export function useDicionario() {
-  return { palavras, palavraValida, buscaPalavra }
+  return { palavras, palavraValida, buscaPalavra, descobertaPalavra }
 }

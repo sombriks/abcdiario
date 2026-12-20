@@ -19,6 +19,12 @@ const glifo = computed(() => {
       return '\u2725'
     case 'incomum':
       return '\u25C7'
+    case 'conjuncao':
+      return '\u22C8'
+    case 'pronome':
+      return '\u2659'
+    case 'preposicao':
+      return '\u2312'
     case 'tema':
       return '\u{1F3A8}\uFE0E'
     case 'dicionario':

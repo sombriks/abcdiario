@@ -15,6 +15,12 @@ function corCategoria(cat) {
       return '--adverb'
     case 'incomum':
       return '--rare'
+    case 'conjuncao':
+      return '--conjunction'
+    case 'pronome':
+      return '--pronoun'
+    case 'preposicao':
+      return '--preposition'
     case 'iniciar':
       return '--game-start'
     case 'repetir':

@@ -1,0 +1,100 @@
+{
+  "id": 20261220,
+  "missoes": [
+    {
+      "categoria": "substantivo",
+      "quantidade": 6
+    },
+    {
+      "categoria": "adjetivo",
+      "quantidade": 10
+    },
+    {
+      "categoria": "verbo",
+      "quantidade": 6
+    }
+  ],
+  "custos": [
+    {
+      "categoria": "substantivo",
+      "quantidade": 1
+    },
+    {
+      "categoria": "adverbio",
+      "quantidade": 1
+    }
+  ],
+  "letra": [
+    "Adora",
+    "Tantas",
+    "decepções",
+    "vivi",
+    "Aquela",
+    "foi",
+    "longe",
+    "mais",
+    "cruel",
+    "silêncio",
+    "profundo",
+    "declarei",
+    "não",
+    "desonre",
+    "meu",
+    "nome",
+    "Você",
+    "que",
+    "nem",
+    "ouve",
+    "até",
+    "fim",
+    "Injustamente",
+    "julga",
+    "por",
+    "prazer",
+    "Cuidado",
+    "quando",
+    "for",
+    "falar",
+    "mim",
+    "Será",
+    "posso",
+    "enlouquecer",
+    "devo",
+    "apenas",
+    "sorrir",
+    "sei",
+    "tenho",
+    "fazer",
+    "Pra",
+    "admitir",
+    "acha",
+    "foda",
+    "espere",
+    "embora",
+    "perceber",
+    "Perceba",
+    "tem",
+    "como",
+    "saber",
+    "São",
+    "seus",
+    "palpites",
+    "sua",
+    "mão",
+    "Sou",
+    "seu",
+    "olho",
+    "pode",
+    "ver",
+    "Então",
+    "importa",
+    "quer",
+    "minha",
+    "culpa",
+    "projeção",
+    "Aceito",
+    "apatia",
+    "vier",
+    "Mas"
+  ]
+}
