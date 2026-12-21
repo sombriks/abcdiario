@@ -20,6 +20,10 @@ import Pilula from '../elements/Pilula.vue'
     </Card>
     <hr />
     <Card>
+      <div class="atalho"></div>
+    </Card>
+    <hr />
+    <Card>
       <p>
         <a target="_blank" href="https://github.com/sombriks/abcdiario">
           Ver o código fonte
@@ -36,5 +40,14 @@ import Pilula from '../elements/Pilula.vue'
 }
 a {
   font-size: 1.5rem;
+}
+.atalho {
+  width: min(80vw, 24rem);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  background-image: url('/atalho.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
 }
 </style>
