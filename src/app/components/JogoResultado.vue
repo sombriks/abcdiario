@@ -1,5 +1,5 @@
 <script setup>
-import { computed, onMounted } from 'vue'
+import { computed, watch } from 'vue'
 import FundoDialogo from '../elements/FundoDialogo.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
@@ -27,9 +27,12 @@ function volta() {
   composicaoAtual.value = 'FaseSelecao'
 }
 
-onMounted(() => {
-  void tocar('fim-de-fase')
-})
+watch(
+  () => props.encerrado,
+  (encerrado) => {
+    if (encerrado) void tocar('fim-de-fase')
+  },
+)
 </script>
 <template>
   <FundoDialogo :visivel="props.encerrado">

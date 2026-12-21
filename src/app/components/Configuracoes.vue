@@ -18,6 +18,14 @@ import Pilula from '../elements/Pilula.vue'
         <Tema :tema="'wine'" />
       </div>
     </Card>
+    <hr />
+    <Card>
+      <p>
+        <a target="_blank" href="https://github.com/sombriks/abcdiario">
+          Ver o código fonte
+        </a>
+      </p>
+    </Card>
   </div>
 </template>
 <style scoped>
@@ -25,5 +33,8 @@ import Pilula from '../elements/Pilula.vue'
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
+}
+a {
+  font-size: 1.5rem;
 }
 </style>

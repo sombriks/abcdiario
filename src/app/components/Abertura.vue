@@ -1,15 +1,22 @@
 <script setup>
 import Botao from '../elements/Botao.vue'
-import { useComponente } from '../composables/useComponente.js'
 import Icone from '../elements/Icone.vue'
+import { useComponente } from '../composables/useComponente.js'
+import { useSom } from '../composables/useSom.js'
 
 const { composicaoAtual } = useComponente()
+const { ativo } = useSom()
+
+function iniciar() {
+  ativo.value = true
+  composicaoAtual.value = 'FaseSelecao'
+}
 </script>
 <template>
   <div class="abertura">
     <div aria-label="Logo do ABC Diário" class="logo" role="img"></div>
     <div class="acao">
-      <Botao categoria="iniciar" @click="composicaoAtual = 'FaseSelecao'">
+      <Botao categoria="iniciar" @click="iniciar">
         <Icone categoria="iniciar" />
       </Botao>
     </div>
