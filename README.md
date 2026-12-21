@@ -45,4 +45,15 @@ npm pkg set 'scripts.format=prettier --write src'
 npm run dev
 ```
 
-## Notas
+## O que falta
+
+- Mais palavras no dicionário
+- Mais fases
+- Instalação da PWA
+- Trilha sonora
+- Balanceamento de fases e objetivos
+- Completar pontuação e desbloqueio de fase
+- Ícones em vetor
+
+Como nos outros jogos, fica pra minha sobrinha terminar de fazer, abraço do 
+tio!! 
