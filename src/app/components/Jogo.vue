@@ -10,6 +10,7 @@ import Tempo from '../controls/Tempo.vue'
 import { useFase } from '../composables/useFase.js'
 import { useDicionario } from '../composables/useDicionario.js'
 import { usePontuacao } from '../composables/usePontuacao.js'
+import { useSom } from '../composables/useSom.js'
 
 const pausado = ref(true)
 const tempoFase = ref(300)
@@ -18,14 +19,15 @@ const revisaoTempoPalavra = ref(0)
 const letras = ref([])
 const letrasSelecionadas = ref([])
 
+const { faseAtual } = useFase()
+const { creditar } = usePontuacao()
+const { buscaPalavra, descobertaPalavra } = useDicionario()
+const { tocar } = useSom()
+
 const letrasNaTela = computed(() => {
   if (letras.value.length > 35) return letras.value.slice(0, 35)
   return letras.value
 })
-
-const { faseAtual } = useFase()
-const { creditar } = usePontuacao()
-const { buscaPalavra, descobertaPalavra } = useDicionario()
 
 const palavra = computed(() => {
   const letrasPorId = new Map(letras.value.map(({ id, valor }) => [id, valor]))
@@ -51,6 +53,7 @@ function selecionarLetra(letra) {
 function verificaPalavra() {
   const p = buscaPalavra(palavra.value)
   if (p) {
+    void tocar('acerto')
     creditar(p.categoria)
     descobertaPalavra(p.verbete)
     const missao = faseAtual.value.missoes.find(
@@ -63,6 +66,8 @@ function verificaPalavra() {
     }
     const idsRemovidos = new Set(letrasSelecionadas.value)
     letras.value = letras.value.filter(({ id }) => !idsRemovidos.has(id))
+  } else {
+    void tocar('erro')
   }
 
   letrasSelecionadas.value = []

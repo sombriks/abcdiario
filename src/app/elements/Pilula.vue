@@ -2,6 +2,7 @@
 import { defineProps, toRef } from 'vue'
 import Icone from './Icone.vue'
 import { useCategoria } from '../composables/useCategoria.js'
+import { useSom } from '../composables/useSom.js'
 
 const props = defineProps({
   categoria: String,
@@ -9,9 +10,15 @@ const props = defineProps({
 })
 
 const { cor } = useCategoria(toRef(props, 'categoria'))
+const { tocar } = useSom()
+
+function click() {
+  void tocar('botao')
+}
 </script>
 <template>
   <button
+    @click="click"
     :aria-pressed="props.selecionada"
     :style="`background-color:var(${cor})`"
     class="pilula"

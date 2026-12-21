@@ -1,5 +1,5 @@
 <script setup>
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
 import FundoDialogo from '../elements/FundoDialogo.vue'
 import Card from '../elements/Card.vue'
 import Pilula from '../elements/Pilula.vue'
@@ -7,11 +7,13 @@ import Icone from '../elements/Icone.vue'
 import Botao from '../elements/Botao.vue'
 import { useFase } from '../composables/useFase.js'
 import { useComponente } from '../composables/useComponente.js'
+import { useSom } from '../composables/useSom.js'
 
 const props = defineProps({ encerrado: Boolean })
 
 const { faseAtual, liberar } = useFase()
 const { composicaoAtual } = useComponente()
+const { tocar } = useSom()
 
 const sucessoFase = computed(() => {
   const missoes = faseAtual.value?.missoes
@@ -24,6 +26,10 @@ function volta() {
   liberar()
   composicaoAtual.value = 'FaseSelecao'
 }
+
+onMounted(() => {
+  void tocar('fim-de-fase')
+})
 </script>
 <template>
   <FundoDialogo :visivel="props.encerrado">

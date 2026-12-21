@@ -1,15 +1,22 @@
 <script setup>
 import { defineProps, toRef } from 'vue'
 import { useCategoria } from '../composables/useCategoria.js'
+import { useSom } from '../composables/useSom.js'
 
 const props = defineProps({
   categoria: String,
 })
 
 const { cor } = useCategoria(toRef(props, 'categoria'))
+
+const { tocar } = useSom()
+
+function click() {
+  void tocar('botao')
+}
 </script>
 <template>
-  <button :style="`background-color:var(${cor})`" type="button">
+  <button :style="`background-color:var(${cor})`" type="button" @click="click">
     <slot />
   </button>
 </template>

@@ -1,5 +1,6 @@
 <script setup>
 import { computed, defineProps } from 'vue'
+import { useSom } from '../composables/useSom.js'
 
 const props = defineProps({
   valor: String,
@@ -8,15 +9,22 @@ const props = defineProps({
   errada: Boolean,
 })
 
+const { tocar } = useSom()
+
 const letra = computed(() => props.valor?.toUpperCase())
 
 const cor = computed(() => {
   const base = letra.value?.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
   return `--${base}`
 })
+
+function click() {
+  void tocar('letra')
+}
 </script>
 <template>
   <button
+    @click="click"
     :aria-pressed="props.selecionada"
     :style="`background-color:var(${cor})`"
     type="button"
